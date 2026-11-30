@@ -452,12 +452,12 @@
   "1047": {
    "ad": "Köfteci Yusuf",
    "cati": "Köfteci Yusuf A.Ş.",
-   "hukum": "Ahlaken Boykot",
-   "kapsam": false,
+   "hukum": "Şüpheli",
+   "kapsam": true,
    "kaynaklar": [
     "https://www.cumhuriyet.com.tr/turkiye/tum-turkiyenin-merak-ettigi-o-firma-ortaya-cikti-kofteci-yusuf-2256224"
    ],
-   "metin": "Ekim 2023 sonrası Gazze Olayları Başladığında Coca-Cola Ve ürünlerini Sattığı Için, Satmaması Için Sosyal Medya'da Yoğun Tepki Gösterilen Ve Bu Hususta Müşteri Hizmetlerini Arayan Binlerce Kişiye Elimizde Ki Stokları Bitirdikten Sonra Tamamen Yerli Markaya Döneceğiz Diyen Köfteci Yusuf Coca-Cola ürünlerine Devam Ettiği Yetmezmiş Gibi Nestle'ye Ait Erikli Ve Unilever'e Ait Algida'yı Satmaya Başlamıştır.\nYaşanan Son Süreçte Ise Tarım Bakanlığının Analiz Raporuna Göre Hem Şubat Hemde Mart Ayında Yapılan Tetkiklerde Ürünlerinde Domuz Eti Tespit Edilmiştir.",
+   "metin": "Ekim 2023 sonrası Gazze Olayları Başladığında Coca-Cola Ve ürünlerini Sattığı Için, Satmaması Için Sosyal Medya'da Yoğun Tepki Gösterilen Ve Bu Hususta Müşteri Hizmetlerini Arayan Binlerce Kişiye Elimizde Ki Stokları Bitirdikten Sonra Tamamen Yerli Markaya Döneceğiz Diyen Köfteci Yusuf Coca-Cola ürünlerine Devam Etmesine Ek Olarak Nestle'ye Ait Erikli Ve Unilever'e Ait Algida'yı Satmaya Başlamıştır.\nYaşanan Son Süreçte Ise Tarım Bakanlığının Analiz Raporuna Göre Hem Şubat 2026 Hem de Mart 2026 Ayında Yapılan Tetkiklerde Ürünlerinde Domuz Eti Tespit Edilmiştir.",
    "url": "https://boykotdedektifi.com/b/kofteci-yusuf-1047"
   },
   "105": {
@@ -1584,17 +1584,6 @@
    ],
    "metin": "Mondelez, İTÖ'nün gıda teknolojileri üzerine yoğunlaşan The Kitchen Hub ve Torr girişimlerine yatırımda bulunmuştur. Firma, işgal altındaki topraklarda AR-GE çalışmalarını ve ticari faaliyetlerini aktif olarak sürdürmektedir. Bu durum Mondelez'in alt markası olan 7Days'i kesin boykot hedefi kılmaktadır.",
    "url": "https://boykotdedektifi.com/b/bournvita-1159"
-  },
-  "116": {
-   "ad": "Le Petıt",
-   "cati": "Johnson & Johnson",
-   "hukum": "Boykot",
-   "kapsam": true,
-   "kaynaklar": [
-    "https://www.jnj.com/media-center/press-releases/johnson-johnson-innovation-expands-global-incubator-presence-to-israel-and-announces-multiple-diverse-early-stage-collaborations-with-academia-and-biotech"
-   ],
-   "metin": "Johnson & Johnson'a bağlıdır ve bu sebeple boykottur.\nJohnson & Johnson Innovation, İsrail işgalindeki Weizmann Bilim Parkı yakınlarında yeni bir biyoteknoloji merkezi kurmak üzere İsrail sözde Chief Scientist Ofisi ile işbirliği yaparak İsrail işgali altındaki topraklarda varlığını genişlettiğini duyurdu.",
-   "url": "https://boykotdedektifi.com/b/le-petit-116"
   },
   "1160": {
    "ad": "BP",
@@ -11797,17 +11786,6 @@
    "metin": "Bebeto israil Malı Mı? İsrail'i Destekliyor Mu?\nBebeto, Türkiye merkezli Kervan Gıda’ya ait bir şekerleme markasıdır. Bebeto, özellikle yumuşak şekerleme ürünleriyle (jelibonlar) tanınır ve hem yerel hem de uluslararası pazarda faaliyet göstermektedir. Marka, yenilikçi ürün tasarımları ve geniş ürün yelpazesiyle dikkat çeker.\nGenel Bilgiler:\nMarka Sahibi: Kervan Gıda\nKuruluş Yılı: 1995 (Kervan Gıda'nın kuruluşu)\nMerkez: İstanbul, Türkiye\nFaaliyet Alanları:\nJelibon (yumuşak şekerlemeler)\nŞekerli sakızlar\nMarshmallow\nŞekerleme çeşitleri",
    "url": "https://boykotdedektifi.com/b/bebeto-2052"
   },
-  "2053": {
-   "ad": "Filiz",
-   "cati": "Barilla Group",
-   "hukum": "İkincil Boykot",
-   "kapsam": true,
-   "kaynaklar": [
-    "https://www.jpost.com/business-and-innovation/all-news/article-742450"
-   ],
-   "metin": "Sahibi Barilla, İTÖ'ye Özel Makarna Üretmekte ve İTÖ 'de En Büyük Makarna Şirketi.",
-   "url": "https://boykotdedektifi.com/b/filiz-2053"
-  },
   "206": {
    "ad": "Nivea",
    "cati": "Beiersdorf AG",
@@ -12627,7 +12605,7 @@
    "kaynaklar": [
     "https://www.jpost.com/business-and-innovation/all-news/article-742450"
    ],
-   "metin": "Sahibi Barilla, İTÖ'ye Özel Makarna Üretmekte ve İTÖ 'de En Büyük Makarna Şirketi. İTÖ'ye açık desteği ise bulunamadı.",
+   "metin": "Bu markanın sahibi İtalyan merkezli Barilla'dır. Barilla, Siyonist terör örgütünün (İTÖ) bir numaralı makarna ürünleri tedarikçisidir. İşgalcilere dolaylı yoldan da olsa büyük bir destek veren Barilla ve Filiz ikincil boykot hedefidirler.",
    "url": "https://boykotdedektifi.com/b/filiz-makarna-2146"
   },
   "2147": {
@@ -12835,17 +12813,6 @@
    "metin": "Drive TLV Ortaklığı: Michelin, Tel Aviv merkezli bir akıllı mobilite servisi olan Drive TLV'nin resmi kurumsal ortağıdır. Michelin bu platform aracılığıyla Siyonist işgalci girişimleri seçer, test eder ve onlara yatırım imkanı sağlar.\nİnovasyon İzleme Faaliyetleri: Michelin, işgal altındaki Filistin topraklarında bulunan işgalcilerin Ar-Ge ekosistemlerini izlemek amacıyla bölgedeki teknoloji etkinliklerine (Örn: EcoMotion) düzenli katılım sağlar. Michelin işgalci militan yazılımcıları kendi dijital lastik projelerine entegre eder ve onlara iş sağlar.\nKanıt II: https://finder.startupnationcentral.org/ (Bu veri tabanında Michelin'in İTÖ ekosistemindeki bağlantıları kayıtlıdır.)\nBlackRock: Yaklaşık %5 - %6 civarı.\nVanguard Group: Yaklaşık %3 - %4 civarı.\nBu ikili Siyonist Terör Örgütü'ne (İTÖ) silah ve teçhizat tedarik eden Lockheed Martin'de hisse sahibidir.",
    "url": "https://boykotdedektifi.com/b/michelin-2165"
   },
-  "2166": {
-   "ad": "Bridgestone",
-   "cati": "Bridgestone Corparation",
-   "hukum": "Boykot",
-   "kapsam": true,
-   "kaynaklar": [
-    "Bridgestone Corparation"
-   ],
-   "metin": "Drive TLV Ortaklığı: Bridgestone, Tel Aviv merkezli bir akıllı mobilite servisi olan Drive TLV'nin resmi kurumsal ortağıdır. Bridgestone bu platform aracılığıyla Siyonist işgalci girişimleri seçer, test eder ve onlara yatırım imkanı sağlar.\nBlackRock, Inc.: Yaklaşık %7,43\nThe Vanguard Group: Yaklaşık %4,03\nBu ikili Siyonist Terör Örgütü'ne (İTÖ) silah ve teçhizat tedarik eden Lockheed Martin'de hisse sahibidir.",
-   "url": "https://boykotdedektifi.com/b/bridgestone-2166"
-  },
   "2167": {
    "ad": "Goodyear",
    "cati": "The Goodyear Tire & Rubber Company",
@@ -12986,17 +12953,6 @@
    "metin": "Sahibi Godyear şirketi boykottur. İşte sebebi...\nDrive TLV Ortaklığı: Godyear, Tel Aviv merkezli bir akıllı mobilite servisi olan Drive TLV'nin resmi kurumsal ortağıdır. Godyear bu platform aracılığıyla Siyonist işgalci girişimleri seçer, test eder ve onlara yatırım imkanı sağlar.\nThe Vanguard Group: Yaklaşık %10,5 - %11\nBlackRock, Inc.: Yaklaşık %8,5 - %9\nState Street: Yaklaşık %4 - %5\nBu üçlü Siyonist Terör Örgütü'ne (İTÖ) silah ve teçhizat tedarik eden Lockheed Martin'de hisse sahibidir.",
    "url": "https://boykotdedektifi.com/b/cooper-tires-2178"
   },
-  "2179": {
-   "ad": "Vredestein",
-   "cati": "Apollo Tyres Ltd.",
-   "hukum": "Boykot",
-   "kapsam": true,
-   "kaynaklar": [
-    "https://www.drivetlv.com/partners"
-   ],
-   "metin": "Sahibi olan Apollo Tyres Ltd. şirketinin boykot sebebi...\nDrive TLV Ortaklığı: Apollo Tyres Ltd., Tel Aviv merkezli bir akıllı mobilite servisi olan Drive TLV'nin resmi kurumsal ortağıdır. Apollo Tyres Ltd. bu platform aracılığıyla Siyonist işgalci girişimleri seçer, test eder ve onlara yatırım imkanı sağlar.\nThe Vanguard Group: Yaklaşık %3,5 - %4 civarında hisseye sahiptir (Vanguard Emerging Markets fonları üzerinden).\nBlackRock, Inc. (iShares): Yaklaşık %1,5 - %2\nBu ikili Siyonist Terör Örgütü'ne (İTÖ) silah ve teçhizat tedarik eden Lockheed Martin'de hisse sahibidir.",
-   "url": "https://boykotdedektifi.com/b/vredestein-2179"
-  },
   "218": {
    "ad": "Olay",
    "cati": "Procter & Gamble (P&G)",
@@ -13007,28 +12963,6 @@
    ],
    "metin": "P&G’nin, Tel Aviv'deki Araştırma-Geliştirme Merkezi için yılda 2 milyar dolar kaynak aktardığı raporlarda mevcuttur.\nAyrıca İsrail Sözde İnovasyon Otoritesi ile yaptığı anlaşmaya göre, P&G, kendisi ile işbirliği yapan girişim şirketlerine Siyonist örgüt finansmanına erişim konusunda ciddi avantajlar sağlamaktadır.\nAynı zamanda P&G, İsrail’in Batı Şeria’da işgal ettiği bölgelerden biri olan Barkan Endüstri Bölgesi’ndeki Avgol şirketinden bebek bezi alarak bu şirketin %43 hasılatını sağlamaktadır.\nİTÖ ile derin ekonomik işbirliği içerisine girmek ve örgüte sürekli kaynak aktarmak kesin boykot gerekçesidir.",
    "url": "https://boykotdedektifi.com/b/olay-218"
-  },
-  "2180": {
-   "ad": "Brisa",
-   "cati": "Brisa Bridgestone Sabancı Lastik San. ve Tic. A.Ş.",
-   "hukum": "Boykot",
-   "kapsam": true,
-   "kaynaklar": [
-    "https://www.drivetlv.com/partners"
-   ],
-   "metin": "%50 hissesi Hacı Ömer Sabancı Holding A.Ş. firmasına aittir.\nDiğer %50 hissesi ise Bridgestone'a aittir. Japonya merkezli Bridgestone Corparation şu sebeple kesin boykot olduğundan Lassa da kesin boykot listesindedir:\nDrive TLV Ortaklığı: Bridgestone, Tel Aviv merkezli bir akıllı mobilite servisi olan Drive TLV'nin resmi kurumsal ortağıdır. Bridgestone bu platform aracılığıyla Siyonist işgalci girişimleri seçer, test eder ve onlara yatırım imkanı sağlar.\nBlackRock, Inc.: Yaklaşık %7,43\nThe Vanguard Group: Yaklaşık %4,03\nBu ikili Siyonist Terör Örgütü'ne (İTÖ) silah ve teçhizat tedarik eden Lockheed Martin'de hisse sahibidir.",
-   "url": "https://boykotdedektifi.com/b/brisa-2180"
-  },
-  "2181": {
-   "ad": "Lassa",
-   "cati": "Brisa Bridgestone Sabancı Lastik San. ve Tic. A.Ş.",
-   "hukum": "Boykot",
-   "kapsam": true,
-   "kaynaklar": [
-    "https://www.drivetlv.com/partners"
-   ],
-   "metin": "%50 hissesi Hacı Ömer Sabancı Holding A.Ş. firmasına aittir.\nDiğer %50 hissesi ise Bridgestone'a aittir. Japonya merkezli Bridgestone Corparation şu sebeple kesin boykot olduğundan Lassa da kesin boykot listesindedir:\nDrive TLV Ortaklığı: Bridgestone, Tel Aviv merkezli bir akıllı mobilite servisi olan Drive TLV'nin resmi kurumsal ortağıdır. Bridgestone bu platform aracılığıyla Siyonist işgalci girişimleri seçer, test eder ve onlara yatırım imkanı sağlar.\nBlackRock, Inc.: Yaklaşık %7,43\nThe Vanguard Group: Yaklaşık %4,03\nBu ikili Siyonist Terör Örgütü'ne (İTÖ) silah ve teçhizat tedarik eden Lockheed Martin'de hisse sahibidir.",
-   "url": "https://boykotdedektifi.com/b/lassa-2181"
   },
   "2182": {
    "ad": "Anadolu Lastik",
@@ -16265,12 +16199,12 @@
   "2528": {
    "ad": "Arby's Türkiye",
    "cati": "Roark Capital Group",
-   "hukum": "İkincil Boykot",
+   "hukum": "Boykot",
    "kapsam": true,
    "kaynaklar": [
     "https://www.arbys.com.tr/hakkimizda"
    ],
-   "metin": "Arby's'ın sahibi Roark Group'tur. Türkiye'deki işletmecisi ise master franchise usulü ile TAB Gıda'dır. Aynı TAB Gıda, küresel boykot hedefi olan Burger King'in de Türkiye'deki işletmecisidir. TAB Gıda'yı boykot ediyoruz. Türkiye'deki Arby's şubeleri TAB tarafından yönetildiği ve TAB kârdan ciddi bir pay aldığı için Arby's'i de ikincil olarak boykot ediyoruz.\nTürkiye haricindeki Alby's şubeleri için bakınız:\nRoark Capital; Subway, Inspire Brands (Baskin-Robbins, Dunkin', Arby's) ve Driven Brands gibi dünya devi markaların ana sahibidir. Markalarından birisi olan Dunkin'in İsrail temalı ürünleri satışa çıkarması sebebiyle bu şirket şüphelidir. İşte ayrıntılar...\nABD'deki bazı Dunkin' bayilerinde İsrail temalı ürünler satılması bilinçli tüketiciler tarafından sosyal medyada yayılınca ciddi tepki topladı.\nDunkin' merkezi bir açıklama ile şirketin siyasi taraf tutmaktan kaçındığını ancak bağımsız olan \"franchise\"lerin kendi tutumlarına karışamadığını belirtti.\nŞirket franchiselar hakkındaki açıklamasında haklı olsa da tarafsızlığını korumak adına bu Siyonist bayilerden desteğini çekebilirdi. Ama yapmadı.",
+   "metin": "Arby's'ın sahibi Roark Group'tur. Türkiye'deki işletmecisi ise master franchise usulü ile TAB Gıda'dır.\nTAB Gıda, küresel boykot hedefi olan Burger King'in Türkiye'deki işletmecisidir. TAB Gıda Master Franchise olsa da kardan en ciddi ve kesintisiz pay, Siyonist Burger King yönetimine gitmektedir. Bunun sebebi Burger King'in net kara değil ciroya ortak olmasıdır. Şubeler zarar bile etse Siyonist markanın bütün gelir üzerinden pay alması, her senaryoda kazanması anlamına gelmektedir.\nBu sebeple ülkemizde Boykot Nöbeti hareketleri tarafından Burger King şube önlerinde nöbetler başlatılmıştır. Bir yılı aşkın süredir devam eden bu nöbetlerde ilgili şubelerin zarara girdiğini öğrendik. Ancak TAB gıda yönetimi boykot nöbetlerinin hedefi olan şubeleri zararına da olsa kapatmama talimatı vermiş ve bunun “onur meselesi” olduğunu savunmuştur.\nOnursuzluğun zirvesini onur meselesi olarak gören bu zihniyeti bütün diğer markaları ile birlikte boykot ediyoruz. Bu sebeple Türkiye'deki Arby's şubeleri kesin boykot hedefindedir.\nTürkiye haricindeki Arby's şubeleri için bakınız:\nRoark Capital; Subway, Inspire Brands (Baskin-Robbins, Dunkin', Arby's) ve Driven Brands gibi markaların ana sahibidir. Markalarından birisi olan Dunkin'in İsrail temalı ürünleri satışa çıkarması sebebiyle bu şirket şüphelidir. İşte ayrıntılar...\nABD'deki bazı Dunkin' bayilerinde İsrail temalı ürünler satılması bilinçli tüketiciler tarafından sosyal medyada yayılınca ciddi tepki topladı.\nDunkin' merkezi bir açıklama ile şirketin siyasi taraf tutmaktan kaçındığını ancak bağımsız olan \"franchise\"lerin kendi tutumlarına karışamadığını belirtti.\nŞirket franchiselar hakkındaki açıklamasında haklı olsa da tarafsızlığını korumak adına bu Siyonist bayilerden desteğini çekebilirdi. Ama bunu yapmaması bazı tüketiciler tarafından şüpheli bulundu.",
    "url": "https://boykotdedektifi.com/b/arby-s-turkiye-2528"
   },
   "2529": {
@@ -16782,7 +16716,7 @@
    "url": "https://boykotdedektifi.com/b/asortie-2580"
   },
   "2581": {
-   "ad": "EA",
+   "ad": "Electronic Arts",
    "cati": "Electronic Arts",
    "hukum": "Uygun",
    "kapsam": false,
@@ -16790,7 +16724,7 @@
     "https://www.thenationalnews.com/arts-culture/pop-culture/2025/09/30/saudi-arabia-buys-ea-what-does-it-mean-for-gamers/"
    ],
    "metin": "Nisan 2023 itibarıyla işgal altındaki Filistin'deki ofisini ve operasyonlarını tamamen kapatmış, buradaki personelin işine son vermiştir. Güncel olarak işgalciler ile aktif bir iş birliği faaliyeti veya ofisi yoktur.\nEA kurumsal olarak İsrail-Filistin çatışmalarına dair tarafgir veya doğrudan İsrail'i destekleyen resmi bir siyasi deklarasyon yayınlamamıştır. Şirket genellikle bu tür konularda sessiz kalmayı tercih etmektedir.\n2025 yılı sonu itibarıyla duyurulan büyük bir satın alma anlaşmasıyla, şirketin nihai kontrolü PIF (Suudi Arabistan Kamu Yatırım Fonu), Silver Lake ve Affinity Partners'tan oluşan bir konsorsiyuma geçme sürecindedir. Bu süreç tamamlandığında şirket özel (borsadan çekilmiş) bir yapıya bürünecektir. Dolayısıyla hissedarlardan dolayı boykot edilme durumu da ortadan kalkacak ve uygun bir marka olacaktır.\nAğustos 2026: Yukarıda bahsi geçen satın alma süreci tamamlandığı ve ilgili mercilerden onay aldığı için Siyonist hissedarların da dahil olduğu halka açık hisse gerekçesi ortadan kalkmıştır. EA ve oyunları artık bu sebeple veya başka her hangi bir sebeple boykot değildir. Uygundur.\nBundan önce boykot edilmesine sebep olan Siyonist kâr ortakları şunlardı:\nVanguard Group: %11,50\nBlackrock: %10,21\nState Street: %5,97\nBu üç Siyonist hissedar işgalci terör örgütüne (İTÖ) silah ve teçhizat tedarik eden Lockheed Martin'de hisse sahibidirler.",
-   "url": "https://boykotdedektifi.com/b/ea-2581"
+   "url": "https://boykotdedektifi.com/b/electronic-arts-2581"
   },
   "2582": {
    "ad": "Kum Kalemtıraş",
@@ -17601,12 +17535,12 @@
   "2658": {
    "ad": "Usta Dönerci",
    "cati": "TAB Gıda",
-   "hukum": "İkincil Boykot",
+   "hukum": "Boykot",
    "kapsam": true,
    "kaynaklar": [
     "https://www.ustadonerci.com/tr/hakkimizda/tab-gida/"
    ],
-   "metin": "Usta Dönerci markasının nihai sahibi TFI Tab Gıda Yatırımları (TAB Gıda) şirketidir.\nTAB Gıda, küresel boykot hedefi olan Burger King'in de Türkiye'deki işletmecisidir. TAB Gıda'yı boykot ediyoruz. Usta Dönerci TAB'a ait olduğu için ikincil olarak boykot ediyoruz.",
+   "metin": "Usta Dönerci markasının nihai sahibi TFI Tab Gıda Yatırımları (TAB Gıda) şirketidir.\nTAB Gıda, küresel boykot hedefi olan Burger King'in Türkiye'deki işletmecisidir. TAB Gıda Master Franchise olsa da kardan en ciddi ve kesintisiz pay, Siyonist Burger King yönetimine gitmektedir. Bunun sebebi Burger King'in net kara değil ciroya ortak olmasıdır. Şubeler zarar bile etse Siyonist markanın bütün gelir üzerinden pay alması, her senaryoda kazanması anlamına gelmektedir.\nBu sebeple ülkemizde Boykot Nöbeti hareketleri tarafından Burger King şube önlerinde nöbetler başlatılmıştır. Bir yılı aşkın süredir devam eden bu nöbetlerde ilgili şubelerin zarara girdiğini öğrendik. Ancak TAB gıda yönetimi boykot nöbetlerinin hedefi olan şubeleri zararına da olsa kapatmama talimatı vermiş ve bunun “onur meselesi” olduğunu savunmuştur.\nOnursuzluğun zirvesini onur meselesi olarak gördüğü düşünülen bu zihniyet bütün diğer markaları ile birlikte boykot edilmektedir.\nUsta Dönerci TAB'a ait olduğu için kesin olarak boykot edilmektedir.",
    "url": "https://boykotdedektifi.com/b/usta-donerci-2658"
   },
   "2659": {
@@ -19776,20 +19710,6 @@
    "kapsam": false,
    "metin": "Kiwi, Türkiye merkezli bir markadır ve BM Teknik Dış Ticaret A.Ş. bünyesinde faaliyet göstermektedir. Şirket, küçük ev aletleri üretimi ve ithalatı amacıyla kurulmuştur. Güncel olarak mutfak aletlerinden kişisel bakım ürünlerine kadar geniş bir yelpazede, başta Türkiye olmak üzere çeşitli bölgesel pazarlarda operasyonlarını sürdürmektedir. Uygun bir markadır .",
    "url": "https://boykotdedektifi.com/b/kiwi2-2842"
-  },
-  "2843": {
-   "ad": "Cajun Corner",
-   "cati": "Cajun Gıda Turizm Sanayi ve Ticaret Limited Şirketi",
-   "hukum": "Uygun",
-   "kapsam": false,
-   "kaynaklar": [
-    "https://cajuncorner.com.tr/hakkimizda/",
-    "https://tr.linkedin.com/in/ahmet-turgut-51980323b",
-    "https://www.bayimolurmusun.com.tr/tr/haberler/franchise-haberleri/turkiyenin-yerli-ve-milli-en-hizli-buyuyen-fast-food-zincir-markasi-cajun-corner-ile-kendi-isinin-patronu-ol",
-    "https://www.medyafranchise.com.tr/anasayfa/amerikan-devlerine-rakip-1469"
-   ],
-   "metin": "Cajun Corner, A. Turgut tarafından 2017 yılında Ankara'da kurulmuş yerli sermayeli bir çıtır tavuk ve fast food zinciridir. Boykot edilmemektedir. Türkiye merkezlidir ve uygundur.[1, 2, 3, 4]",
-   "url": "https://boykotdedektifi.com/b/cajun-corner-2843"
   },
   "2844": {
    "ad": "Dikey Gıda",
@@ -23733,7 +23653,7 @@
    "kaynaklar": [
     "https://www.sbarro.co.il/"
    ],
-   "metin": "Sbarro, ABD merkezli global bir marka olması ve İsrail'de aktif şubelerinin bulunması nedeniyle boykot listelerinde yer alan markalardan biridir. Markanın İsrail genelinde yerel işletmeciler aracılığıyla ticari faaliyetlerini sürdürmesi, İsrail pazarına hizmet vermesi ve bu yolla dolaylı bir ekonomik döngü oluşturması sebebiyle boykottur.",
+   "metin": "Sbarro, ABD merkezli global bir marka olması ve işgal topraklarında aktif şubelerinin bulunması nedeniyle boykot listelerinde yer alan markalardan biridir. Markanın İsrail genelinde yerel işletmeciler aracılığıyla ticari faaliyetlerini sürdürmesi, İsrail pazarına hizmet vermesi ve bu yolla dolaylı bir ekonomik döngü oluşturması sebebiyle boykottur.\nTürkiye'deki Sbarro işletmelerin ana bayiliği TAB Gıda tarafından yürütülmektedir.\nTAB Gıda, küresel boykot hedefi olan Burger King'in Türkiye'deki işletmecisidir. TAB Gıda Master Franchise olsa da kardan en ciddi ve kesintisiz pay, Siyonist Burger King yönetimine gitmektedir. Bunun sebebi Burger King'in net kara değil ciroya ortak olmasıdır. Şubeler zarar bile etse Siyonist markanın bütün gelir üzerinden pay alması, her senaryoda kazanması anlamına gelmektedir.\nBu sebeple ülkemizde Boykot Nöbeti hareketleri tarafından Burger King şube önlerinde nöbetler başlatılmıştır. Bir yılı aşkın süredir devam eden bu nöbetlerde ilgili şubelerin zarara girdiğini öğrendik. Ancak TAB gıda yönetimi boykot nöbetlerinin hedefi olan şubeleri zararına da olsa kapatmama talimatı vermiş ve bunun “onur meselesi” olduğunu savunmuştur.\nOnursuzluğun zirvesini onur meselesi olarak gördüğü düşünülen bu zihniyet bütün diğer markaları ile birlikte boykot edilmektedir. Bu sebeple Sbarro da boykot edilmektedir.",
    "url": "https://boykotdedektifi.com/b/sbarro-321"
   },
   "3210": {
@@ -25008,9 +24928,12 @@
   "3336": {
    "ad": "World of Tanks",
    "cati": "Wargaming",
-   "hukum": "Uygun",
-   "kapsam": false,
-   "metin": "Araştırmalar neticesinde her hangi bir boykot gerekçesi bulunmadı.",
+   "hukum": "Şüpheli",
+   "kapsam": true,
+   "kaynaklar": [
+    "https://wargaming.com/en/partners/"
+   ],
+   "metin": "Resmi sitesinde birçok boykot firmasını partneri olarak listelemektedir. Bu partnerleri ile ne derinlikte bir iş birliği bulunduğu bilinmediği için doğrudan boykot değildir. Ancak bu durum bazı kullanıcılar nezdinde şüphe oluşturmaktadır.",
    "url": "https://boykotdedektifi.com/b/world-of-tanks-3336"
   },
   "3337": {
@@ -25958,9 +25881,13 @@
    "url": "https://boykotdedektifi.com/b/sunglass-hut-3468"
   },
   "3469": {
-   "ad": "monster notebook",
-   "hukum": "Araştırılıyor",
+   "ad": "Monster Notebook",
+   "hukum": "Uygun",
    "kapsam": false,
+   "kaynaklar": [
+    "https://www.monsternotebook.com.tr/fokus-monster-sirket-profili/"
+   ],
+   "metin": "Monster Notebook aslen boykot olmayıp yerli bir marka olsa da intel işlemcili ürünleri intel sebebiyle boykottur.\nAMD işlemcili ürünlerini tercih ediniz. Bunlar uygundur.",
    "url": "https://boykotdedektifi.com/b/monster-notebook-3469"
   },
   "347": {
@@ -27593,12 +27520,12 @@
   "370": {
    "ad": "Subway",
    "cati": "Roark Capital Group",
-   "hukum": "Şüpheli",
+   "hukum": "Boykot",
    "kapsam": true,
    "kaynaklar": [
     "https://www.instagram.com/p/Czb9yNLSoMx/"
    ],
-   "metin": "Subway'ın sahibi Roark Group'tur.\nRoark Capital; Subway, Inspire Brands (Baskin-Robbins, Dunkin', Arby's) ve Driven Brands gibi dünya devi markaların ana sahibidir.\nMarkalarından birisi olan Dunkin'in İsrail temalı ürünleri satışa çıkarması sebebiyle bu şirket şüphelidir. İşte ayrıntılar...\nABD'deki bazı Dunkin' bayilerinde İsrail temalı ürünler satılması bilinçli tüketiciler tarafından sosyal medyada yayılınca ciddi tepki topladı.\nDunkin' merkezi bir açıklama ile şirketin siyasi taraf tutmaktan kaçındığını ancak bağımsız olan \"franchise\"lerin kendi tutumlarına karışamadığını belirtti.\nŞirket franchiselar hakkındaki açıklamasında haklı olsa da tarafsızlığını korumak adına bu Siyonist bayilerden desteğini çekebilirdi. Ama yapmadı.\nBu sebeple bu markaya şüphe ile yaklaşıyoruz.",
+   "metin": "Subway'in sahibi Roark Group'tur. Türkiye'deki işletmecisi ise master franchise usulü ile TAB Gıda'dır.\nTAB Gıda, küresel boykot hedefi olan Burger King'in Türkiye'deki işletmecisidir. TAB Gıda Master Franchise olsa da kardan en ciddi ve kesintisiz pay, Siyonist Burger King yönetimine gitmektedir. Bunun sebebi Burger King'in net kara değil ciroya ortak olmasıdır. Şubeler zarar bile etse Siyonist markanın bütün gelir üzerinden pay alması, her senaryoda kazanması anlamına gelmektedir.\nBu sebeple ülkemizde Boykot Nöbeti hareketleri tarafından Burger King şube önlerinde nöbetler başlatılmıştır. Bir yılı aşkın süredir devam eden bu nöbetlerde ilgili şubelerin zarara girdiğini öğrendik. Ancak TAB gıda yönetimi boykot nöbetlerinin hedefi olan şubeleri zararına da olsa kapatmama talimatı vermiş ve bunun “onur meselesi” olduğunu savunmuştur.\nOnursuzluğun zirvesini onur meselesi olarak gören bu zihniyeti bütün diğer markaları ile birlikte boykot ediyoruz. Bu sebeple Türkiye'deki Arby's şubeleri kesin boykot hedefindedir.\nTürkiye haricindeki Subway şubeleri için bakınız:\nRoark Capital; Subway, Inspire Brands (Baskin-Robbins, Dunkin', Arby's) ve Driven Brands gibi markaların ana sahibidir. Markalarından birisi olan Dunkin'in İsrail temalı ürünleri satışa çıkarması sebebiyle bu şirket şüphelidir. İşte ayrıntılar...\nABD'deki bazı Dunkin' bayilerinde İsrail temalı ürünler satılması bilinçli tüketiciler tarafından sosyal medyada yayılınca ciddi tepki topladı.\nDunkin' merkezi bir açıklama ile şirketin siyasi taraf tutmaktan kaçındığını ancak bağımsız olan \"franchise\"lerin kendi tutumlarına karışamadığını belirtti.\nŞirket franchiselar hakkındaki açıklamasında haklı olsa da tarafsızlığını korumak adına bu Siyonist bayilerden desteğini çekebilirdi. Ama bunu yapmaması bazı tüketiciler tarafından şüpheli bulundu.",
    "url": "https://boykotdedektifi.com/b/subway-370"
   },
   "3700": {
@@ -28768,8 +28695,10 @@
   },
   "3868": {
    "ad": "Çerezya",
-   "hukum": "Araştırılıyor",
-   "kapsam": false,
+   "cati": "Turgut Aydın Holding",
+   "hukum": "Şüpheli",
+   "kapsam": true,
+   "metin": "Çerezya markasının çatı şirketi A101 kataloglarında, kasa arkası ürünlerinde ve haftalık kampanyalarında sürekli ve kasıtlı olarak propaganda seviyesinde boykot ürünlerine yer vermeye devam etmektedir. Bu tutumları sonucunda boykot bilinciyle hareket eden milyonların zayıflattığı Siyonist iş birlikçisi markalar, ellerinde kalan ürünleri satabilmek için soluğu A101'de almaktadırlar.\nİsrail'e doğrudan maddi veya sözlü destek olarak görülebilecek her hangi bir delile rastlanmadığı için bu marketi kesin boykot olarak listelemiyoruz. Ancak mümkün oldukça uzak durulmasını tavsiye ediyoruz. Duyarlı tüketiciler olarak kendilerinden ve yukarıda zikredilen faaliyetlerinden derin bir üzüntü ve beraberinde ciddi bir şüphe duyuyoruz.\"",
    "url": "https://boykotdedektifi.com/b/cerezya-3868"
   },
   "3869": {
@@ -30681,8 +30610,9 @@
   },
   "4142": {
    "ad": "Usta Pideci",
-   "hukum": "Araştırılıyor",
-   "kapsam": false,
+   "hukum": "Boykot",
+   "kapsam": true,
+   "metin": "Usta Pideci markasının nihai sahibi TFI Tab Gıda Yatırımları (TAB Gıda) şirketidir.\nTAB Gıda, küresel boykot hedefi olan Burger King'in Türkiye'deki işletmecisidir. TAB Gıda Master Franchise olsa da kardan en ciddi ve kesintisiz pay, Siyonist Burger King yönetimine gitmektedir. Bunun sebebi Burger King'in net kara değil ciroya ortak olmasıdır. Şubeler zarar bile etse Siyonist markanın bütün gelir üzerinden pay alması, her senaryoda kazanması anlamına gelmektedir.\nBu sebeple ülkemizde Boykot Nöbeti hareketleri tarafından Burger King şube önlerinde nöbetler başlatılmıştır. Bir yılı aşkın süredir devam eden bu nöbetlerde ilgili şubelerin zarara girdiğini öğrendik. Ancak TAB gıda yönetimi boykot nöbetlerinin hedefi olan şubeleri zararına da olsa kapatmama talimatı vermiş ve bunun “onur meselesi” olduğunu savunmuştur.\nOnursuzluğun zirvesini onur meselesi olarak gördüğü düşünülen bu zihniyet bütün diğer markaları ile birlikte boykot edilmektedir.\nUsta Pideci, TAB'a ait olduğu için kesin olarak boykot edilmektedir.",
    "url": "https://boykotdedektifi.com/b/usta-pideci-4142"
   },
   "4143": {
@@ -30768,6 +30698,42 @@
    "metin": "Sultan Itriyat, 2023 yılında Türkiye vatandaşı Abdullah Sağlam tarafından kurulan yerli bir marka.\nGıda ve Alkolsüz Konsept Parfüm alanlarında faaliyet göstermektedir. Tamamen Türkiye merkezli yerli sermaye ve menşeli bir markadır. Uygundur.",
    "url": "https://boykotdedektifi.com/b/sultan-itriyat-4153"
   },
+  "4157": {
+   "ad": "Vitaminler.com",
+   "cati": "Dikey Vitamin (Ortağı: Nestlé)",
+   "hukum": "Şüpheli",
+   "kapsam": true,
+   "kaynaklar": [
+    "https://www.haberturk.com/nestl-turkiye-dikey-vitamine-ortak-oldu-3155039-ekonomi",
+    "https://www.osem-nestleusa.com/"
+   ],
+   "metin": "Bu platformun kârının ciddi oranı Nestle'ye aittir. Tam olarak yüzde kaçın Nestle'ye ait olduğu noktasında şüpheler bulunmaktadır. Ancak Nestle'nin azınlık hissedarı olduğu kesin olarak bilinmektedir. Bu sebeple dolaylı olarak boykot edilmektedir.\nİşte Nestle'nin boykot gerekçesi:\nNestlé, İsrail'in en büyük gıda üreticilerinden ve distribütörlerinden biri olan Osem Investments'ın sahibidir. Ayrıca, Nestlé'nin Gazze Şeridi'ne yaklaşık 2 km uzaklıktaki Sderot'ta bir Araştırma ve Geliştirme Merkezi bulunmaktadır. Gayrimeşru İsrail yerleşimlerinde üretim yapmak ve faaliyet göstermek, boykot edilmesine neden olmaktadır.\nNestle'nin bir yandan Dünya'nın en büyük çikolata ve şekerleme üreticisi olup, diğer yandan şeker hastalarına ilaç satan en büyük şirket olduğu gerçeği de unutulmamalıdır.",
+   "url": "https://boykotdedektifi.com/b/vitaminler-com-4157"
+  },
+  "4158": {
+   "ad": "Supplementler.com",
+   "cati": "Dikey Vitamin (Ortağı: Nestlé)",
+   "hukum": "Şüpheli",
+   "kapsam": true,
+   "kaynaklar": [
+    "https://www.haberturk.com/nestl-turkiye-dikey-vitamine-ortak-oldu-3155039-ekonomi",
+    "https://www.osem-nestleusa.com/"
+   ],
+   "metin": "Bu platformun kârının ciddi oranı Nestle'ye aittir. Tam olarak yüzde kaçın Nestle'ye ait olduğu noktasında şüpheler bulunmaktadır. Ancak Nestle'nin azınlık hissedarı olduğu kesin olarak bilinmektedir. Bu sebeple dolaylı olarak boykot edilmektedir.\nİşte Nestle'nin boykot gerekçesi:\nNestlé, İsrail'in en büyük gıda üreticilerinden ve distribütörlerinden biri olan Osem Investments'ın sahibidir. Ayrıca, Nestlé'nin Gazze Şeridi'ne yaklaşık 2 km uzaklıktaki Sderot'ta bir Araştırma ve Geliştirme Merkezi bulunmaktadır. Gayrimeşru İsrail yerleşimlerinde üretim yapmak ve faaliyet göstermek, boykot edilmesine neden olmaktadır.\nNestle'nin bir yandan Dünya'nın en büyük çikolata ve şekerleme üreticisi olup, diğer yandan şeker hastalarına ilaç satan en büyük şirket olduğu gerçeği de unutulmamalıdır.",
+   "url": "https://boykotdedektifi.com/b/supplementler-com-4158"
+  },
+  "4159": {
+   "ad": "Fitmoda",
+   "cati": "Dikey Vitamin (Ortağı: Nestlé)",
+   "hukum": "Şüpheli",
+   "kapsam": true,
+   "kaynaklar": [
+    "https://www.haberturk.com/nestl-turkiye-dikey-vitamine-ortak-oldu-3155039-ekonomi",
+    "https://www.osem-nestleusa.com/"
+   ],
+   "metin": "Bu platformun kârının ciddi oranı Nestle'ye aittir. Tam olarak yüzde kaçın Nestle'ye ait olduğu noktasında şüpheler bulunmaktadır. Ancak Nestle'nin azınlık hissedarı olduğu kesin olarak bilinmektedir. Bu sebeple dolaylı olarak boykot edilmektedir.\nİşte Nestle'nin boykot gerekçesi:\nNestlé, İsrail'in en büyük gıda üreticilerinden ve distribütörlerinden biri olan Osem Investments'ın sahibidir. Ayrıca, Nestlé'nin Gazze Şeridi'ne yaklaşık 2 km uzaklıktaki Sderot'ta bir Araştırma ve Geliştirme Merkezi bulunmaktadır. Gayrimeşru İsrail yerleşimlerinde üretim yapmak ve faaliyet göstermek, boykot edilmesine neden olmaktadır.\nNestle'nin bir yandan Dünya'nın en büyük çikolata ve şekerleme üreticisi olup, diğer yandan şeker hastalarına ilaç satan en büyük şirket olduğu gerçeği de unutulmamalıdır.",
+   "url": "https://boykotdedektifi.com/b/fitmoda-4159"
+  },
   "416": {
    "ad": "Cheestos",
    "cati": "Birçok ülkede satılan bir cips markası.",
@@ -30778,6 +30744,17 @@
    ],
    "metin": "Cheestos İsrail malı mı? İsrail'i destekliyor mu?\nPepsiCo’nun sahibi olduğu FritoLay’a bağlı cips markalarından biridir. Sahibi PepsiCo, İsrail merkezli SodaStream markasının tamamına ve yine İsrail merkezli Sabra markasının %50’sine sahiptir. SodaStream, İsrail’in gayrimeşru yerleşimlerinde fabrikalar açarak yasadışı işgale olanak sağlamaktadır. Aynı zamanda bu fabrikalarda çalışmak zorunda kalan Filistinliler, ciddi bir ayrımcılığa maruz kaldıklarını ve kendilerine “köle gibi” davranıldığını ifade etmektedir. PepsiCo’nun belirli bir hissesine sahip olduğu Sabra markasının hakim hissedarı Strauss Group’tur. Strauss Group, İsrail askeri birimlerine destek ve malzeme tedariki sağlamaktadır.",
    "url": "https://boykotdedektifi.com/b/cheestos-416"
+  },
+  "4160": {
+   "ad": "Golden Rose",
+   "cati": "Erkul Kozmetik",
+   "hukum": "Uygun",
+   "kapsam": false,
+   "kaynaklar": [
+    "https://erkulcosmetics.com/pages/kurumsal"
+   ],
+   "metin": "Türkiye-İstanbul-Avcılar merkezli %100 Türkiye menşeli bir kozmetik markasıdır. Kozmetik, makyaj, oje ve tırnak bakımı, cilt bakımı ve kişisel bakım alanlarında üretim yapmaktadır. Uygundur.",
+   "url": "https://boykotdedektifi.com/b/golden-rose-4160"
   },
   "417": {
    "ad": "Dostino",
@@ -32583,7 +32560,7 @@
    "kaynaklar": [
     "https://www.jpost.com/business-and-innovation/all-news/article-742450"
    ],
-   "metin": "İTÖ'ye Özel Makarna Üretmekte ve İTÖ 'de En Büyük Makarna Şirketi. İTÖ'ye açık desteği ise bulunamadı.",
+   "metin": "Barilla, Siyonist terör örgütünün (İTÖ) bir numaralı makarna ürünleri tedarikçisidir. İşgalcilere dolaylı yoldan da olsa büyük bir destek veren Barilla ve Filiz ikincil boykot hedefidirler.",
    "url": "https://boykotdedektifi.com/b/barilla-574"
   },
   "575": {
@@ -37339,8 +37316,8 @@
  },
  "kaynak": "bd",
  "meta": {
-  "site_haritasi": 3951
+  "site_haritasi": 3948
  },
- "parmak_izi": "387939032c2a41fc26fc28dc48dede806bcd91ac41c20005f9a920068a35c06d",
- "tarih": "2026-11-23T18:22:31+03:00"
+ "parmak_izi": "ffef5f6cd54c2f5c2d663d4a01470caa2d978065a2d5d6c37e9aaa6fa95b5762",
+ "tarih": "2026-11-30T19:12:11+03:00"
 }
