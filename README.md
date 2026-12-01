@@ -2,7 +2,7 @@
 
 İsrail boykot listelerinin marka bazında birleştirilmiş veritabanı. Site: **https://hninan24.github.io/bcgveritabani/**
 
-Veritabanında 20 listeden toplanan 7.794 kuruluş var. Her kuruluş için şunlar gösterilir:
+Veritabanında 20 listeden toplanan 7.798 kuruluş var. Her kuruluş için şunlar gösterilir:
 
 - listelerin hükmü,
 - açıklama metni,
@@ -99,7 +99,9 @@ Aynı kuruluşlara Ortak Kriter Veritabanı V'in kriter seti (7 grup, 27 kriter)
 
 Metinler ve hükümler ilgili listelere aittir. Her kaydın yanında kaynağına giden bağlantı vardır.
 
-Son güncelleme: 20 Kasım 2026. No Thanks ve Boycat'te geçen, metninde sahibini söylediği hâlde ("X is owned by Y", "Y owns X") çatısız duran 625 marka sahibinin altına alındı (çalışma grubunun onayıyla): en çok Unilever (157), PepsiCo (110), Coca-Cola (90), Nestlé (33), Procter & Gamble (30), Galderma (24), Paramount (23). Bu iki listenin çatı alanı olmadığı için markanın adı veritabanındaki bir kayıtla eşleşmeyince çatısız kalıyordu. Yatırım şirketlerini sahip gösteren kayıtlar (BlackRock, General Atlantic) bağlanmadı.
+Son güncelleme: 1 Aralık 2026. Kaynak izlemenin 22–30 Kasım arasında bulduğu değişiklikler işlendi. Boykot Dedektifi: Subway, Arby's Türkiye, Usta Dönerci ve Usta Pideci “Boykot”; Çerezya, Köfteci Yusuf ve World of Tanks “Şüpheli”; Fitmoda, Supplementler.com ve Vitaminler.com eklendi; sitede artık açılmayan Brisa, Lassa, Bridgestone, Filiz, Vredestein ve havit kayıtları “geri çekildi” işaretli (yalnız değişen sayfalar yeniden okundu). Bilinçli Tüketim: Amazon'un markaları (AWS, Alexa, Fire, Luna, Zappos, Whole Foods…) eklendi, HSBC 2 çarpıya indi, Twitch geri çekildi. Kolay Boykot: LAVAZZA ve Chokella eklendi; Starbucks ve Jacobs çeşitlerinin kayıtları geri çekildi. bykt 1 Aralık verisine geçirildi.
+
+20 Kasım 2026: No Thanks ve Boycat'te geçen, metninde sahibini söylediği hâlde ("X is owned by Y", "Y owns X") çatısız duran 625 marka sahibinin altına alındı (çalışma grubunun onayıyla): en çok Unilever (157), PepsiCo (110), Coca-Cola (90), Nestlé (33), Procter & Gamble (30), Galderma (24), Paramount (23). Bu iki listenin çatı alanı olmadığı için markanın adı veritabanındaki bir kayıtla eşleşmeyince çatısız kalıyordu. Yatırım şirketlerini sahip gösteren kayıtlar (BlackRock, General Atlantic) bağlanmadı.
 
 Aynı gün yazım farkıyla ikiye bölünmüş kayıtlar düzeltildi (çalışma grubunun onayıyla): aynı markanın farklı yazımları birleşti (ör. Becca / Becca Cosmetics, Next / Next Fashion, Origins / Orgins, Goodyear / Godyear, Lavazza / Lavazza Coffee), listelerin çatıyı farklı yazdığı satırlar var olan kuruluşa bağlandı (Gratis, Komagene, Hikvision, Capri Holdings…) ve adı ile metni başka bir kuruluşun alt markası olduğunu söyleyen kayıtlar o kuruluşun altına alındı (Tata Motors ve TCS → Tata Group, Paramount Pictures → Paramount, Chase Bank → JPMorgan Chase…). 85 birleştirme, 50 alt marka bağlantısı.
 
