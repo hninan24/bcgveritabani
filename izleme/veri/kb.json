@@ -4420,11 +4420,8 @@
   },
   "6484": {
    "ad": "Schwarz Group",
-   "ek": {
-    "durum": "Boykot"
-   },
    "hukum": "Boykot Mücahit",
-   "kapsam": true,
+   "kapsam": false,
    "metin": "Schwarz Group/Lidl, İsrail bağlantılı faaliyetler (Albaad/İsrail üretimi ürünler, İsrail teknoloji iş birliği) nedeniyle boykot listelerinde.",
    "url": "https://www.kolayboykot.com/marka/schwarz-group"
   },
@@ -14633,6 +14630,6 @@
  "meta": {
   "marka": 1502
  },
- "parmak_izi": "eb6a1309a896f0e513795bcb87a69ac5e83479b4662869292a239029882da5aa",
- "tarih": "2026-11-23T18:22:31+03:00"
+ "parmak_izi": "97b3abf0e012c354f87a20bdd40d6f4c51f473dec7cb556291070976ae4f6f36",
+ "tarih": "2026-12-07T19:17:17+03:00"
 }
