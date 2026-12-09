@@ -216,6 +216,8 @@ select.sel { width: 100%; padding: 6px 8px; border: 1px solid var(--line); borde
 .crow .kanit.kng .kh b { color: var(--accent); }
 .crow .kanit.knz { border-left-color: var(--insaf); background: color-mix(in srgb, var(--insaf) 9%, transparent); }
 .crow .kanit.knz .kh b { color: var(--insaf); }
+.r2 .fon-n { color: var(--accent); font-weight: 600; cursor: help; }
+.r2 .fon-n.yok { color: var(--muted); font-weight: 400; }
 .ev { font-size: 12.5px; margin-top: 3px; }
 .ev q { font-style: italic; }
 .note { border-left: 3px solid var(--accent); background: var(--surface-2); padding: 10px 14px; border-radius: 0 6px 6px 0; }
@@ -546,6 +548,7 @@ a.kvw:hover, a.kvw:focus-visible { color: var(--accent); text-decoration-style: 
           <option value="name">Ada göre (A–Z)</option>
           <option value="kids">Alt marka sayısına göre</option>
           <option value="fin">DBIO tutarına göre</option>
+          <option value="fon">Dört fonun toplam payına göre</option>
         </select>
         <label class="catigor" id="gerGorWrap" hidden title="Aileler Araştırma sekmesindeki gerekçelere göre gruplanır; birden çok gerekçesi olan aile her grupta görünür"><input type="checkbox" id="gerGor"><span id="gerGorAd">Gerekçeye Göre Grupla</span></label>
         <label class="catigor" id="catiGorWrap" hidden title="Her çatı, altındaki kuruluşların en üstte çıktığı yerde bir kez görünür; alt markaları ayrıca listelenmez"><input type="checkbox" id="catiGor">Çatıya Göre Görüntüle</label>
@@ -590,6 +593,7 @@ a.kvw:hover, a.kvw:focus-visible { color: var(--accent); text-decoration-style: 
           <option value="codes">Kod sayısına göre</option>
           <option value="name">Ada göre (A–Z)</option>
           <option value="kids">Alt marka sayısına göre</option>
+          <option value="fon">Dört fonun toplam payına göre</option>
           <option value="kume">Kategoriye göre kümele</option>
         </select>
       </div>
@@ -634,6 +638,7 @@ a.kvw:hover, a.kvw:focus-visible { color: var(--accent); text-decoration-style: 
           <option value="codes">Kod sayısına göre</option>
           <option value="name">Ada göre (A–Z)</option>
           <option value="kids">Alt marka sayısına göre</option>
+          <option value="fon">Dört fonun toplam payına göre</option>
           <option value="kume">Kategoriye göre kümele</option>
         </select>
       </div>
@@ -743,6 +748,20 @@ function __kanitBlok(e, c, s) {
     + (!url && oz ? `<div>${et === 'Denetlenmedi' ? '' : '<span class="kl">Okunan bağlantılar:</span> '}${esc(oz)}</div>` : '')
     + (fon ? `<div><span class="kl">Fon payları:</span> ${esc(fon[0])} <a href="${esc(fon[1])}" target="_blank" rel="noopener">${esc(host(fon[1]))} ↗</a></div>` : '')
     + '</div>';
+}
+// Dört fonun toplam payına göre sıralama (09.12): değer çatının (__FON: {kk: [pay, 0 = 13F dört fon toplamı | 1 = yalnız bilinen fon payı]});
+// alt marka en yakın ölçülmüş üst çatısının değerini alır; ölçülmeyenler sona.
+const __FON = {"procter gamble":[23.29,0],"pepsico":[23.83,0],"coca cola":[30.09,0],"mondelez":[23.67,0],"kimberly clark":[28.39,0],"estee lauder":[17.46,0],"amazon":[18.58,0],"kdp":[27.85,0],"kraft heinz":[46.72,0],"walt disney":[22.83,0],"expedia":[25.08,0],"mattel":[22.44,0],"msd":[24.59,0],"alphabet":[19.1,0],"colgate palmolive":[26.73,0],"philip morris":[20.15,0],"stellantis":[3.34,0],"paramount":[10.3,0],"booking":[22.84,0],"hasbro":[36.36,0],"hershey":[19.06,0],"kkr":[15.69,0],"microsoft":[22.36,0],"vf":[20.77,0],"restaurant brands":[10.51,0],"teva pharmaceutical":[11.07,0],"berkshire hathaway":[17.37,0],"johnson johnson":[24.64,0],"meta":[18.52,0],"3m":[23.09,0],"bunge":[21.75,0],"general motors":[26.1,0],"hewlett packard":[31.85,0],"yum brands":[27.57,0],"chevron":[29.96,0],"columbia sportswear":[10.27,0],"general mills":[30.3,0],"mastercard":[20.99,0],"newell brands":[32.78,0],"pvh":[24.56,0],"stanley black decker":[24.9,0],"wolverine world wide":[30.6,0],"apollo management":[16.74,0],"apple":[23.73,0],"capri":[34.04,0],"caterpillar":[25.97,0],"check point software technologies":[7.82,0],"citi":[21.9,0],"compass":[23.46,0],"deckers":[26.77,0],"dell technologies":[11.17,0],"dole":[9.57,0],"dominos pizza":[23.9,0],"eli lilly":[20.03,0],"g iii apparel":[28.94,0],"general electric":[22.11,0],"ibm":[24.56,0],"intel":[21.51,0],"kontoor brands":[30.09,0],"nike":[20.58,0],"oddity":[6.26,0],"pfizer":[24.33,0],"ralph lauren":[15.46,0],"gap":[15.6,0],"goodyear tire rubber":[30.3,0],"walmart":[12.32,0],"whirlpool":[23.14,0],"zim integrated shipping":[4.21,0],"aerovironment":[19.87,0],"airbnb":[15.72,0],"alaska air group":[23.5,0],"align technology":[21.49,0],"american eagle outfitters":[31.42,0],"american express":[40.37,0],"atlassian":[13.5,0],"avery dennison":[26.27,0],"bank of america":[28.39,0],"bath body works":[27.57,0],"bellring":[22.49,0],"blackrock":[19.99,0],"blackstone":[21.23,0],"boeing":[21.57,0],"brown forman":[12.55,0],"caretrust reit":[35.14,0],"cellebrite":[2.27,0],"cisco":[24.5,0],"cloudflare":[18.08,0],"cnh industrial":[16.22,0],"delta air lines":[29.89,0],"deutsche bank":[4.4,0],"doordash":[20.68,0],"douglas elliman":[11.91,0],"ebay":[24.16,0],"edgewell":[32.02,0],"elbit systems":[2.82,0],"energizer":[31.3,0],"enlight renewable energy":[4.35,0],"epam systems":[29.04,0],"etsy":[28.86,0],"exxonmobil":[23.93,0],"first solar":[31.38,0],"fiverr":[0.71,0],"ford motor":[25.2,0],"fox":[22.84,0],"general dynamics":[21.06,0],"goldman sachs":[24.39,0],"harley davidson":[25.11,0],"hilton":[25.09,0],"honeywell":[25.58,0],"hormel foods":[14.99,0],"icl":[2.95,0],"instacart":[16.3,0],"jbs":[3.92,0],"jefferies financial":[17.42,0],"jpmorgan chase":[22.66,0],"klarna":[1.69,0],"koninklijke philips":[0.22,0],"l3harris":[27.74,0],"levi strauss":[3.85,0],"live nation entertainment":[18.91,0],"lockheed martin":[31.83,0],"lululemon athletica":[21.04,0],"mcdonalds":[23.36,0],"monday com":[4.57,0],"morgan stanley":[20.26,0],"motorola solutions":[26.88,0],"netflix":[22.43,0],"northrop grumman":[27.45,0],"nvidia":[21.88,0],"oracle":[13.86,0],"organon":[27.07,0],"oshkosh":[25.62,0],"osi systems":[33.73,0],"palantir":[21.39,0],"palo alto":[23.96,0],"papa johns":[28.6,0],"payoneer":[23.21,0],"paypal":[22.99,0],"perrigo":[35.09,0],"qualcomm":[25.08,0],"radware":[5.99,0],"real remax":[9.07,0],"royal bank of canada":[5.19,0],"rtx":[24.69,0],"salesforce":[24.24,0],"sharkninja":[14.03,0],"solaredge technologies":[23.55,0],"spacex":[1.11,0],"spotify technology":[8.12,0],"starbucks":[22.01,0],"sturm ruger":[15.53,0],"taboola":[6.58,0],"target":[28.88,0],"tempur sealy":[21.83,0],"terex":[27.56,0],"tesla":[15.12,0],"textron":[26.92,0],"totalenergies":[4.37,0],"tripadvisor":[29.18,0],"uber":[20.47,0],"ubs":[4.45,0],"under armour":[23.08,0],"unity software":[15.53,0],"ups":[19.09,0],"valero":[28.01,0],"via transportation":[11.49,0],"victorias secret":[30.16,0],"visa":[22.9,0],"vontier":[25.38,0],"warby parker":[24.86,0],"wd 40":[32.77,0],"wellsfargo":[22.51,0],"wix":[4.59,0],"wix com":[4.59,0],"woodward":[25.72,0],"xerox":[20.4,0],"ziff davis":[31.39,0],"zoom video communications":[18.36,0],"unilever":[7.6,1],"haleon":[8.5,1],"novartis":[7.1,1],"bat":[6.5,1],"bp":[7.6,1],"cemex":[8.5,1],"glaxosmithkline":[8.9,1],"natwest":[8.7,1],"shell":[7.6,1],"adidas":[7.24,1],"allianz":[8.28,1],"bayer":[7.78,1],"continental":[5.2,1],"deutsche post dhl":[6.94,1],"deutsche telekom":[5.56,1],"heidelberg materials":[5.16,1],"mercedes benz":[5.94,1],"merck":[7.75,1],"siemens":[7.06,1],"zalando":[5.12,1],"legal general":[8.08,1],"danske bank":[5.0,1],"axa":[6.07,1],"carrefour":[5.75,1],"michelin":[7.11,1],"ajinomoto":[6.27,1],"asics":[6.11,1],"bridgestone":[6.02,1],"canon":[6.14,1],"hitachi":[7.32,1],"kao":[9.17,1],"kyocera":[6.06,1],"panasonic":[8.13,1],"seiko epson":[7.19,1],"sompo":[7.37,1],"banco sabadell":[6.449,1],"assa abloy":[6.39101,1],"3i":[9.45,1],"marks spencer":[5.64,1],"next":[9.22,1],"rolls royce":[5.01,1],"bnp paribas":[5.02,1],"danone":[5.22,1],"vinci":[5.05,1],"fanuc":[6.78,1],"samsung":[5.03,1],"brother":[5.06,1],"mazda motor":[5.11,1],"sanrio":[5.42,1],"thyssenkrupp":[6.05,1],"byd":[7.1,1],"haier":[6.99,1],"midea":[5.59,1],"zte":[6.62,1],"abb":[5.05,1],"chocoladefabriken lindt sprungli":[5.038,1],"nestle":[5.04,1],"sandoz":[6.04,1],"zurich insurance":[5.07,1]};
+function __fonOf(e) { for (let a = e, d = 0; a && d < 12; a = a.p !== undefined ? E[a.p] : null, d++) { const f = a.kk && __FON[a.kk]; if (f) return [f[0], f[1], a]; } return null; }
+function __fv(e) { if (e._fv === undefined) { const f = __fonOf(e); e._fv = f ? f[0] : -1; } return e._fv; }
+function __fonNot(e, ctx) {
+  if ((ctx === 'obl' ? OS.sort : ctx === 'kl' ? KLS.sort : S.sort) !== 'fon') return '';
+  const f = __fonOf(e);
+  if (!f) return '<span class="fon-n yok" title="Bu kuruluş ve üst çatıları için dört fonun payı ölçülmedi (yalnız ABD borsasında ya da ülke büyük pay kaydında bulunan çatılar ölçüldü)">fon payı ölçülmedi</span>';
+  const v = '%' + f[0].toLocaleString('tr-TR', { maximumFractionDigits: 2 }), ca = f[2] !== e ? ` (çatı: ${f[2].n})` : '';
+  return f[1]
+    ? `<span class="fon-n" title="${esc('Yalnız BlackRock’un payı biliniyor (SEC 13G ya da ülke büyük pay kaydı); Vanguard, State Street ve Berkshire Hathaway payı ölçülemiyor' + ca)}">Bilinen fon payı ${v}</span>`
+    : `<span class="fon-n" title="${esc('BlackRock + Vanguard + State Street + Berkshire Hathaway payları toplamı (SEC 13F, 30.09.2026)' + ca)}">Dört fonun payı ${v}</span>`;
 }
 const D = JSON.parse(document.getElementById('data').textContent);
 const E = D.E, LISTS = D.lists, CONF = D.conf, TYPES = D.types;
@@ -1135,6 +1154,7 @@ function render() {
     name: (a, b) => a.n.localeCompare(b.n, 'tr'),
     kids: (a, b) => b.kidsN - a.kidsN || a.n.localeCompare(b.n, 'tr'),
     fin: (a, b) => b.finAmt - a.finAmt || a.n.localeCompare(b.n, 'tr'),
+    fon: (a, b) => __fv(b) - __fv(a) || b.lf.length - a.lf.length || a.n.localeCompare(b.n, 'tr'),
   }[S.sort];
   res.sort(srt);
   // Çatıya Göre Görüntüle: her aile, sıralamada en üste çıkan üyesinin yerinde, en üst çatısıyla bir kez görünür
@@ -1210,7 +1230,7 @@ function rowHTML(e, m, ctx, note) {
   const kt = TK && (ctx === 'obl' || ctx === 'kl') ? `<span class="kt"${e.kc.length ? ` title="${esc('Veritabanındaki kategorileri: ' + katAdlar(e))}"` : ''}>${esc(tkAd(tkOf(e)))}</span>`
     : KAT && e.kc.length ? `<span class="kt">${esc(katAdlar(e))}</span>` : '';
   const gt = D.gerekce ? (g => g[0] < 0 ? gerAd(g[0]) : (e.root === e.id ? 'Gerekçe: ' : 'Çatı gerekçesi: ') + g.map(gerAd).join(', '))(E[e.root].grs) : '';
-  const sub = [kt, par, kids, gt && `<span class="gt">${esc(gt)}</span>`, note || ''].filter(Boolean).join(' · ');
+  const sub = [__fonNot(e, ctx), kt, par, kids, gt && `<span class="gt">${esc(gt)}</span>`, note || ''].filter(Boolean).join(' · ');
   const st = ctx === 'obl' && YILDIZ && starOf(e.id) ? ' star' : '';
   return `<article class="row${OBL.on ? ' ob' : ''}${st}" tabindex="0" data-id="${e.id}"><div class="rmain">
       <div class="r1"><span class="nm">${esc(e.n)}</span><span class="typ">${esc(TYPES[e.t])}</span>${e.c ? `<span class="ctry">${esc(e.c)}</span>` : ''}</div>
@@ -2153,6 +2173,7 @@ function oblSort(res, ST = OS) { // res: [{e, x}] → sekmedeki sıralama (dış
     codes: (a, b) => b.m.size - a.m.size || b.e.lists.length - a.e.lists.length || byName(a, b),
     name: byName,
     kids: (a, b) => b.e.kidsN - a.e.kidsN || byName(a, b),
+    fon: (a, b) => __fv(b.e) - __fv(a.e) || byLists(a, b),
     yildiz: (a, b) => ySum(b.e.id) - ySum(a.e.id) || yN(b.e.id) - yN(a.e.id) || byLists(a, b),
     kume: UCS ? (a, b) => ySum(b.e.id) - ySum(a.e.id) || byLists(a, b) : byLists,              // kümede kart içi sıra: en çok listede geçen önce; dışa aktarma da bu sırayı alır
   }[ST.sort];
