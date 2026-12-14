@@ -4420,8 +4420,11 @@
   },
   "6484": {
    "ad": "Schwarz Group",
+   "ek": {
+    "durum": "Boykot"
+   },
    "hukum": "Boykot Mücahit",
-   "kapsam": false,
+   "kapsam": true,
    "metin": "Schwarz Group/Lidl, İsrail bağlantılı faaliyetler (Albaad/İsrail üretimi ürünler, İsrail teknoloji iş birliği) nedeniyle boykot listelerinde.",
    "url": "https://www.kolayboykot.com/marka/schwarz-group"
   },
@@ -5804,83 +5807,6 @@
    "kapsam": true,
    "metin": "Blackrock hisse sahipleri arasında yer alması, şirketin CEO sunun Hamas’ı terör örgütü olarak tanımlaması sebebiyle boykottur.",
    "url": "https://www.kolayboykot.com/marka/jordan-brand"
-  },
-  "8165": {
-   "ad": "Nike Air",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Blackrock hisse sahipleri arasında yer alması, şirketin CEO sunun Hamas’ı terör örgütü olarak tanımlaması sebebiyle boykottur.",
-   "url": "https://www.kolayboykot.com/marka/nike-air"
-  },
-  "8166": {
-   "ad": "Air Max",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Blackrock hisse sahipleri arasında yer alması, şirketin CEO sunun Hamas’ı terör örgütü olarak tanımlaması sebebiyle boykottur.",
-   "url": "https://www.kolayboykot.com/marka/air-max"
-  },
-  "8167": {
-   "ad": "Air Force 1",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Blackrock hisse sahipleri arasında yer alması, şirketin CEO sunun Hamas’ı terör örgütü olarak tanımlaması sebebiyle boykottur.",
-   "url": "https://www.kolayboykot.com/marka/air-force-1"
-  },
-  "8168": {
-   "ad": "Dunk",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Blackrock hisse sahipleri arasında yer alması, şirketin CEO sunun Hamas’ı terör örgütü olarak tanımlaması sebebiyle boykottur.",
-   "url": "https://www.kolayboykot.com/marka/dunk"
-  },
-  "8169": {
-   "ad": "Jordan 1",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Blackrock hisse sahipleri arasında yer alması, şirketin CEO sunun Hamas’ı terör örgütü olarak tanımlaması sebebiyle boykottur.",
-   "url": "https://www.kolayboykot.com/marka/jordan-1"
-  },
-  "8170": {
-   "ad": "Nike Pegasus",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Blackrock hisse sahipleri arasında yer alması, şirketin CEO sunun Hamas’ı terör örgütü olarak tanımlaması sebebiyle boykottur.",
-   "url": "https://www.kolayboykot.com/marka/nike-pegasus"
-  },
-  "8171": {
-   "ad": "Nike Vaporfly",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Blackrock hisse sahipleri arasında yer alması, şirketin CEO sunun Hamas’ı terör örgütü olarak tanımlaması sebebiyle boykottur.",
-   "url": "https://www.kolayboykot.com/marka/nike-vaporfly"
-  },
-  "8172": {
-   "ad": "Nike Alphafly",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Blackrock hisse sahipleri arasında yer alması, şirketin CEO sunun Hamas’ı terör örgütü olarak tanımlaması sebebiyle boykottur.",
-   "url": "https://www.kolayboykot.com/marka/nike-alphafly"
-  },
-  "8173": {
-   "ad": "Nike Free",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Blackrock hisse sahipleri arasında yer alması, şirketin CEO sunun Hamas’ı terör örgütü olarak tanımlaması sebebiyle boykottur.",
-   "url": "https://www.kolayboykot.com/marka/nike-free"
-  },
-  "8174": {
-   "ad": "Nike Zoom",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Blackrock hisse sahipleri arasında yer alması, şirketin CEO sunun Hamas’ı terör örgütü olarak tanımlaması sebebiyle boykottur.",
-   "url": "https://www.kolayboykot.com/marka/nike-zoom"
-  },
-  "8175": {
-   "ad": "Nike React",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Blackrock hisse sahipleri arasında yer alması, şirketin CEO sunun Hamas’ı terör örgütü olarak tanımlaması sebebiyle boykottur.",
-   "url": "https://www.kolayboykot.com/marka/nike-react"
   },
   "8176": {
    "ad": "Nike Dri-FIT",
@@ -7732,20 +7658,6 @@
    "metin": "Kraft Heinz şirketi birleşmeden önce İsrail’de ürün gamı genişletme çalışması yapmıştır. Ancak 2010’dan beri İsrail’deki operasyonlarıuyla ilgili net bir bilgi yok.",
    "url": "https://www.kolayboykot.com/marka/miracle-whip"
   },
-  "8368": {
-   "ad": "Velveeta Shells & Cheese",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Kraft Heinz şirketi birleşmeden önce İsrail’de ürün gamı genişletme çalışması yapmıştır. Ancak 2010’dan beri İsrail’deki operasyonlarıuyla ilgili net bir bilgi yok.",
-   "url": "https://www.kolayboykot.com/marka/velveeta-shells-cheese"
-  },
-  "8369": {
-   "ad": "Jell-O Pudding",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Kraft Heinz şirketi birleşmeden önce İsrail’de ürün gamı genişletme çalışması yapmıştır. Ancak 2010’dan beri İsrail’deki operasyonlarıuyla ilgili net bir bilgi yok.",
-   "url": "https://www.kolayboykot.com/marka/jell-o-pudding"
-  },
   "8370": {
    "ad": "Taco Bell at Home",
    "ek": {
@@ -7775,174 +7687,6 @@
    "kapsam": true,
    "metin": "Kraft Heinz şirketi birleşmeden önce İsrail’de ürün gamı genişletme çalışması yapmıştır. Ancak 2010’dan beri İsrail’deki operasyonlarıuyla ilgili net bir bilgi yok.",
    "url": "https://www.kolayboykot.com/marka/devour"
-  },
-  "8373": {
-   "ad": "Heinz Beanz",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Kraft Heinz şirketi birleşmeden önce İsrail’de ürün gamı genişletme çalışması yapmıştır. Ancak 2010’dan beri İsrail’deki operasyonlarıuyla ilgili net bir bilgi yok.",
-   "url": "https://www.kolayboykot.com/marka/heinz-beanz"
-  },
-  "8374": {
-   "ad": "Heinz Tomato Ketchup",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Kraft Heinz şirketi birleşmeden önce İsrail’de ürün gamı genişletme çalışması yapmıştır. Ancak 2010’dan beri İsrail’deki operasyonlarıuyla ilgili net bir bilgi yok.",
-   "url": "https://www.kolayboykot.com/marka/heinz-tomato-ketchup"
-  },
-  "8375": {
-   "ad": "Kraft Mac & Cheese",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Kraft Heinz şirketi birleşmeden önce İsrail’de ürün gamı genişletme çalışması yapmıştır. Ancak 2010’dan beri İsrail’deki operasyonlarıuyla ilgili net bir bilgi yok.",
-   "url": "https://www.kolayboykot.com/marka/kraft-mac-cheese"
-  },
-  "8376": {
-   "ad": "iPhone",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/iphone"
-  },
-  "8377": {
-   "ad": "iPad",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/ipad"
-  },
-  "8378": {
-   "ad": "MacBook Air",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/macbook-air"
-  },
-  "8379": {
-   "ad": "MacBook Pro",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/macbook-pro"
-  },
-  "8380": {
-   "ad": "iMac",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/imac"
-  },
-  "8381": {
-   "ad": "Mac mini",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/mac-mini"
-  },
-  "8382": {
-   "ad": "Mac Studio",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/mac-studio"
-  },
-  "8383": {
-   "ad": "Mac Pro",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/mac-pro"
-  },
-  "8384": {
-   "ad": "Apple Watch",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/apple-watch"
-  },
-  "8385": {
-   "ad": "Apple Watch Ultra",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/apple-watch-ultra"
-  },
-  "8386": {
-   "ad": "AirPods",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/airpods"
-  },
-  "8387": {
-   "ad": "AirPods Pro",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/airpods-pro"
-  },
-  "8388": {
-   "ad": "AirPods Max",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/airpods-max"
-  },
-  "8389": {
-   "ad": "Apple TV 4K",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/apple-tv-4k"
-  },
-  "8390": {
-   "ad": "HomePod",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/homepod"
-  },
-  "8391": {
-   "ad": "HomePod mini",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/homepod-mini"
-  },
-  "8392": {
-   "ad": "Apple Vision Pro",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/apple-vision-pro"
-  },
-  "8393": {
-   "ad": "Apple Pencil",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/apple-pencil"
-  },
-  "8394": {
-   "ad": "Magic Keyboard",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/magic-keyboard"
-  },
-  "8395": {
-   "ad": "Magic Mouse",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/magic-mouse"
-  },
-  "8396": {
-   "ad": "AirTag",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/airtag"
   },
   "8397": {
    "ad": "AppleCare",
@@ -7984,13 +7728,6 @@
    "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
    "url": "https://www.kolayboykot.com/marka/apple-arcade"
   },
-  "8401": {
-   "ad": "iCloud+",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/icloudplus"
-  },
   "8402": {
    "ad": "Apple Fitness+",
    "ek": {
@@ -8020,13 +7757,6 @@
    "kapsam": true,
    "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
    "url": "https://www.kolayboykot.com/marka/final-cut-pro"
-  },
-  "8405": {
-   "ad": "Logic Pro",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Apple Ceo’su Tim Cook, İsrail’deki yıkıcı saldırılardan dolayı derin üzüntü duyduğunu ve İsrail’deki yerleşimcilerin (işgalcilerin) yanında olduğunu açıkladı.",
-   "url": "https://www.kolayboykot.com/marka/logic-pro"
   },
   "8406": {
    "ad": "Mercedes-Benz",
@@ -8267,13 +7997,6 @@
    "kapsam": true,
    "metin": "Ekim 2023 sonrasında şirket yönetimi ve CEO düzeyi, İsrail'i açıkça destekleyen ve İsrail'deki çalışanlarına/ekosisteme dayanışma bildiren açıklamalar yayımlamış, Yale School of Management tarafından derlenen İsrail'i destekleyen şirketler listesine girmiştir.\nMerck KGaA, İsrail'de köklü bir geçmişe sahiptir (Yavne'deki Interlab ilaç geliştirme tesisi, Rehovot ve Kiryat Gat operasyonları). Ayrıca Yavne'de malzeme/yarı iletken teknolojileri için PMatX inovasyon kuluçka merkezini kurmuştur.",
    "url": "https://www.kolayboykot.com/marka/panacur"
-  },
-  "8430": {
-   "ad": "Aeris",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Ekim 2023 sonrasında şirket yönetimi ve CEO düzeyi, İsrail'i açıkça destekleyen ve İsrail'deki çalışanlarına/ekosisteme dayanışma bildiren açıklamalar yayımlamış, Yale School of Management tarafından derlenen İsrail'i destekleyen şirketler listesine girmiştir.\n\nMerck KGaA, İsrail'de köklü bir geçmişe sahiptir (Yavne'deki Interlab ilaç geliştirme tesisi, Rehovot ve Kiryat Gat operasyonları). Ayrıca Yavne'de malzeme/yarı iletken teknolojileri için PMatX inovasyon kuluçka merkezini kurmuştur.",
-   "url": "https://www.kolayboykot.com/marka/aeris"
   },
   "8431": {
    "ad": "Purex",
@@ -8584,146 +8307,6 @@
    "kapsam": true,
    "metin": "Novartis, İsrail merkezli biyoteknoloji girişimleri, kuluçka merkezleri ve akademik kurumlarla doğrudan klinik araştırma, veri analitiği ve biyofarmasötik geliştirme ortaklıkları yürütmektedir. Şirket, bölgedeki Ar-Ge operasyonlarıyla İsrail'in sağlık teknolojisi ve inovasyon altyapısına doğrudan sermaye ve know-how aktarmaktadır.",
    "url": "https://www.kolayboykot.com/marka/diovan"
-  },
-  "8462": {
-   "ad": "Papa Johns",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/papa-johns"
-  },
-  "8463": {
-   "ad": "Original Crust",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/original-crust"
-  },
-  "8464": {
-   "ad": "Epic Stuffed Crust",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/epic-stuffed-crust"
-  },
-  "8465": {
-   "ad": "Pan Pizza",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/pan-pizza"
-  },
-  "8466": {
-   "ad": "Papa Bowls",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/papa-bowls"
-  },
-  "8467": {
-   "ad": "Papadias",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/papadias"
-  },
-  "8468": {
-   "ad": "Papa Bites",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/papa-bites"
-  },
-  "8469": {
-   "ad": "Garlic Knots",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/garlic-knots"
-  },
-  "8470": {
-   "ad": "Cheesesticks",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/cheesesticks"
-  },
-  "8471": {
-   "ad": "Breadsticks",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/breadsticks"
-  },
-  "8472": {
-   "ad": "Wings",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/wings"
-  },
-  "8473": {
-   "ad": "Boneless Wings",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/boneless-wings"
-  },
-  "8474": {
-   "ad": "Garden Fresh Pizza",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/garden-fresh-pizza"
-  },
-  "8475": {
-   "ad": "The Works Pizza",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/the-works-pizza"
-  },
-  "8476": {
-   "ad": "Pepperoni Pizza",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/pepperoni-pizza"
-  },
-  "8477": {
-   "ad": "Cheese Pizza",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/cheese-pizza"
-  },
-  "8478": {
-   "ad": "BBQ Chicken Pizza",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/bbq-chicken-pizza"
-  },
-  "8479": {
-   "ad": "Tuscan Six Cheese Pizza",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/tuscan-six-cheese-pizza"
-  },
-  "8480": {
-   "ad": "Chocolate Chip Cookie",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/chocolate-chip-cookie"
-  },
-  "8481": {
-   "ad": "Cinnamon Pull Aparts",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İsrail’in Gazze’ye saldırısı sırasında IDF askerlerine yemek desteği vererek açıkça İsrail’e destek göstermiştir.",
-   "url": "https://www.kolayboykot.com/marka/cinnamon-pull-aparts"
   },
   "8482": {
    "ad": "Papa Rewards",
@@ -9275,55 +8858,6 @@
    "metin": "Sahibi olduğu Burger King İsrail, İsrailli militanlara ücretsiz yiyecek ve içecek sağlayarak IDF'yi destekliyor. Referans için instagram yayınlarına bakın (çevir'e tıklayın). Burger King, Restaurant Brands International bünyesindeki firmalardan birisidir.",
    "url": "https://www.kolayboykot.com/marka/bk-caf"
   },
-  "8538": {
-   "ad": "Whopper",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Sahibi olduğu Burger King İsrail, İsrailli militanlara ücretsiz yiyecek ve içecek sağlayarak IDF'yi destekliyor. Referans için instagram yayınlarına bakın (çevir'e tıklayın). Burger King, Restaurant Brands International bünyesindeki firmalardan birisidir.",
-   "url": "https://www.kolayboykot.com/marka/whopper"
-  },
-  "8539": {
-   "ad": "Chicken Fries",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Sahibi olduğu Burger King İsrail, İsrailli militanlara ücretsiz yiyecek ve içecek sağlayarak IDF'yi destekliyor. Referans için instagram yayınlarına bakın (çevir'e tıklayın). Burger King, Restaurant Brands International bünyesindeki firmalardan birisidir.",
-   "url": "https://www.kolayboykot.com/marka/chicken-fries"
-  },
-  "8540": {
-   "ad": "Tim Hortons Iced Capp",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Sahibi olduğu Burger King İsrail, İsrailli militanlara ücretsiz yiyecek ve içecek sağlayarak IDF'yi destekliyor. Referans için instagram yayınlarına bakın (çevir'e tıklayın). Burger King, Restaurant Brands International bünyesindeki firmalardan birisidir.",
-   "url": "https://www.kolayboykot.com/marka/tim-hortons-iced-capp"
-  },
-  "8541": {
-   "ad": "Timbits",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Sahibi olduğu Burger King İsrail, İsrailli militanlara ücretsiz yiyecek ve içecek sağlayarak IDF'yi destekliyor. Referans için instagram yayınlarına bakın (çevir'e tıklayın). Burger King, Restaurant Brands International bünyesindeki firmalardan birisidir.",
-   "url": "https://www.kolayboykot.com/marka/timbits"
-  },
-  "8542": {
-   "ad": "Popeyes Chicken Sandwich",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Sahibi olduğu Burger King İsrail, İsrailli militanlara ücretsiz yiyecek ve içecek sağlayarak IDF'yi destekliyor. Referans için instagram yayınlarına bakın (çevir'e tıklayın). Burger King, Restaurant Brands International bünyesindeki firmalardan birisidir.",
-   "url": "https://www.kolayboykot.com/marka/popeyes-chicken-sandwich"
-  },
-  "8543": {
-   "ad": "Popeyes Wings",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Sahibi olduğu Burger King İsrail, İsrailli militanlara ücretsiz yiyecek ve içecek sağlayarak IDF'yi destekliyor. Referans için instagram yayınlarına bakın (çevir'e tıklayın). Burger King, Restaurant Brands International bünyesindeki firmalardan birisidir.",
-   "url": "https://www.kolayboykot.com/marka/popeyes-wings"
-  },
-  "8544": {
-   "ad": "Firehouse Subs Hook & Ladder",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Sahibi olduğu Burger King İsrail, İsrailli militanlara ücretsiz yiyecek ve içecek sağlayarak IDF'yi destekliyor. Referans için instagram yayınlarına bakın (çevir'e tıklayın). Burger King, Restaurant Brands International bünyesindeki firmalardan birisidir.",
-   "url": "https://www.kolayboykot.com/marka/firehouse-subs-hook-ladder"
-  },
   "8545": {
    "ad": "Burger King Royal Perks",
    "ek": {
@@ -9333,13 +8867,6 @@
    "kapsam": true,
    "metin": "Sahibi olduğu Burger King İsrail, İsrailli militanlara ücretsiz yiyecek ve içecek sağlayarak IDF'yi destekliyor. Referans için instagram yayınlarına bakın (çevir'e tıklayın). Burger King, Restaurant Brands International bünyesindeki firmalardan birisidir.",
    "url": "https://www.kolayboykot.com/marka/burger-king-royal-perks"
-  },
-  "8546": {
-   "ad": "Tim Hortons Rewards",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Sahibi olduğu Burger King İsrail, İsrailli militanlara ücretsiz yiyecek ve içecek sağlayarak IDF'yi destekliyor. Referans için instagram yayınlarına bakın (çevir'e tıklayın). Burger King, Restaurant Brands International bünyesindeki firmalardan birisidir.",
-   "url": "https://www.kolayboykot.com/marka/tim-hortons-rewards"
   },
   "8547": {
    "ad": "AJI-NO-MOTO",
@@ -9841,13 +9368,6 @@
    "metin": "Johnson&Johnson firması, Yale’e mail atarak desteğini belirtti. Mailde antisemitizme karşı olduklarını, Hamas’ın terörist faaliyetlerini kınadıklarını belirtttiler.",
    "url": "https://www.kolayboykot.com/marka/raid-essentials"
   },
-  "8598": {
-   "ad": "Scrubbing Bubbles Bathroom Grime Fighter",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Johnson&Johnson firması, Yale’e mail atarak desteğini belirtti. Mailde antisemitizme karşı olduklarını, Hamas’ın terörist faaliyetlerini kınadıklarını belirtttiler.",
-   "url": "https://www.kolayboykot.com/marka/scrubbing-bubbles-bathroom-grime-fighter"
-  },
   "8599": {
    "ad": "Kaufland",
    "ek": {
@@ -10037,104 +9557,6 @@
    "kapsam": true,
    "metin": "Schwarz Group/Lidl, İsrail bağlantılı faaliyetler (Albaad/İsrail üretimi ürünler, İsrail teknoloji iş birliği) nedeniyle boykot listelerinde.",
    "url": "https://www.kolayboykot.com/marka/pilos"
-  },
-  "8622": {
-   "ad": "Frappuccino",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Starbucks, Amerika’nın çok uluslu bir kafe zinciridir. Starbucks, Afganistan ve Irak’taki ABD üslerinde ve Guantanamo Körfezi’ndeki yasadışı işkence merkezinde satış noktaları açmıştır. Starbucks aynı zamanda İsrail için bağış toplama etkinliklerine de sponsorluk yapıyor.",
-   "url": "https://www.kolayboykot.com/marka/frappuccino"
-  },
-  "8623": {
-   "ad": "Doubleshot",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Starbucks, Amerika’nın çok uluslu bir kafe zinciridir. Starbucks, Afganistan ve Irak’taki ABD üslerinde ve Guantanamo Körfezi’ndeki yasadışı işkence merkezinde satış noktaları açmıştır. Starbucks aynı zamanda İsrail için bağış toplama etkinliklerine de sponsorluk yapıyor.",
-   "url": "https://www.kolayboykot.com/marka/doubleshot"
-  },
-  "8624": {
-   "ad": "Starbucks Blonde Roast",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Starbucks, Amerika’nın çok uluslu bir kafe zinciridir. Starbucks, Afganistan ve Irak’taki ABD üslerinde ve Guantanamo Körfezi’ndeki yasadışı işkence merkezinde satış noktaları açmıştır. Starbucks aynı zamanda İsrail için bağış toplama etkinliklerine de sponsorluk yapıyor.",
-   "url": "https://www.kolayboykot.com/marka/starbucks-blonde-roast"
-  },
-  "8625": {
-   "ad": "Pike Place Roast",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Starbucks, Amerika’nın çok uluslu bir kafe zinciridir. Starbucks, Afganistan ve Irak’taki ABD üslerinde ve Guantanamo Körfezi’ndeki yasadışı işkence merkezinde satış noktaları açmıştır. Starbucks aynı zamanda İsrail için bağış toplama etkinliklerine de sponsorluk yapıyor.",
-   "url": "https://www.kolayboykot.com/marka/pike-place-roast"
-  },
-  "8626": {
-   "ad": "Caffè Verona",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Starbucks, Amerika’nın çok uluslu bir kafe zinciridir. Starbucks, Afganistan ve Irak’taki ABD üslerinde ve Guantanamo Körfezi’ndeki yasadışı işkence merkezinde satış noktaları açmıştır. Starbucks aynı zamanda İsrail için bağış toplama etkinliklerine de sponsorluk yapıyor.",
-   "url": "https://www.kolayboykot.com/marka/caff-verona"
-  },
-  "8627": {
-   "ad": "House Blend",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Starbucks, Amerika’nın çok uluslu bir kafe zinciridir. Starbucks, Afganistan ve Irak’taki ABD üslerinde ve Guantanamo Körfezi’ndeki yasadışı işkence merkezinde satış noktaları açmıştır. Starbucks aynı zamanda İsrail için bağış toplama etkinliklerine de sponsorluk yapıyor.",
-   "url": "https://www.kolayboykot.com/marka/house-blend"
-  },
-  "8628": {
-   "ad": "Veranda Blend",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Starbucks, Amerika’nın çok uluslu bir kafe zinciridir. Starbucks, Afganistan ve Irak’taki ABD üslerinde ve Guantanamo Körfezi’ndeki yasadışı işkence merkezinde satış noktaları açmıştır. Starbucks aynı zamanda İsrail için bağış toplama etkinliklerine de sponsorluk yapıyor.",
-   "url": "https://www.kolayboykot.com/marka/veranda-blend"
-  },
-  "8629": {
-   "ad": "Espresso Roast",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Starbucks, Amerika’nın çok uluslu bir kafe zinciridir. Starbucks, Afganistan ve Irak’taki ABD üslerinde ve Guantanamo Körfezi’ndeki yasadışı işkence merkezinde satış noktaları açmıştır. Starbucks aynı zamanda İsrail için bağış toplama etkinliklerine de sponsorluk yapıyor.",
-   "url": "https://www.kolayboykot.com/marka/espresso-roast"
-  },
-  "8630": {
-   "ad": "Cold Brew",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Starbucks, Amerika’nın çok uluslu bir kafe zinciridir. Starbucks, Afganistan ve Irak’taki ABD üslerinde ve Guantanamo Körfezi’ndeki yasadışı işkence merkezinde satış noktaları açmıştır. Starbucks aynı zamanda İsrail için bağış toplama etkinliklerine de sponsorluk yapıyor.",
-   "url": "https://www.kolayboykot.com/marka/cold-brew"
-  },
-  "8631": {
-   "ad": "Nitro Cold Brew",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Starbucks, Amerika’nın çok uluslu bir kafe zinciridir. Starbucks, Afganistan ve Irak’taki ABD üslerinde ve Guantanamo Körfezi’ndeki yasadışı işkence merkezinde satış noktaları açmıştır. Starbucks aynı zamanda İsrail için bağış toplama etkinliklerine de sponsorluk yapıyor.",
-   "url": "https://www.kolayboykot.com/marka/nitro-cold-brew"
-  },
-  "8632": {
-   "ad": "Oleato",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Starbucks, Amerika’nın çok uluslu bir kafe zinciridir. Starbucks, Afganistan ve Irak’taki ABD üslerinde ve Guantanamo Körfezi’ndeki yasadışı işkence merkezinde satış noktaları açmıştır. Starbucks aynı zamanda İsrail için bağış toplama etkinliklerine de sponsorluk yapıyor.",
-   "url": "https://www.kolayboykot.com/marka/oleato"
-  },
-  "8633": {
-   "ad": "Teavana",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Starbucks, Amerika’nın çok uluslu bir kafe zinciridir. Starbucks, Afganistan ve Irak’taki ABD üslerinde ve Guantanamo Körfezi’ndeki yasadışı işkence merkezinde satış noktaları açmıştır. Starbucks aynı zamanda İsrail için bağış toplama etkinliklerine de sponsorluk yapıyor.",
-   "url": "https://www.kolayboykot.com/marka/teavana"
-  },
-  "8634": {
-   "ad": "Evolution Fresh",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Starbucks, Amerika’nın çok uluslu bir kafe zinciridir. Starbucks, Afganistan ve Irak’taki ABD üslerinde ve Guantanamo Körfezi’ndeki yasadışı işkence merkezinde satış noktaları açmıştır. Starbucks aynı zamanda İsrail için bağış toplama etkinliklerine de sponsorluk yapıyor.",
-   "url": "https://www.kolayboykot.com/marka/evolution-fresh"
-  },
-  "8635": {
-   "ad": "Seattle's Best Coffee",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Starbucks, Amerika’nın çok uluslu bir kafe zinciridir. Starbucks, Afganistan ve Irak’taki ABD üslerinde ve Guantanamo Körfezi’ndeki yasadışı işkence merkezinde satış noktaları açmıştır. Starbucks aynı zamanda İsrail için bağış toplama etkinliklerine de sponsorluk yapıyor.",
-   "url": "https://www.kolayboykot.com/marka/seattle-s-best-coffee"
   },
   "8638": {
    "ad": "Coca-Cola Zero Sugar",
@@ -10796,27 +10218,6 @@
    "metin": "Mattel CEOsu olan Ynon Kreiz israil doğumlu bir iş adamıdır. Ynon Kreiz, yaptığı basın açıklamasında ’Hamas’ın İsrail’deki vahşi saldırılarını kınıyoruz. Bu vahşet gelecek nesiller üzerinde yıkıcı bir etkiye sahip olacaktır.",
    "url": "https://www.kolayboykot.com/marka/uno-flip"
   },
-  "8704": {
-   "ad": "Hot Wheels Monster Trucks",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Mattel CEOsu olan Ynon Kreiz israil doğumlu bir iş adamıdır. Ynon Kreiz, yaptığı basın açıklamasında ’Hamas’ın İsrail’deki vahşi saldırılarını kınıyoruz. Bu vahşet gelecek nesiller üzerinde yıkıcı bir etkiye sahip olacaktır.",
-   "url": "https://www.kolayboykot.com/marka/hot-wheels-monster-trucks"
-  },
-  "8705": {
-   "ad": "Barbie Dreamhouse",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Mattel CEOsu olan Ynon Kreiz israil doğumlu bir iş adamıdır. Ynon Kreiz, yaptığı basın açıklamasında ’Hamas’ın İsrail’deki vahşi saldırılarını kınıyoruz. Bu vahşet gelecek nesiller üzerinde yıkıcı bir etkiye sahip olacaktır.",
-   "url": "https://www.kolayboykot.com/marka/barbie-dreamhouse"
-  },
-  "8706": {
-   "ad": "Fisher-Price Little Snoopy",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Mattel CEOsu olan Ynon Kreiz israil doğumlu bir iş adamıdır. Ynon Kreiz, yaptığı basın açıklamasında ’Hamas’ın İsrail’deki vahşi saldırılarını kınıyoruz. Bu vahşet gelecek nesiller üzerinde yıkıcı bir etkiye sahip olacaktır.",
-   "url": "https://www.kolayboykot.com/marka/fisher-price-little-snoopy"
-  },
   "8707": {
    "ad": "Country Crock",
    "ek": {
@@ -11056,62 +10457,6 @@
    "kapsam": true,
    "metin": "VF Corporation, birçok markayı bünyesinde barındıran Amerikan giyim şirketidir. The North Face, 2000’de VF tarafından satın alındı. VF Corporation ayrıca Vans’ın da ana şirketidir ve 1997’de kurulan İsrail merkezli yan kuruluşu VF Israel (Apparel) Ltd.’ye sahiptir.",
    "url": "https://www.kolayboykot.com/marka/smartwool"
-  },
-  "8732": {
-   "ad": "Vans Old Skool",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "VF Corporation, birçok markayı bünyesinde barındıran Amerikan giyim şirketidir. The North Face, 2000’de VF tarafından satın alındı. VF Corporation ayrıca Vans’ın da ana şirketidir ve 1997’de kurulan İsrail merkezli yan kuruluşu VF Israel (Apparel) Ltd.’ye sahiptir.",
-   "url": "https://www.kolayboykot.com/marka/vans-old-skool"
-  },
-  "8733": {
-   "ad": "Vans Authentic",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "VF Corporation, birçok markayı bünyesinde barındıran Amerikan giyim şirketidir. The North Face, 2000’de VF tarafından satın alındı. VF Corporation ayrıca Vans’ın da ana şirketidir ve 1997’de kurulan İsrail merkezli yan kuruluşu VF Israel (Apparel) Ltd.’ye sahiptir.",
-   "url": "https://www.kolayboykot.com/marka/vans-authentic"
-  },
-  "8734": {
-   "ad": "The North Face Summit Series",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "VF Corporation, birçok markayı bünyesinde barındıran Amerikan giyim şirketidir. The North Face, 2000’de VF tarafından satın alındı. VF Corporation ayrıca Vans’ın da ana şirketidir ve 1997’de kurulan İsrail merkezli yan kuruluşu VF Israel (Apparel) Ltd.’ye sahiptir.",
-   "url": "https://www.kolayboykot.com/marka/the-north-face-summit-series"
-  },
-  "8735": {
-   "ad": "The North Face ThermoBall",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "VF Corporation, birçok markayı bünyesinde barındıran Amerikan giyim şirketidir. The North Face, 2000’de VF tarafından satın alındı. VF Corporation ayrıca Vans’ın da ana şirketidir ve 1997’de kurulan İsrail merkezli yan kuruluşu VF Israel (Apparel) Ltd.’ye sahiptir.",
-   "url": "https://www.kolayboykot.com/marka/the-north-face-thermoball"
-  },
-  "8736": {
-   "ad": "Timberland Premium 6-Inch Boot",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "VF Corporation, birçok markayı bünyesinde barındıran Amerikan giyim şirketidir. The North Face, 2000’de VF tarafından satın alındı. VF Corporation ayrıca Vans’ın da ana şirketidir ve 1997’de kurulan İsrail merkezli yan kuruluşu VF Israel (Apparel) Ltd.’ye sahiptir.",
-   "url": "https://www.kolayboykot.com/marka/timberland-premium-6-inch-boot"
-  },
-  "8737": {
-   "ad": "Altra Lone Peak",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "VF Corporation, birçok markayı bünyesinde barındıran Amerikan giyim şirketidir. The North Face, 2000’de VF tarafından satın alındı. VF Corporation ayrıca Vans’ın da ana şirketidir ve 1997’de kurulan İsrail merkezli yan kuruluşu VF Israel (Apparel) Ltd.’ye sahiptir.",
-   "url": "https://www.kolayboykot.com/marka/altra-lone-peak"
-  },
-  "8738": {
-   "ad": "JanSport SuperBreak",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "VF Corporation, birçok markayı bünyesinde barındıran Amerikan giyim şirketidir. The North Face, 2000’de VF tarafından satın alındı. VF Corporation ayrıca Vans’ın da ana şirketidir ve 1997’de kurulan İsrail merkezli yan kuruluşu VF Israel (Apparel) Ltd.’ye sahiptir.",
-   "url": "https://www.kolayboykot.com/marka/jansport-superbreak"
-  },
-  "8739": {
-   "ad": "Kipling Seoul",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "VF Corporation, birçok markayı bünyesinde barındıran Amerikan giyim şirketidir. The North Face, 2000’de VF tarafından satın alındı. VF Corporation ayrıca Vans’ın da ana şirketidir ve 1997’de kurulan İsrail merkezli yan kuruluşu VF Israel (Apparel) Ltd.’ye sahiptir.",
-   "url": "https://www.kolayboykot.com/marka/kipling-seoul"
   },
   "8740": {
    "ad": "Volkswagen Commercial Vehicles",
@@ -11723,41 +11068,6 @@
    "metin": "Gazze’deki çatışmaların ardından birçok küresel teknoloji lideri İsrail’e destek açıklamalarında bulundu. Elon Musk’tan sonra Meta CEO’su Mark Zuckerberg ve Google CEO’su Sundar Pichai de İsrail’e destek verdi. Zuckerberg, Hamas’ın saldırılarını \"saf kötülük\" olarak nitelendirip önceliğinin çalışanlarının güvenliği olduğunu belirtti.",
    "url": "https://www.kolayboykot.com/marka/facebook-marketplace"
   },
-  "8801": {
-   "ad": "Windows",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/windows"
-  },
-  "8802": {
-   "ad": "Microsoft 365",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/microsoft-365"
-  },
-  "8803": {
-   "ad": "Word",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/word"
-  },
-  "8804": {
-   "ad": "Excel",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/excel"
-  },
-  "8805": {
-   "ad": "PowerPoint",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/powerpoint"
-  },
   "8806": {
    "ad": "Outlook",
    "ek": {
@@ -11788,69 +11098,6 @@
    "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
    "url": "https://www.kolayboykot.com/marka/onedrive"
   },
-  "8809": {
-   "ad": "SharePoint",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/sharepoint"
-  },
-  "8810": {
-   "ad": "Dynamics 365",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/dynamics-365"
-  },
-  "8811": {
-   "ad": "Azure",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/azure"
-  },
-  "8812": {
-   "ad": "GitHub",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/github"
-  },
-  "8813": {
-   "ad": "Visual Studio",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/visual-studio"
-  },
-  "8814": {
-   "ad": "Visual Studio Code",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/visual-studio-code"
-  },
-  "8815": {
-   "ad": "SQL Server",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/sql-server"
-  },
-  "8816": {
-   "ad": "Power BI",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/power-bi"
-  },
-  "8817": {
-   "ad": "Power Platform",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/power-platform"
-  },
   "8818": {
    "ad": "Xbox",
    "ek": {
@@ -11860,13 +11107,6 @@
    "kapsam": true,
    "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
    "url": "https://www.kolayboykot.com/marka/xbox"
-  },
-  "8819": {
-   "ad": "Xbox Game Pass",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/xbox-game-pass"
   },
   "8820": {
    "ad": "Minecraft",
@@ -11888,27 +11128,6 @@
    "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
    "url": "https://www.kolayboykot.com/marka/surface"
   },
-  "8822": {
-   "ad": "Copilot",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/copilot"
-  },
-  "8823": {
-   "ad": "Microsoft Defender",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/microsoft-defender"
-  },
-  "8824": {
-   "ad": "Bing",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/bing"
-  },
   "8825": {
    "ad": "Edge",
    "ek": {
@@ -11928,27 +11147,6 @@
    "kapsam": true,
    "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
    "url": "https://www.kolayboykot.com/marka/dynamics"
-  },
-  "8827": {
-   "ad": "Nuance",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/nuance"
-  },
-  "8828": {
-   "ad": "Activision Blizzard",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/activision-blizzard"
-  },
-  "8829": {
-   "ad": "Bethesda",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Microsoft, İsrail’de yaklaşık 2000 kişiyi istihdam etmekte ve yöneticileri İsrail’e açık destek vermektedir. CEO Satya Nadella, “İsrail’in yanındayız” açıklamasında bulunmuştur. Ayrıca Microsoft’un en büyük hissedarları arasında Yahudi sermayesiyle anılan BlackRock ve Vanguard gibi şirketler yer almaktadır. Bu nedenle Microsoft ürünlerinden mümkün olduğunca uzak durulmalıdır.",
-   "url": "https://www.kolayboykot.com/marka/bethesda"
   },
   "8830": {
    "ad": "Adidas Originals",
@@ -12019,76 +11217,6 @@
    "kapsam": true,
    "metin": "Adidas, İsrailli tekstil firması Delta Galil Industries ile ortaklık kurmuştur. Delta Galil, Tel Aviv merkezli ve dünya çapında fabrikaları bulunan bir şirkettir. Adidas, 17 Ekim 2023’te Hamas’ın direnişini terör saldırısı olarak nitelendiren 100’den fazla Alman şirket arasında yer almış ve Axel Springer medyasındaki Yahudi karşıtlığına karşı kampanyaya katılmıştır.",
    "url": "https://www.kolayboykot.com/marka/adidas-five-ten"
-  },
-  "8837": {
-   "ad": "Adizero",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Adidas, İsrailli tekstil firması Delta Galil Industries ile ortaklık kurmuştur. Delta Galil, Tel Aviv merkezli ve dünya çapında fabrikaları bulunan bir şirkettir. Adidas, 17 Ekim 2023’te Hamas’ın direnişini terör saldırısı olarak nitelendiren 100’den fazla Alman şirket arasında yer almış ve Axel Springer medyasındaki Yahudi karşıtlığına karşı kampanyaya katılmıştır.",
-   "url": "https://www.kolayboykot.com/marka/adizero"
-  },
-  "8838": {
-   "ad": "Ultraboost",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Adidas, İsrailli tekstil firması Delta Galil Industries ile ortaklık kurmuştur. Delta Galil, Tel Aviv merkezli ve dünya çapında fabrikaları bulunan bir şirkettir. Adidas, 17 Ekim 2023’te Hamas’ın direnişini terör saldırısı olarak nitelendiren 100’den fazla Alman şirket arasında yer almış ve Axel Springer medyasındaki Yahudi karşıtlığına karşı kampanyaya katılmıştır.",
-   "url": "https://www.kolayboykot.com/marka/ultraboost"
-  },
-  "8839": {
-   "ad": "Superstar",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Adidas, İsrailli tekstil firması Delta Galil Industries ile ortaklık kurmuştur. Delta Galil, Tel Aviv merkezli ve dünya çapında fabrikaları bulunan bir şirkettir. Adidas, 17 Ekim 2023’te Hamas’ın direnişini terör saldırısı olarak nitelendiren 100’den fazla Alman şirket arasında yer almış ve Axel Springer medyasındaki Yahudi karşıtlığına karşı kampanyaya katılmıştır.",
-   "url": "https://www.kolayboykot.com/marka/superstar"
-  },
-  "8840": {
-   "ad": "Stan Smith",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Adidas, İsrailli tekstil firması Delta Galil Industries ile ortaklık kurmuştur. Delta Galil, Tel Aviv merkezli ve dünya çapında fabrikaları bulunan bir şirkettir. Adidas, 17 Ekim 2023’te Hamas’ın direnişini terör saldırısı olarak nitelendiren 100’den fazla Alman şirket arasında yer almış ve Axel Springer medyasındaki Yahudi karşıtlığına karşı kampanyaya katılmıştır.",
-   "url": "https://www.kolayboykot.com/marka/stan-smith"
-  },
-  "8841": {
-   "ad": "Gazelle",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Adidas, İsrailli tekstil firması Delta Galil Industries ile ortaklık kurmuştur. Delta Galil, Tel Aviv merkezli ve dünya çapında fabrikaları bulunan bir şirkettir. Adidas, 17 Ekim 2023’te Hamas’ın direnişini terör saldırısı olarak nitelendiren 100’den fazla Alman şirket arasında yer almış ve Axel Springer medyasındaki Yahudi karşıtlığına karşı kampanyaya katılmıştır.",
-   "url": "https://www.kolayboykot.com/marka/gazelle"
-  },
-  "8842": {
-   "ad": "Campus",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Adidas, İsrailli tekstil firması Delta Galil Industries ile ortaklık kurmuştur. Delta Galil, Tel Aviv merkezli ve dünya çapında fabrikaları bulunan bir şirkettir. Adidas, 17 Ekim 2023’te Hamas’ın direnişini terör saldırısı olarak nitelendiren 100’den fazla Alman şirket arasında yer almış ve Axel Springer medyasındaki Yahudi karşıtlığına karşı kampanyaya katılmıştır.",
-   "url": "https://www.kolayboykot.com/marka/campus"
-  },
-  "8843": {
-   "ad": "Copa",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Adidas, İsrailli tekstil firması Delta Galil Industries ile ortaklık kurmuştur. Delta Galil, Tel Aviv merkezli ve dünya çapında fabrikaları bulunan bir şirkettir. Adidas, 17 Ekim 2023’te Hamas’ın direnişini terör saldırısı olarak nitelendiren 100’den fazla Alman şirket arasında yer almış ve Axel Springer medyasındaki Yahudi karşıtlığına karşı kampanyaya katılmıştır.",
-   "url": "https://www.kolayboykot.com/marka/copa"
-  },
-  "8844": {
-   "ad": "X Crazyfast",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Adidas, İsrailli tekstil firması Delta Galil Industries ile ortaklık kurmuştur. Delta Galil, Tel Aviv merkezli ve dünya çapında fabrikaları bulunan bir şirkettir. Adidas, 17 Ekim 2023’te Hamas’ın direnişini terör saldırısı olarak nitelendiren 100’den fazla Alman şirket arasında yer almış ve Axel Springer medyasındaki Yahudi karşıtlığına karşı kampanyaya katılmıştır.",
-   "url": "https://www.kolayboykot.com/marka/x-crazyfast"
-  },
-  "8845": {
-   "ad": "F50",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Adidas, İsrailli tekstil firması Delta Galil Industries ile ortaklık kurmuştur. Delta Galil, Tel Aviv merkezli ve dünya çapında fabrikaları bulunan bir şirkettir. Adidas, 17 Ekim 2023’te Hamas’ın direnişini terör saldırısı olarak nitelendiren 100’den fazla Alman şirket arasında yer almış ve Axel Springer medyasındaki Yahudi karşıtlığına karşı kampanyaya katılmıştır.",
-   "url": "https://www.kolayboykot.com/marka/f50"
-  },
-  "8846": {
-   "ad": "Adilette",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Adidas, İsrailli tekstil firması Delta Galil Industries ile ortaklık kurmuştur. Delta Galil, Tel Aviv merkezli ve dünya çapında fabrikaları bulunan bir şirkettir. Adidas, 17 Ekim 2023’te Hamas’ın direnişini terör saldırısı olarak nitelendiren 100’den fazla Alman şirket arasında yer almış ve Axel Springer medyasındaki Yahudi karşıtlığına karşı kampanyaya katılmıştır.",
-   "url": "https://www.kolayboykot.com/marka/adilette"
   },
   "8848": {
    "ad": "Raffaello",
@@ -12360,27 +11488,6 @@
    "metin": "İtalyan-Hollanda ortaklı Perfetti Van Melle’ye ait. Aynı şirketin markası Mentos, geçmişte \"I Love Israel\" temalı ürünlerle gündeme gelmişti.",
    "url": "https://www.kolayboykot.com/marka/brooklyn"
   },
-  "8885": {
-   "ad": "Mentos Pure Fresh",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İtalyan-Hollanda ortaklı Perfetti Van Melle’ye ait. Aynı şirketin markası Mentos, geçmişte \"I Love Israel\" temalı ürünlerle gündeme gelmişti.",
-   "url": "https://www.kolayboykot.com/marka/mentos-pure-fresh"
-  },
-  "8886": {
-   "ad": "Mentos Gum",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İtalyan-Hollanda ortaklı Perfetti Van Melle’ye ait. Aynı şirketin markası Mentos, geçmişte \"I Love Israel\" temalı ürünlerle gündeme gelmişti.",
-   "url": "https://www.kolayboykot.com/marka/mentos-gum"
-  },
-  "8888": {
-   "ad": "Chupa Chups Crazy Dips",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İtalyan-Hollanda ortaklı Perfetti Van Melle’ye ait. Aynı şirketin markası Mentos, geçmişte \"I Love Israel\" temalı ürünlerle gündeme gelmişti.",
-   "url": "https://www.kolayboykot.com/marka/chupa-chups-crazy-dips"
-  },
   "8889": {
    "ad": "Look-O-Look",
    "ek": {
@@ -12390,13 +11497,6 @@
    "kapsam": true,
    "metin": "İtalyan-Hollanda ortaklı Perfetti Van Melle’ye ait. Aynı şirketin markası Mentos, geçmişte \"I Love Israel\" temalı ürünlerle gündeme gelmişti.",
    "url": "https://www.kolayboykot.com/marka/look-o-look"
-  },
-  "8890": {
-   "ad": "Big Babol Bubble Gum",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "İtalyan-Hollanda ortaklı Perfetti Van Melle’ye ait. Aynı şirketin markası Mentos, geçmişte \"I Love Israel\" temalı ürünlerle gündeme gelmişti.",
-   "url": "https://www.kolayboykot.com/marka/big-babol-bubble-gum"
   },
   "8891": {
    "ad": "Scotch",
@@ -12777,13 +11877,6 @@
    "kapsam": true,
    "metin": "Vileda’nın sahibi Freudenberg Grup, İsrail’in deniz suyu arıtma tesislerini yapan şirketin de aynı zamanda sahibidir.",
    "url": "https://www.kolayboykot.com/marka/viledon"
-  },
-  "8931": {
-   "ad": "Vileda Infinity",
-   "hukum": "Seviyesiz",
-   "kapsam": false,
-   "metin": "Vileda’nın sahibi Freudenberg Grup, İsrail’in deniz suyu arıtma tesislerini yapan şirketin de aynı zamanda sahibidir.",
-   "url": "https://www.kolayboykot.com/marka/vileda-infinity"
   },
   "8932": {
    "ad": "Rubbermaid",
@@ -14628,8 +13721,8 @@
  },
  "kaynak": "kb",
  "meta": {
-  "marka": 1502
+  "marka": 1372
  },
- "parmak_izi": "97b3abf0e012c354f87a20bdd40d6f4c51f473dec7cb556291070976ae4f6f36",
- "tarih": "2026-12-07T19:17:17+03:00"
+ "parmak_izi": "1bd7472f282659db4190c187cd7e3c52269e18dcc60492d5049b4a76609378b9",
+ "tarih": "2026-12-14T14:06:33+03:00"
 }

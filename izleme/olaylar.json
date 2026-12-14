@@ -1,5 +1,1324 @@
 [
  {
+  "id": "2026-12-14|kb|6484|ekleme",
+  "tespit": "2026-12-14",
+  "liste": "kb",
+  "kimlik": "6484",
+  "marka": "Schwarz Group",
+  "cati": null,
+  "tur": "ekleme",
+  "url": "https://www.kolayboykot.com/marka/schwarz-group",
+  "sonraki": "Boykot Mücahit",
+  "kapsam": "girdi"
+ },
+ {
+  "id": "2026-12-14|bykt|Q2aFq1nh4UulxPm19tYf|seviye_yukseltme",
+  "tespit": "2026-12-14",
+  "liste": "bykt",
+  "kimlik": "Q2aFq1nh4UulxPm19tYf",
+  "marka": "Yandex",
+  "cati": "MKAO Yandex",
+  "tur": "seviye_yukseltme",
+  "url": "https://bykt.org/marka/yandex",
+  "onceki": "Alınabilir",
+  "sonraki": "İnsafa Bağlı",
+  "kapsam": "girdi",
+  "tarih": "2026-12-14"
+ },
+ {
+  "id": "2026-12-14|bykt|S1JLY8dSE9dHBteaDH3A|seviye_dusurme",
+  "tespit": "2026-12-14",
+  "liste": "bykt",
+  "kimlik": "S1JLY8dSE9dHBteaDH3A",
+  "marka": "TOGG",
+  "cati": "Türkiye Varlık Fonu (%35), Turkcell (%34), BMC (%23), TOBB (%8)",
+  "tur": "seviye_dusurme",
+  "url": "https://bykt.org/marka/togg",
+  "onceki": "Kesin Boykot",
+  "sonraki": "İnsafa Bağlı",
+  "tarih": "2026-12-14"
+ },
+ {
+  "id": "2026-12-14|bykt|S1JLY8dSE9dHBteaDH3A|metin",
+  "tespit": "2026-12-14",
+  "liste": "bykt",
+  "kimlik": "S1JLY8dSE9dHBteaDH3A",
+  "marka": "TOGG",
+  "cati": "Türkiye Varlık Fonu (%35), Turkcell (%34), BMC (%23), TOBB (%8)",
+  "tur": "metin",
+  "url": "https://bykt.org/marka/togg",
+  "fark": {
+   "p": [
+    [
+     "-",
+     "Togg bir \"Türkiye'nin Otomobili\" projesidir ancak ticari bir şirkettir. Bu şirketin kârı, hissesi oranında aşağıdaki ortakların kasasına gider: 1. Anadolu Grubu: İsrail'in Tedarikçisi ve Coca-Cola'nın Patronu Togg'un en büyük ortaklarından biri olan Anadolu Grubu,"
+    ],
+    [
+     "+",
+     "Aralık 2026 Ortaklık Değişimi (Doğrudan Boykot Bağlarının Sona Ermesi): Kuruluşundan itibaren TOGG'un"
+    ],
+    [
+     "=",
+     "boykot"
+    ],
+    [
+     "-",
+     "listelerinin"
+    ],
+    [
+     "+",
+     "listemizde kırmızı kategoriye girmesine yol açan"
+    ],
+    [
+     "=",
+     "iki ana"
+    ],
+    [
+     "-",
+     "maddesini bünyesinde barındırır: İsrail'e Lojistik Destek"
+    ],
+    [
+     "+",
+     "ortak olan Zorlu Holding (Vestel Elektronik - %23) ve AG Anadolu Grubu Holding (%23), 3 Kasım 2026'da imzalanan ve 3 Aralık 2026 tarihinde resmen tamamlanan 368 milyon Euro'luk pay devriyle şirketten tamamen ayrılmıştır. Vestel'in %23'lük payının tamamı ve Anadolu Grubu'nun %12'lik payı Türkiye Varlık Fonu'na (TVF), Anadolu Grubu'nun kalan %11'lik payı ise Turkcell'e devredilmiştir. Bu çıkışla birlikte Dorad santrali (Zorlu) ve Coca-Cola/Anadolu Isuzu"
+    ],
+    [
+     "=",
+     "(Anadolu"
+    ],
+    [
+     "-",
+     "Isuzu): Grubun otomotiv şirketi Anadolu Isuzu, İsrail'in toplu taşıma altyapısının önemli tedarikçilerindendir. Kanıt: 2022 yılında İsrail'in \"Metropolin\""
+    ],
+    [
+     "+",
+     "Grubu) kaynaklı doğrudan boykot bağları fiilen sona ermiştir. Temiz Kalan %66'lık Kontrol Bloğu: Güncel yapıda şirketin %66'sı doğrudan boykot bağlantısı bulunmayan yerli/kamu"
+    ],
+    [
+     "=",
+     "ve"
+    ],
+    [
+     "-",
+     "\"Electra Afikim\" gibi operatörlerine 48 adet otobüs teslim edilmiştir. Bu otobüsler, işgal altındaki Kudüs"
+    ],
+    [
+     "+",
+     "Katar sermayesinde toplanmıştır. TVF (%35)"
+    ],
+    [
+     "=",
+     "ve"
+    ],
+    [
+     "-",
+     "Tel Aviv yollarında hizmet vermektedir. Coca-Cola Ortaklığı: Anadolu Grubu, Coca-Cola İçecek A.Ş.'nin ana hissedarıdır. Küresel boykotun 1 numaralı sembolü olan markanın bölgedeki üretim"
+    ],
+    [
+     "+",
+     "TOBB (%8) doğrudan yerli kamu/çatı kuruluşlarıdır. BMC (%23) ise %50,1 yerli Tosyalı Holding"
+    ],
+    [
+     "=",
+     "ve"
+    ],
+    [
+     "-",
+     "dağıtımından elde edilen gelir, Togg ortağının ana sermayesini oluşturur. 2. Turkcell: Siyonist Vakıflara Akan Temettüler Turkcell, kamuoyunda \"Milli Telekomünikasyon\" olarak bilinse de sermaye yapısının derinliklerinde"
+    ],
+    [
+     "+",
+     "%49,9 Katar (Barzan Holdings / Katar Silahlı Kuvvetleri) mülkiyetindedir;"
+    ],
+    [
+     "=",
+     "İsrail"
+    ],
+    [
+     "-",
+     "lobisine uzanan"
+    ],
+    [
+     "+",
+     "veya Batılı risk fonlarıyla doğrudan"
+    ],
+    [
+     "=",
+     "bir"
+    ],
+    [
+     "-",
+     "damar bulunur."
+    ],
+    [
+     "+",
+     "mülkiyet bağı bulunmamaktadır. Turkcell ve"
+    ],
+    [
+     "=",
+     "LetterOne"
+    ],
+    [
+     "-",
+     "ve Oligarklar: Şirketin %19.8"
+    ],
+    [
+     "+",
+     "(IMTIS Holdings) Dolaylı Bağı (Sarı Kategori Gerekçesi): Pay devri sonucunda Turkcell'in TOGG içindeki ortaklık oranı %23'ten %34'e yükselmiştir. Turkcell'de yönetim kurulu çoğunluğunu belirleyen A grubu imtiyazlı hisseler Türkiye Varlık Fonu'nda (%26,2) bulunsa da, şirketin %19,8"
+    ],
+    [
+     "=",
+     "hissesi Lüksemburg merkezli IMTIS"
+    ],
+    [
+     "-",
+     "Holdings'e (LetterOne iştiraki) aittir. Bu yapının arkasında Rus-İsrailli oligarklar"
+    ],
+    [
+     "+",
+     "Holdings (LetterOne) bünyesindedir. LetterOne'ın kurucu ortakları arasında yer alan"
+    ],
+    [
+     "=",
+     "Mikhail"
+    ],
+    [
+     "-",
+     "Fridman,"
+    ],
+    [
+     "+",
+     "Fridman ve"
+    ],
+    [
+     "=",
+     "German"
+    ],
+    [
+     "-",
+     "Khan ve Alexei Kuzmichev vardır. Siyonist Finansman: Mikhail Fridman, İsrail'in varlığını"
+    ],
+    [
+     "+",
+     "Khan, İsrail yanlısı lobicilik"
+    ],
+    [
+     "=",
+     "ve Yahudi kimliğini"
+    ],
+    [
+     "-",
+     "güçlendirmek için kurulan"
+    ],
+    [
+     "+",
+     "güçlendirme faaliyetleri yürüten"
+    ],
+    [
+     "=",
+     "Genesis Philanthropy Group (GPG)"
+    ],
+    [
+     "-",
+     "kurucusudur. Turkcell'den kazanılan paralar, temettü yoluyla bu kişilere ulaşmakta"
+    ],
+    [
+     "+",
+     "vakfının da kurucularıdır. Bu yapı üzerinden TOGG'da matematiksel olarak yaklaşık %6,73 oranında dolaylı bir sermaye bağı oluşmaktadır. Ek olarak Turkcell'in %54'lük halka açık kısmında Vanguard (~%2,40)"
+    ],
+    [
+     "=",
+     "ve"
+    ],
+    [
+     "+",
+     "BlackRock gibi uluslararası endeks fonlarının pasif azınlık yatırımları mevcuttur. Finansal Akış Gerçeği, Yaptırım Duvarı ve Kalıcı Mülkiyet Dengesi: Tüketicinin bir TOGG aracı için ödediği tutarın %34'ü doğrudan Turkcell'in kasasına akmamaktadır; satış bedelinin önemli bir bölümü vergiler (ÖTV/KDV) olarak Hazine'ye, kalan kısım ise üretim, Ar-Ge ve işletme giderlerine gitmektedir. Sermaye yoğun büyüme aşamasındaki TOGG halihazırda kâr dağıtımı (temettü) yapmamaktadır. Ayrıca 2022'deki Rusya-Ukrayna yaptırımları nedeniyle Fridman ve Khan, LetterOne yönetiminden çekilmiş ve şahsi temettü/oy ha…"
+    ],
+    [
+     "=",
+     "dolaylı"
+    ],
+    [
+     "-",
+     "olarak İsrail yanlısı lobicilik faaliyetlerini (Genesis Ödülü vb.) finanse etmektedir. 3. Zorlu Holding: Enerji"
+    ],
+    [
+     "+",
+     "varlık değeri de artmaktadır. Alt İştirakler"
+    ],
+    [
+     "=",
+     "ve"
+    ],
+    [
+     "-",
+     "Askeri Altyapı Togg'un bir diğer ortağı Zorlu Holding (Vestel), İsrail ile olan enerji bağları nedeniyle Türkiye'deki protestoların odağındadır. Dorad Santrali: Zorlu Enerji, İsrail'deki Dorad Doğalgaz Santrali'nin ortağıdır. Bu santral, İsrail Savunma Bakanlığı"
+    ],
+    [
+     "+",
+     "Çin (Farasis Energy) Filtresi: Şarj ağı Trugo"
+    ],
+    [
+     "=",
+     "…"
+    ]
+   ]
+  },
+  "tarih": "2026-12-14"
+ },
+ {
+  "id": "2026-12-14|bykt|S1JLY8dSE9dHBteaDH3A|kaynak",
+  "tespit": "2026-12-14",
+  "liste": "bykt",
+  "kimlik": "S1JLY8dSE9dHBteaDH3A",
+  "marka": "TOGG",
+  "cati": "Türkiye Varlık Fonu (%35), Turkcell (%34), BMC (%23), TOBB (%8)",
+  "tur": "kaynak",
+  "url": "https://bykt.org/marka/togg",
+  "baglanti": {
+   "eklenen": [
+    "https://gazeteoksijen.com/ekonomi/toggda-ortaklik-yapisi-degisti-vestel-ve-anadolu-grubu-cikti-tvf-en-buyuk-hissedar-oldu-298242",
+    "https://itif.org/publications/2025/11/03/some-chinese-companies-obscure-ties-to-china-what-policymakers-should-do-about-it/"
+   ],
+   "cikan": []
+  },
+  "tarih": "2026-12-14"
+ },
+ {
+  "id": "2026-12-14|bykt|S1JLY8dSE9dHBteaDH3A|cati",
+  "tespit": "2026-12-14",
+  "liste": "bykt",
+  "kimlik": "S1JLY8dSE9dHBteaDH3A",
+  "marka": "TOGG",
+  "cati": "Türkiye Varlık Fonu (%35), Turkcell (%34), BMC (%23), TOBB (%8)",
+  "tur": "cati",
+  "url": "https://bykt.org/marka/togg",
+  "onceki": "Zorlu Holding (%23), Anadolu Grubu (%23), Turkcell (%23), BMC (%23), TOBB (%5)",
+  "sonraki": "Türkiye Varlık Fonu (%35), Turkcell (%34), BMC (%23), TOBB (%8)",
+  "tarih": "2026-12-14"
+ },
+ {
+  "id": "2026-12-14|bykt|Txk51Pa9pcHHB9esagAa|metin",
+  "tespit": "2026-12-14",
+  "liste": "bykt",
+  "kimlik": "Txk51Pa9pcHHB9esagAa",
+  "marka": "Tat",
+  "cati": "Tat Gıda Sanayi A.Ş. %51,93, Temel Ticaret ve Yatırım A.Ş. %3,26, Halka Açık / Diğer %44,81",
+  "tur": "metin",
+  "url": "https://bykt.org/marka/tat",
+  "fark": {
+   "p": [
+    [
+     "+",
+     "Mülkiyet Devri (Koç Holding'den Memişoğlu Grubu'na Geçiş): 1967 yılında Koç Holding tarafından kurulan"
+    ],
+    [
+     "=",
+     "Tat Gıda Sanayi"
+    ],
+    [
+     "-",
+     "A.Ş. Hâkim ortak (2024–2025 itibarıyla):"
+    ],
+    [
+     "+",
+     "A.Ş.'nin hâkim hisseleri (%49,04) 2024 yılında Mersin merkezli yerli tarım ve gıda grubu"
+    ],
+    [
+     "=",
+     "Memişoğlu Tarım Ürünleri Tic. Ltd."
+    ],
+    [
+     "-",
+     "Şti. Kontrol:"
+    ],
+    [
+     "+",
+     "Şti.'ye (Tat Bakliyat /"
+    ],
+    [
+     "=",
+     "Memiş"
+    ],
+    [
+     "-",
+     "ailesi Durum: Halka"
+    ],
+    [
+     "+",
+     "Ailesi) devredilmiştir. Güncel KAP kayıtlarına göre şirketin %51,93'ü Memişoğlu Tarım'a, %3,26'sı Koç Ailesi'nin şirketi Temel Ticaret ve Yatırım A.Ş.'ye, kalan %44,81'i ise Borsa İstanbul'daki (TATGD) halka"
+    ],
+    [
+     "=",
+     "açık"
+    ],
+    [
+     "-",
+     "şirket, ancak kontrol"
+    ],
+    [
+     "+",
+     "paylara aittir. Yönetim kontrolü tamamen yerli sermayeli"
+    ],
+    [
+     "=",
+     "Memişoğlu"
+    ],
+    [
+     "-",
+     "Grubu’nda Kısa tarihçe: Tat, Koç Holding tarafından kurulmuştu. 2024’te Koç Holding,"
+    ],
+    [
+     "+",
+     "Grubu'ndadır. McDonald's Türkiye Resmi Tedarikçiliği (Boykot Nedeni): Yerli mülkiyetine rağmen"
+    ],
+    [
+     "=",
+     "Tat"
+    ],
+    [
+     "-",
+     "Gıda’daki hâkim payını Memişoğlu Tarım’a devretti. Bu nedenle Tat Ketçap artık Koç Holding’e ait değil. Şirket McDonald's a ketçap ve mayonez tedariği sağlıyor. Büyük"
+    ],
+    [
+     "+",
+     "Gıda'yı boykot listesinde tutan temel unsur, Gazze saldırıları sürecinde"
+    ],
+    [
+     "=",
+     "İsrail"
+    ],
+    [
+     "-",
+     "destekçisi"
+    ],
+    [
+     "+",
+     "askerlerine (IDF) ücretsiz yemek dağıtımıyla küresel boykotun sembolü haline gelen"
+    ],
+    [
+     "=",
+     "McDonald's ile"
+    ],
+    [
+     "+",
+     "olan tedarik zinciri bağıdır. McDonald's Türkiye'nin resmi web sitesindeki \"Ne Nereden Geliyor?\" sayfasında (her ne kadar \"2023 verilerine göre\" notu düşülmüş olsa da) ketçap, mayonez ve sos tedarikçileri arasında McCormick ile birlikte"
+    ],
+    [
+     "=",
+     "doğrudan"
+    ],
+    [
+     "-",
+     "işbirliği markayı, yerli malı olsa"
+    ],
+    [
+     "+",
+     "Tat yer almaktadır. McDonald's SQMS (A Derecesi) Denetimli Ortaklık: Tat Gıda'nın kendi resmi Sürdürülebilirlik Raporu, bu ilişkinin sıradan bir B2B satışı olmadığını, şirketin McDonald's'ın küresel tedarikçi kalite sistemi olan McDonald's SQMS (Supplier Quality Management System) kapsamında denetlenerek A derecesine yükseltilen onaylı bir tedarikçi olduğunu doğrulamaktadır. Anlaşmanın Kesildiğine Dair Resmi Beyan Eksikliği: Mülkiyet devri sonrasında Tat Gıda'nın boykotlu zincirlerle anlaşmasını sonlandırdığına dair tüketici bildirimleri paylaşılsa da, şirketten veya Memişoğlu Grubu'ndan bu y…"
+    ],
+    [
+     "=",
+     "da"
+    ],
+    [
+     "-",
+     "kesin boykot kategorisine ekliyor."
+    ],
+    [
+     "+",
+     "McDonald's tedarikçi listesinden çıkarıldığına dair teyitli bir belge bulunmamaktadır. Şirket, McDonald's tedarikini sonlandırdığını resmi olarak ilan edene kadar Kesin Boykot kategorisinde tutulmaktadır."
+    ]
+   ]
+  },
+  "tarih": "2026-12-14"
+ },
+ {
+  "id": "2026-12-14|bykt|Txk51Pa9pcHHB9esagAa|kaynak",
+  "tespit": "2026-12-14",
+  "liste": "bykt",
+  "kimlik": "Txk51Pa9pcHHB9esagAa",
+  "marka": "Tat",
+  "cati": "Tat Gıda Sanayi A.Ş. %51,93, Temel Ticaret ve Yatırım A.Ş. %3,26, Halka Açık / Diğer %44,81",
+  "tur": "kaynak",
+  "url": "https://bykt.org/marka/tat",
+  "baglanti": {
+   "eklenen": [
+    "https://kap.org.tr/tr/sirket-bilgileri/genel/4028e4a140f2ed720140f31089aa010a",
+    "https://tatgida.azureedge.net/wp-prod/wp-content/uploads/2025/07/TAT_RAPOR_ENG-2.pdf",
+    "https://www.tatgida.com.tr/tr/yatirimci-iliskileri/kurumsal-yonetim/kurumsal-bilgiler/ortaklik-yapisi/"
+   ],
+   "cikan": []
+  },
+  "tarih": "2026-12-14"
+ },
+ {
+  "id": "2026-12-14|bykt|Txk51Pa9pcHHB9esagAa|cati",
+  "tespit": "2026-12-14",
+  "liste": "bykt",
+  "kimlik": "Txk51Pa9pcHHB9esagAa",
+  "marka": "Tat",
+  "cati": "Tat Gıda Sanayi A.Ş. %51,93, Temel Ticaret ve Yatırım A.Ş. %3,26, Halka Açık / Diğer %44,81",
+  "tur": "cati",
+  "url": "https://bykt.org/marka/tat",
+  "sonraki": "Tat Gıda Sanayi A.Ş. %51,93, Temel Ticaret ve Yatırım A.Ş. %3,26, Halka Açık / Diğer %44,81",
+  "tarih": "2026-12-14"
+ },
+ {
+  "id": "2026-12-14|bykt|wtwrcfQcRyhf4NyUCzBy|metin",
+  "tespit": "2026-12-14",
+  "liste": "bykt",
+  "kimlik": "wtwrcfQcRyhf4NyUCzBy",
+  "marka": "Pizza Hut",
+  "cati": "LongRange Capital",
+  "tur": "metin",
+  "url": "https://bykt.org/marka/pizza-hut",
+  "fark": {
+   "p": [
+    [
+     "-",
+     "Yum! Brands boykot edildiği için çatı şirkete ait olan"
+    ],
+    [
+     "+",
+     "Yasadışı Yerleşimlerde Faaliyet ve İsrail Ağı: Pizza Hut’ın İsrail’deki operasyonları, Udi Shamai kontrolündeki Tabasco Holdings ana bayiliği altında yürütülmekte olup yaklaşık 90-100 şubeyle ülkenin en büyük pizza zinciri konumundadır. Marka, uluslararası hukuka göre yasadışı kabul edilen Batı Şeria yerleşimlerinde (Ma'ale Adumim, Beitar Illit) ve işgal altındaki Doğu Kudüs mahallelerinde (Pisgat Ze'ev, Ramot) şube açılmasına izin vererek işgal ekonomisinin kalıcılaşmasına doğrudan ticari zemin sağlamaktadır. İsrail Ordusu (IDF) Paylaşımları ve BDS Hedef Listesi: Gazze saldırılarının sürdüğü…"
+    ],
+    [
+     "=",
+     "Pizza Hut"
+    ],
+    [
+     "-",
+     "markası da boykot edilmektedir. 2017 Skandalı:"
+    ],
+    [
+     "+",
+     "İsrail’in resmi Instagram hesabından, İsrail askerlerinin (IDF) elinde onlarca"
+    ],
+    [
+     "=",
+     "Pizza Hut"
+    ],
+    [
+     "-",
+     "İsrail'in"
+    ],
+    [
+     "+",
+     "kutusuyla poz verdiği görsellerin paylaşılması küresel boykot çağrılarını tetiklemiştir. Bu gelişmenin ardından BDS Hareketi, Pizza Hut’ı Gazze savaşındaki suç ortaklığı nedeniyle"
+    ],
+    [
+     "=",
+     "resmi"
+    ],
+    [
+     "-",
+     "Facebook hesabı, 2017 yılında hapishanedeki"
+    ],
+    [
+     "+",
+     "boykot listesine dahil etmiştir. Markanın İsrail ayağı ayrıca Mayıs 2017’de açlık grevindeki"
+    ],
+    [
+     "=",
+     "Filistinli"
+    ],
+    [
+     "-",
+     "lider"
+    ],
+    [
+     "+",
+     "tutuklu"
+    ],
+    [
+     "=",
+     "Mervan"
+    ],
+    [
+     "-",
+     "Bargusi'nin açlık greviyle"
+    ],
+    [
+     "+",
+     "Bergusi ile"
+    ],
+    [
+     "=",
+     "alay eden bir reklam"
+    ],
+    [
+     "-",
+     "görseli paylaşmış (\"Pizza yesen grevi bozardın\" imasıyla)"
+    ],
+    [
+     "+",
+     "yayınlayarak büyük tepki çekmiştir. Eylül 2026 Satışı"
+    ],
+    [
+     "=",
+     "ve"
+    ],
+    [
+     "-",
+     "bu durum dünya çapında"
+    ],
+    [
+     "+",
+     "Yum! Brands Mali Bağı: Yum! Brands (BlackRock, Vanguard ve State Street fonlarının en"
+    ],
+    [
+     "=",
+     "büyük"
+    ],
+    [
+     "+",
+     "hissedarları arasında olduğu yapı), 1 Eylül 2026'da Pizza Hut'ı ABD merkezli özel sermaye fonu LongRange Capital'e (1,5 milyar dolar) ve Çin ayağını Yum China'ya (1,2 milyar dolar) satarak markadan çıkmıştır. Ancak satış sözleşmesi gereği Yum! Brands'in 2030 yılına kadar 75 milyon dolarlık ek performans ödemesi (earn-out) ve geçiş dönemi hizmet geliri hakkı sürmektedir. Daha da önemlisi, Pizza Hut'ın İsrail'deki franchise ağı ve yerleşim şubeleri, yeni sahip LongRange Capital bünyesinde kesintisiz biçimde devam etmektedir. Toplum Ahlakı ve Çocuklara Yönelik LGBTQ+ Dezenformasyonu: Pizza Hut,…"
+    ],
+    [
+     "=",
+     "bir"
+    ],
+    [
+     "-",
+     "infial yaratarak boykot ateşini fitillemiştir."
+    ],
+    [
+     "+",
+     "erkek çocuğunu konu alan \"Big Wig\" adlı kitabı dahil ederek çocuk yaş grubuna yönelik cinsiyetsizleştirme propagandasını teşvik etmiştir."
+    ]
+   ]
+  },
+  "tarih": "2026-12-14"
+ },
+ {
+  "id": "2026-12-14|bykt|wtwrcfQcRyhf4NyUCzBy|kaynak",
+  "tespit": "2026-12-14",
+  "liste": "bykt",
+  "kimlik": "wtwrcfQcRyhf4NyUCzBy",
+  "marka": "Pizza Hut",
+  "cati": "LongRange Capital",
+  "tur": "kaynak",
+  "url": "https://bykt.org/marka/pizza-hut",
+  "baglanti": {
+   "eklenen": [
+    "https://www.longrangecapital.com/news/longrange-capital-completes-acquisition-of-pizza-hut-from-yum-brands",
+    "https://www.gidabulteni.com/sektorden/pizza-hut-27-milyar-dolara-satildi-turkiyede-kapanan-subeler-ne-olacak/3415",
+    "https://en.wikipedia.org/wiki/Pizza_Hut_Israel",
+    "https://en.hespress.com/78519-israeli-product-boycott-regains-momentum-with-pizza-hut-at-the-forefront.html",
+    "https://www.timesofisrael.com/pizza-hut-fires-israeli-pr-firm-over-ad-mocking-palestinian-hunger-striker/",
+    "https://www.indiatoday.in/world/story/pizza-hut-drag-kids-book-pride-month-boycott-republican-vs-democrats-conservatives-lgbt-1958522-2022-06-05"
+   ],
+   "cikan": []
+  },
+  "tarih": "2026-12-14"
+ },
+ {
+  "id": "2026-12-14|bykt|wtwrcfQcRyhf4NyUCzBy|cati",
+  "tespit": "2026-12-14",
+  "liste": "bykt",
+  "kimlik": "wtwrcfQcRyhf4NyUCzBy",
+  "marka": "Pizza Hut",
+  "cati": "LongRange Capital",
+  "tur": "cati",
+  "url": "https://bykt.org/marka/pizza-hut",
+  "onceki": "Yum! Brands",
+  "sonraki": "LongRange Capital",
+  "tarih": "2026-12-14"
+ },
+ {
+  "id": "2026-12-14|bykt|QvYrR2MXq4V83CtPUVMx|seviye_yukseltme",
+  "tespit": "2026-12-14",
+  "liste": "bykt",
+  "kimlik": "QvYrR2MXq4V83CtPUVMx",
+  "marka": "Espressolab",
+  "cati": "MAIR Group P.J.S.C. (%70) / Kurucu Ortaklar (%30)",
+  "tur": "seviye_yukseltme",
+  "url": "https://bykt.org/marka/espressolab",
+  "onceki": "Alınabilir",
+  "sonraki": "İnsafa Bağlı",
+  "kapsam": "girdi",
+  "tarih": "2026-12-14"
+ },
+ {
+  "id": "2026-12-14|bykt|iAA48r3HmMoMhLW1pLbl|metin",
+  "tespit": "2026-12-14",
+  "liste": "bykt",
+  "kimlik": "iAA48r3HmMoMhLW1pLbl",
+  "marka": "CNN Türk",
+  "cati": "Demirören Holding",
+  "tur": "metin",
+  "url": "https://bykt.org/marka/cnn-t%C3%BCrk",
+  "fark": {
+   "p": [
+    [
+     "-",
+     "Borsa Durumu (NASDAQ: WBD) ve Kurumsal Sahiplik:"
+    ],
+    [
+     "+",
+     "Yerel Mülkiyet ile Küresel İsim Hakkı Çelişkisi:"
+    ],
+    [
+     "=",
+     "CNN Türk'ün"
+    ],
+    [
+     "-",
+     "sahibi"
+    ],
+    [
+     "+",
+     "Türkiye'deki yayın, operasyon ve mülkiyet hakları 2018 yılındaki satın almadan bu yana halka kapalı yerli bir aile şirketi"
+    ],
+    [
+     "=",
+     "olan Demirören"
+    ],
+    [
+     "-",
+     "Holding, Borsa İstanbul'da işlem gören kapalı bir aile şirketidir."
+    ],
+    [
+     "+",
+     "Holding'e aittir."
+    ],
+    [
+     "=",
+     "Ancak"
+    ],
+    [
+     "+",
+     "kanal, ekranında ve dijital mecralarında taşıdığı"
+    ],
+    [
+     "=",
+     "\"CNN\""
+    ],
+    [
+     "-",
+     "markasının asıl sahibi olan Amerikan"
+    ],
+    [
+     "+",
+     "markasını, logosunu ve uluslararası yayın standartlarını ABD merkezli CNN International ile yapılan marka lisans anlaşması kapsamında kullanmaktadır. 6 Ekim 2026 Mülkiyet Devri ve Ellison Ailesi (FIDF / İsrail Ordusu Bağışçısı): CNN'in önceki çatı şirketi"
+    ],
+    [
+     "=",
+     "Warner Bros. Discovery"
+    ],
+    [
+     "-",
+     "(WBD), New York (NASDAQ) borsasının"
+    ],
+    [
+     "+",
+     "(NASDAQ: WBD), 6 Ekim 2026 tarihinde Skydance Corporation (NYSE: SKYD) (eski adıyla Paramount Skydance) tarafından nakit olarak satın alınmış ve WBD borsadan çekilmiştir. Yeni çatı şirket Skydance Corporation'ın oy haklarının ve yönetiminin kontrolü Ellison Ailesi'ndedir (CEO David Ellison ve satın almayı kişisel olarak 45,7 milyar dolarlık sermaye taahhüdüyle finanse eden Oracle kurucusu Larry Ellison). Larry Ellison, İsrail ordusuna (IDF) doğrudan destek sağlayan Friends of the Israel Defense Forces (FIDF) vakfının"
+    ],
+    [
+     "=",
+     "en büyük"
+    ],
+    [
+     "-",
+     "medya devlerinden biridir. Haber kanalları arasında en çok aranan konulardan biri olan \"CNN"
+    ],
+    [
+     "+",
+     "bireysel bağışçılarından biridir; 2014'ten bu yana FIDF'e 26 milyon doların üzerinde (2017'de İsrail piyade birlikleri eğitim kampüsü için tek seferde 16,6 milyon dolar dahil) bağış yapmıştır. Ana Kanal CNN'in Gazze Sansürü ve İsrail Yanlısı Yayın Politikası: CNN"
+    ],
+    [
+     "=",
+     "Türk"
+    ],
+    [
+     "-",
+     "İsrail'i destekliyor mu?\", \"CNN Türk boykot mu?\" veya \"CNN Türk kimin?\" sorularının cevabı oldukça karmaşıktır. Kanal, içerik ve mülkiyet olarak %100 Türk şirketi Demirören'e ait olsa da,"
+    ],
+    [
+     "+",
+     "yerelde kendi editoryal çizgisini izlese de, adını"
+    ],
+    [
+     "=",
+     "taşıdığı"
+    ],
+    [
+     "-",
+     "\"CNN\" markası sebebiyle küresel boykot ağının dolaylı bir parçasıdır. Editoryal Çelişki ve"
+    ],
+    [
+     "=",
+     "Amerikan CNN"
+    ],
+    [
+     "-",
+     "International Faktörü: Amerikan"
+    ],
+    [
+     "+",
+     "International, Gazze saldırıları sürecinde uluslararası basına sızan belgelerle ağır bir taraflılık skandalına karışmıştır. Ocak 2024'te The Intercept tarafından ortaya çıkarılan ve"
+    ],
+    [
+     "=",
+     "CNN"
+    ],
+    [
+     "-",
+     "International (WBD bünyesindeki ana kanal), Gazze'deki soykırım sürecinde Batı medyasının"
+    ],
+    [
+     "+",
+     "tarafından doğrulanan uygulamaya göre, kanalın tüm Gazze haberleri İsrail Askeri Sansür Kurumu (IDF Censor) gözetiminde çalışan Kudüs bürosunun onayından geçirilmiştir. Şubat 2024'te The Guardian'a konuşan CNN çalışanları da yönetimin"
+    ],
+    [
+     "=",
+     "İsrail yanlısı"
+    ],
+    [
+     "-",
+     "(pro-Israel) yayın politikasının en büyük bayraktarlarından biri olmuştur. CNN Türk her ne kadar yerelde kendi bağımsız"
+    ],
+    [
+     "+",
+     "direktiflerini \"gazetecilik suçu\" olarak nitelendirmiştir. İsim Hakkı (Royalty)"
+    ],
+    [
+     "=",
+     "ve"
+    ],
+    [
+     "-",
+     "Türkiye'nin milli duruşuna uygun bir editoryal politika izlese de, ticari olarak bu Amerikan kurumuyla olan göbek bağını kesememiştir. Neden Riskli Kabul Ediliyor? Boykot bilincine sahip bir izleyici için mesele sadece ekranda ne söylendiği değil, paranın nereye gittiğidir. Fast-food sektöründe Burger King veya McDonald's Türkiye şubeleri nasıl \"Biz yerliyiz, kârımız burada\" dese de isim hakkı yüzünden Amerika'ya para gönderiyorsa,"
+    ],
+    [
+     "+",
+     "Marka Değeri Aktarımı: Perakende ve fast-food sektöründeki lisanslı markalarda olduğu gibi,"
+    ],
+    [
+     "=",
+     "medya sektöründe de"
+    ],
+    [
+     "-",
+     "CNN Türk tam olarak bu durumdadır."
+    ],
+    [
+     "=",
+     "\"CNN\" logosu ekranda kaldığı"
+    ],
+    [
+     "-",
+     "sürece, Türkiye'den Warner Bros. Discovery (ve dolayısıyla BlackRock/Vanguard) kasasına döviz akışı"
+    ],
+    [
+     "+",
+     "sürece uluslararası lisans anlaşması gereği marka kullanım bedeli ve küresel marka prestiji doğrudan ABD'deki çatı yapıya (Skydance Corporation / Ellison Ailesi) akmaya"
+    ],
+    [
+     "=",
+     "devam"
+    ],
+    [
+     "-",
+     "eder."
+    ],
+    [
+     "+",
+     "etmektedir. Demirören Holding, \"CNN\" tabelasını ve lisans anlaşmasını tamamen sonlandırıp bağımsız yerli bir haber markasına geçmediği sürece CNN Türk, Kesin Boykot kapsamındadır."
+    ],
+    [
+     "=",
+     "…"
+    ]
+   ]
+  },
+  "tarih": "2026-12-14"
+ },
+ {
+  "id": "2026-12-14|bykt|iAA48r3HmMoMhLW1pLbl|kaynak",
+  "tespit": "2026-12-14",
+  "liste": "bykt",
+  "kimlik": "iAA48r3HmMoMhLW1pLbl",
+  "marka": "CNN Türk",
+  "cati": "Demirören Holding",
+  "tur": "kaynak",
+  "url": "https://bykt.org/marka/cnn-t%C3%BCrk",
+  "baglanti": {
+   "eklenen": [
+    "https://www.skydance.com/news/press/paramount-completes-acquisition-of-warner-bros-discovery-creating-a-new-global-entertainment-leader-skydance",
+    "https://fourweekmba.com/who-owns-cnn/",
+    "https://newscord.org/editorials/who-owns-the-news",
+    "https://www.theguardian.com/media/2024/feb/04/cnn-staff-pro-israel-bias",
+    "https://www.commondreams.org/news/israel-cnn-censor",
+    "https://en.wikipedia.org/wiki/CNN_T%C3%BCrk"
+   ],
+   "cikan": []
+  },
+  "tarih": "2026-12-14"
+ },
+ {
+  "id": "2026-12-14|bd|1993|seviye_yukseltme",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "1993",
+  "marka": "Witt Gruppe",
+  "cati": "Otto Group",
+  "tur": "seviye_yukseltme",
+  "url": "https://boykotdedektifi.com/b/witt-gruppe-1993",
+  "onceki": "İkincil Boykot",
+  "sonraki": "Boykot"
+ },
+ {
+  "id": "2026-12-14|bd|251|metin",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "251",
+  "marka": "Socar",
+  "cati": "SOCAR",
+  "tur": "metin",
+  "url": "https://boykotdedektifi.com/b/socar-251",
+  "fark": {
+   "p": [
+    [
+     "=",
+     "… %28'i Azerbaycan kaynaklı ve SOCAR tarafından çıkarılıp satılıyor."
+    ],
+    [
+     "+",
+     "Ek olarak SOCAR, Haziran 2025'ten beri İsrail'in en büyük ikinci doğal gaz sahası olan Tamar'da %10 paya sahiptir. SOCAR, Temmuz 2026'dan beri Bakü-Tiflis-Ceyhan (BTC) Boru Hattı'nın işletmecisi ve %32,97 payla en büyük hissedarıdır. EK KAYNAKLAR: Türkiye'nin ticaret yasağı, Azerbaycan'dan İsrail'e petrol akışını durduramadı; ithalat üç yılın zirvesine ulaştı. https://interfax.com/newsroom/top-stories/116670/ https://www.interfax.com/newsroom/top-stories/110424/ https://interfax.com/newsroom/top-stories/109333/"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "2026-12-14|bd|251|kaynak",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "251",
+  "marka": "Socar",
+  "cati": "SOCAR",
+  "tur": "kaynak",
+  "url": "https://boykotdedektifi.com/b/socar-251",
+  "baglanti": {
+   "eklenen": [
+    "https://www.jpost.com/opinion/why-israel-does-not-need-to-rethink-its-relationship-with-azerbaijan-637151",
+    "https://www.reuters.com/markets/commodities/bp-azerbaijans-socar-make-maiden-bid-israeli-offshore-gas-sources-2023-07-17/",
+    "https://socar.de/en/2025/01/socar-acquires-stakes-in-tamar-project/",
+    "https://www.interfax.com/newsroom/top-stories/118273/",
+    "https://www.bairdmaritime.com/shipping/tankers/turkey-trade-ban-fails-to-halt-azerbaijani-oil-flows-to-israel-as-imports-hit-three-year-high",
+    "https://interfax.com/newsroom/top-stories/116670/",
+    "https://www.interfax.com/newsroom/top-stories/110424/",
+    "https://interfax.com/newsroom/top-stories/109333/"
+   ],
+   "cikan": []
+  }
+ },
+ {
+  "id": "2026-12-14|bd|840|metin",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "840",
+  "marka": "Permatik",
+  "cati": "P&G",
+  "tur": "metin",
+  "url": "https://boykotdedektifi.com/b/permatik-840",
+  "fark": {
+   "p": [
+    [
+     "-",
+     "Uni Baby Eczacıbaşı Holding A.Ş.'nındır."
+    ],
+    [
+     "+",
+     "Permatik Gillette'nin bir ürünüdür. Bu sebeple kesin boykottur. 2005’te Gillette, Procter & Gamble ile birleşti ve Astra da bu yapının bir parçası oldu. P&G, İsrail’de çeşitli üretim tesislerine sahip olup,"
+    ],
+    [
+     "=",
+     "İsrail"
+    ],
+    [
+     "-",
+     "merkezli bir"
+    ],
+    [
+     "+",
+     "ekonomisine önemli katkılar sağlamaktadır. Procter & Gamble, kesin boykot listesinde yer aldığından, Astra da kesin olarak boykot edilmelidir. P&G boykot gerekçesi… \"P&G’nin, Tel Aviv'deki Araştırma-Geliştirme Merkezi için yılda 2 milyar dolar kaynak aktardığı raporlarda mevcuttur. Ayrıca İsrail Sözde İnovasyon Otoritesi ile yaptığı anlaşmaya göre, P&G, kendisi ile işbirliği yapan"
+    ],
+    [
+     "=",
+     "girişim"
+    ],
+    [
+     "+",
+     "şirketlerine Siyonist örgüt finansmanına erişim konusunda ciddi avantajlar sağlamaktadır. Aynı zamanda P&G, İsrail’in Batı Şeria’da işgal ettiği bölgelerden biri"
+    ],
+    [
+     "=",
+     "olan"
+    ],
+    [
+     "-",
+     "Ocon’a yatırım yaptı"
+    ],
+    [
+     "+",
+     "Barkan Endüstri Bölgesi’ndeki Avgol şirketinden bebek bezi alarak bu şirketin %43 hasılatını sağlamaktadır. İTÖ ile derin ekonomik işbirliği içerisine girmek"
+    ],
+    [
+     "=",
+     "ve"
+    ],
+    [
+     "-",
+     "bu yatırım devam ediyor. İTÖ firmalarına doğrudan yatırım ile katkıda bulunmak"
+    ],
+    [
+     "+",
+     "örgüte sürekli kaynak aktarmak"
+    ],
+    [
+     "=",
+     "kesin"
+    ],
+    [
+     "-",
+     "bir"
+    ],
+    [
+     "=",
+     "boykot"
+    ],
+    [
+     "-",
+     "sebebidir."
+    ],
+    [
+     "+",
+     "gerekçesidir. \" https://en.globes.co.il/en/article-spuntech-signs-proctor-gamble-deal-1001240165 Araştırma neticesinde kesin Boykottur."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "2026-12-14|bd|840|kaynak",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "840",
+  "marka": "Permatik",
+  "cati": "P&G",
+  "tur": "kaynak",
+  "url": "https://boykotdedektifi.com/b/permatik-840",
+  "baglanti": {
+   "eklenen": [
+    "https://en.globes.co.il/en/article-spuntech-signs-proctor-gamble-deal-1001240165"
+   ],
+   "cikan": []
+  }
+ },
+ {
+  "id": "2026-12-14|bd|840|cati",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "840",
+  "marka": "Permatik",
+  "cati": "P&G",
+  "tur": "cati",
+  "url": "https://boykotdedektifi.com/b/permatik-840",
+  "onceki": "Eczacıbaşı Holding A.Ş.",
+  "sonraki": "P&G"
+ },
+ {
+  "id": "2026-12-14|bd|53|metin",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "53",
+  "marka": "Hidromek",
+  "cati": "Hidromek A.Ş.",
+  "tur": "metin",
+  "url": "https://boykotdedektifi.com/b/hidromek-53",
+  "fark": {
+   "p": [
+    [
+     "=",
+     "… sattığı ve yıkımlarda kullanan araçlara dair kanıt ektedir."
+    ],
+    [
+     "+",
+     "https://t.me/dailyislamist/48732"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "2026-12-14|bd|53|kaynak",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "53",
+  "marka": "Hidromek",
+  "cati": "Hidromek A.Ş.",
+  "tur": "kaynak",
+  "url": "https://boykotdedektifi.com/b/hidromek-53",
+  "baglanti": {
+   "eklenen": [
+    "https://t.me/dailyislamist/48732"
+   ],
+   "cikan": []
+  }
+ },
+ {
+  "id": "2026-12-14|bd|2172|seviye_dusurme",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "2172",
+  "marka": "Hankook",
+  "cati": "Hankook & Company Co., Ltd.",
+  "tur": "seviye_dusurme",
+  "url": "https://boykotdedektifi.com/b/hankook-2172",
+  "onceki": "Boykot",
+  "sonraki": "Uygun",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot",
+   "metin": "Drive TLV Ortaklığı: Hankook, Tel Aviv merkezli bir akıllı mobilite servisi olan Drive TLV'nin resmi kurumsal ortağıdır. Hankook bu platform aracılığıyla Siyonist işgalci girişimleri seçer, test eder ve onlara yatırım imkanı sağlar.\nBlackRock, Inc.: Yaklaşık %5,1 civarında hissesi bulunmaktadır.\nThe Vanguard Group: Yaklaşık %1,5 - %2 arasında hisseye sahiptir.\nBu üçlü Siyonist Terör Örgütü'ne (İTÖ) silah ve teçhizat tedarik eden Lockheed Martin'de hisse sahibidir.",
+   "url": "https://boykotdedektifi.com/b/hankook-2172",
+   "kaynaklar": [
+    "https://www.drivetlv.com/partners"
+   ],
+   "cati": "Hankook & Company Co., Ltd."
+  }
+ },
+ {
+  "id": "2026-12-14|bd|329|metin",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "329",
+  "marka": "Falım",
+  "cati": "Mondelez",
+  "tur": "metin",
+  "url": "https://boykotdedektifi.com/b/falim-329",
+  "fark": {
+   "p": [
+    [
+     "-",
+     "Yıldız Holding'in"
+    ],
+    [
+     "+",
+     "Mondelez, İTÖ'nün gıda teknolojileri üzerine yoğunlaşan The Kitchen Hub"
+    ],
+    [
+     "=",
+     "ve"
+    ],
+    [
+     "-",
+     "Falım dahil bütün alt markalarının boykot listemizde yer almasına ilişkin değerlendirmemiz, aşağıda belirtilen ve kaynaklarıyla birlikte kamuoyunun incelemesine sunduğumuz hususlara dayanmaktadır. Yıldız Holding bünyesindeki Godiva markasına ait bazı çikolata ürünlerinin Silivri’deki tesislerde üretildiği ve"
+    ],
+    [
+     "+",
+     "Torr girişimlerine yatırımda bulunmuştur. Firma,"
+    ],
+    [
+     "=",
+     "işgal altındaki"
+    ],
+    [
+     "-",
+     "Filistin pazarında satışa sunulduğuna ilişkin kamuya açık bilgiler bulunmaktadır. Ayrıca Godiva’nın İsrail’e yönelik sosyal medya hesabında, “Bir kadeh şarap"
+    ],
+    [
+     "+",
+     "topraklarda AR-GE çalışmalarını"
+    ],
+    [
+     "=",
+     "ve"
+    ],
+    [
+     "-",
+     "Godiva ile iyi hissedin” ifadelerini içeren bir paylaşım yayımlanmıştır. Boykot Dedektifi"
+    ],
+    [
+     "+",
+     "ticari faaliyetlerini aktif"
+    ],
+    [
+     "=",
+     "olarak"
+    ],
+    [
+     "-",
+     "söz konusu ticari faaliyet ve sosyal medya paylaşımını"
+    ],
+    [
+     "+",
+     "sürdürmektedir. Bu durum Mondelez'in alt markası olan 7Days'i kesin"
+    ],
+    [
+     "=",
+     "boykot"
+    ],
+    [
+     "-",
+     "değerlendirmemizde dikkate almaktayız. Bunun yanı sıra, 11 Ekim 2023 tarihinde Yahya Ülker’in Starbucks’ı ziyaret ettiğine ilişkin görüntüler sosyal medyada yayımlanmış ve konu kamuoyunda tartışılmıştır. Bu husus da boykot değerlendirmemizde dikkate alınan gelişmeler arasındadır. Yıldız Holding’in ortakları arasında bulunduğu ŞOK Marketler’de Starbucks markalı ürünlerin satışının gerçekleştirildiği; bu ürünlere yönelik reyon ve kampanya uygulamalarının bulunduğu görülmüştür. 7 Şubat 2024 tarihinde X platformunda #ŞokBoykot etiketiyle ŞOK Marketler’e yönelik boykot çağrıları yapılmıştır. Buna…"
+    ],
+    [
+     "+",
+     "hedefi kılmaktadır."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "2026-12-14|bd|329|kaynak",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "329",
+  "marka": "Falım",
+  "cati": "Mondelez",
+  "tur": "kaynak",
+  "url": "https://boykotdedektifi.com/b/falim-329",
+  "baglanti": {
+   "eklenen": [
+    "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-snackfutures-makes-seed-investment"
+   ],
+   "cikan": [
+    "https://raw.githubusercontent.com/detectiveboycott-droid/images/refs/heads/main/Ekran%20Resmi%202026-04-02%2023.50.09.png",
+    "https://www.tamar-hst.co.il/product-details/185525/%D7%A9%D7%95%D7%A7%D7%95%D7%9C%D7%93_%D7%9E%D7%A8%D7%99%D7%A8_90_godiva_90_%D7%92%D7%A8%D7%9D",
+    "https://github.com/detectiveboycott-droid/images/blob/main/Ekran%20Resmi%202026-04-02%2023.51.04.png?raw=true",
+    "https://x.com/hashtag/%C5%9EokBoykot"
+   ]
+  }
+ },
+ {
+  "id": "2026-12-14|bd|666|metin",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "666",
+  "marka": "Doona",
+  "cati": "Simple Parenting",
+  "tur": "metin",
+  "url": "https://boykotdedektifi.com/b/doona-666",
+  "fark": {
+   "p": [
+    [
+     "=",
+     "… Bebek Araba Koltuğu Ve Aksesuarları Markasıdır. Doğrudan terör"
+    ],
+    [
+     "-",
+     "örgütüne mensuptur."
+    ],
+    [
+     "+",
+     "örgütü merkezlidir."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "2026-12-14|bd|1268|seviye_yukseltme",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "1268",
+  "marka": "Curvissa",
+  "cati": "otto group",
+  "tur": "seviye_yukseltme",
+  "url": "https://boykotdedektifi.com/b/curvissa-1268",
+  "onceki": "İkincil Boykot",
+  "sonraki": "Boykot"
+ },
+ {
+  "id": "2026-12-14|bd|2168|kaynak",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "2168",
+  "marka": "Continental",
+  "cati": "Continental AG",
+  "tur": "kaynak",
+  "url": "https://boykotdedektifi.com/b/continental-2168",
+  "baglanti": {
+   "eklenen": [
+    "https://en-wikipedia-org.translate.goog/wiki/Argus_Cyber_Security?_x_tr_sl=en&_x_tr_tl=tr&_x_tr_hl=tr&_x_tr_pto=sge"
+   ],
+   "cikan": [
+    "https://www.continental.com/en/press/press-releases/2017-11-03-continental-plaxidityx/"
+   ]
+  }
+ },
+ {
+  "id": "2026-12-14|bd|336|seviye_dusurme",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "336",
+  "marka": "Cafe Crown",
+  "cati": "Beyda Gıda A.Ş.",
+  "tur": "seviye_dusurme",
+  "url": "https://boykotdedektifi.com/b/cafe-crown-336",
+  "onceki": "Boykot",
+  "sonraki": "Uygun",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot",
+   "metin": "Cafe Crown, Yıldız Holding adlı şirketin alt markası olan Ülker'in kahve markasıdır.\nYıldız Holding'in ve Ülker dahil bütün alt markalarının boykot listemizde yer almasına ilişkin değerlendirmemiz, aşağıda belirtilen ve kaynaklarıyla birlikte kamuoyunun incelemesine sunduğumuz hususlara dayanmaktadır.\nYıldız Holding bünyesindeki Godiva markasına ait bazı çikolata ürünlerinin Silivri’deki tesislerde üretildiği ve işgal altındaki Filistin pazarında satışa sunulduğuna ilişkin kamuya açık bilgiler bulunmaktadır.\nAyrıca Godiva’nın İsrail’e yönelik sosyal medya hesabında, “Bir kadeh şarap ve Godiva ile iyi hissedin” ifadelerini içeren bir paylaşım yayımlanmıştır.\nBoykot Dedektifi olarak söz konusu ticari faaliyet ve sosyal medya paylaşımını boykot değerlendirmemizde dikkate almaktayız.\nBunun yanı sıra, 11 Ekim 2023 tarihinde Yahya Ülker’in Starbucks’ı ziyaret ettiğine ilişkin görüntüler sosyal medyada yayımlanmış ve konu kamuoyunda tartışılmıştır. Bu husus da boykot değerlendirmemizde dikkate alınan gelişmeler arasındadır.\nYıldız Holding’in ortakları arasında bulunduğu ŞOK Marketler’de Starbucks markalı ürünlerin satışının gerçekleştirildiği; bu ürünlere yönelik reyon ve kampanya uygulamalarının bulunduğu görülmüştür.\n7 Şubat 2024 tarihinde X platformunda #ŞokBoykot etiketiyle ŞOK Marketler’e yönelik boykot çağrıları yapılmıştır. Buna rağmen sonraki dönemlerde de ŞOK Marketler’de Starbucks markalı ürünlerin satışına ve bu ürünlere ilişkin kampanyalara rastlanmıştır.\nBoykot Dedektifi’nin değerlendirmesi:\nYukarıda belirtilen hususlar nedeniyle Yıldız Holding ve bütün alt markaları boykot listemizde yer almaktadır. Bu değerlendirme; tüketicileri bilgilendirmek ve kendi tüketim tercihlerini oluşturmalarına yardımcı olmak amacıyla, kamuya açık bilgi ve belgeler esas alınarak yapılmaktadır.\nNihai tercih ve değerlendirme tüketiciye aittir.\nKANIT / KAYNAK:\nhttps://github.com/detectiveboycott-droid/images/blob/main/Ekran%20Resmi%202026-04-02%2023.51.04.png?raw=true\nhttps://www.tamar-hst.co.il/product-details/185525/%D7%A9%D7%95%D7%A7%D7%95%D7%9C%D7%93_%D7%9E%D7%A8%D7%99%D7%A8_90_godiva_90_%D7%92%D7%A8%D7%9D\nhttps://raw.githubusercontent.com/detectiveboycott-droid/images/refs/heads/main/Ekran%20Resmi%202026-04-02%2023.50.09.png",
+   "url": "https://boykotdedektifi.com/b/cafe-crown-336",
+   "kaynaklar": [
+    "https://raw.githubusercontent.com/detectiveboycott-droid/images/refs/heads/main/Ekran%20Resmi%202026-04-02%2023.50.09.png",
+    "https://www.tamar-hst.co.il/product-details/185525/%D7%A9%D7%95%D7%A7%D7%95%D7%9C%D7%93_%D7%9E%D7%A8%D7%99%D7%A8_90_godiva_90_%D7%92%D7%A8%D7%9D",
+    "https://github.com/detectiveboycott-droid/images/blob/main/Ekran%20Resmi%202026-04-02%2023.51.04.png?raw=true",
+    "https://x.com/hashtag/%C5%9EokBoykot"
+   ],
+   "cati": "Yıldız Holding / Ülker"
+  }
+ },
+ {
+  "id": "2026-12-14|bd|2166|ekleme",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "2166",
+  "marka": "Bridgestone",
+  "cati": "Bridgestone Corparation",
+  "tur": "ekleme",
+  "url": "https://boykotdedektifi.com/b/bridgestone-2166",
+  "sonraki": "İkincil Boykot"
+ },
+ {
+  "id": "2026-12-14|bd|3384|seviye_yukseltme",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "3384",
+  "marka": "Besler",
+  "cati": "Yıldız Holding",
+  "tur": "seviye_yukseltme",
+  "url": "https://boykotdedektifi.com/b/besler-3384",
+  "onceki": "Araştırılıyor",
+  "sonraki": "Boykot",
+  "kapsam": "girdi"
+ },
+ {
+  "id": "2026-12-14|bd|4169|ekleme",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "4169",
+  "marka": "Barum",
+  "cati": "Continental AG",
+  "tur": "ekleme",
+  "url": "https://boykotdedektifi.com/b/barum-4169",
+  "sonraki": "Boykot"
+ },
+ {
+  "id": "2026-12-14|bd|3385|seviye_yukseltme",
+  "tespit": "2026-12-14",
+  "liste": "bd",
+  "kimlik": "3385",
+  "marka": "BAE Systems",
+  "cati": "BAE Systems plc",
+  "tur": "seviye_yukseltme",
+  "url": "https://boykotdedektifi.com/b/bae-systems-3385",
+  "onceki": "Araştırılıyor",
+  "sonraki": "Boykot",
+  "kapsam": "girdi"
+ },
+ {
   "id": "2026-12-07|kb|6484|cikarma",
   "tespit": "2026-12-07",
   "liste": "kb",
