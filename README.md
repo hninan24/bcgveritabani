@@ -2,7 +2,7 @@
 
 İsrail boykot listelerinin marka bazında birleştirilmiş veritabanı. Site: **https://hninan24.github.io/bcgveritabani/**
 
-Veritabanında 20 listeden toplanan 7.798 kuruluş var. Her kuruluş için şunlar gösterilir:
+Veritabanında 21 listeden toplanan 7.925 kuruluş var. Her kuruluş için şunlar gösterilir:
 
 - listelerin hükmü,
 - açıklama metni,
@@ -92,6 +92,7 @@ Aynı kuruluşlara Ortak Kriter Veritabanı V'in kriter seti (7 grup, 27 kriter)
 | FDH — “Kolay Boykot” PDF kitapçığı, Türkçe rehberin “Utanç Listesi” ve çatı şirket görselleri (yalnız boykot tarafı) | 581 |
 | Boykot Rehberi — Filistin İnisiyatifi'nin “Market Ürünleri Boykot Listesi” kitapçığı | 160 |
 | BoykotListe (boykotliste.com) | 415 |
+| Open Intel (openintel.uk; A–D dereceleri, E alınmadı) | 371 |
 | Boycott Israel (boycott-israel.org; 74 şirket, 140 alt marka) | 214 |
 | Genç Müslümanlar (gencmuslumanlar.com, sayfa Kasım 2023 tarihli) | 93 |
 | AFSC — Gazze soykırımı şirketleri | 58 |
@@ -99,7 +100,9 @@ Aynı kuruluşlara Ortak Kriter Veritabanı V'in kriter seti (7 grup, 27 kriter)
 
 Metinler ve hükümler ilgili listelere aittir. Her kaydın yanında kaynağına giden bağlantı vardır.
 
-Son güncelleme: 1 Aralık 2026. Kaynak izlemenin 22–30 Kasım arasında bulduğu değişiklikler işlendi. Boykot Dedektifi: Subway, Arby's Türkiye, Usta Dönerci ve Usta Pideci “Boykot”; Çerezya, Köfteci Yusuf ve World of Tanks “Şüpheli”; Fitmoda, Supplementler.com ve Vitaminler.com eklendi; sitede artık açılmayan Brisa, Lassa, Bridgestone, Filiz, Vredestein ve havit kayıtları “geri çekildi” işaretli (yalnız değişen sayfalar yeniden okundu). Bilinçli Tüketim: Amazon'un markaları (AWS, Alexa, Fire, Luna, Zappos, Whole Foods…) eklendi, HSBC 2 çarpıya indi, Twitch geri çekildi. Kolay Boykot: LAVAZZA ve Chokella eklendi; Starbucks ve Jacobs çeşitlerinin kayıtları geri çekildi. bykt 1 Aralık verisine geçirildi.
+14 Aralık 2026: **Open Intel** (openintel.uk, 13 Aralık verisi) 21. liste olarak eklendi: puanı 200 ve üstünde olan 371 şirket (A Extreme 31, B Severe 103, C High 107, D Moderate 130). E (Limited, 0–199) derecesindeki 83 şirket alınmadı. 244'ü veritabanında zaten vardı, 127'si yeni. Solda **Open Intel Şiddet Derecesi** filtresi var. Açıklama, şirket dosyasının özet bölümüdür (Key Findings, özgün İngilizce hâliyle); dosyanın tamamı bağlantıdaki sayfada, kanıt bağlantıları özetin dipnotlarındaki kaynaklardır (en çok on). Site, metinlerini yapay zekâ yardımıyla ürettiğini ve hata içerebileceklerini söylüyor. Liste mevcut kuruluşların adını, çatısını ve kategorisini değiştirmez.
+
+Önceki güncelleme: 1 Aralık 2026. Kaynak izlemenin 22–30 Kasım arasında bulduğu değişiklikler işlendi. Boykot Dedektifi: Subway, Arby's Türkiye, Usta Dönerci ve Usta Pideci “Boykot”; Çerezya, Köfteci Yusuf ve World of Tanks “Şüpheli”; Fitmoda, Supplementler.com ve Vitaminler.com eklendi; sitede artık açılmayan Brisa, Lassa, Bridgestone, Filiz, Vredestein ve havit kayıtları “geri çekildi” işaretli (yalnız değişen sayfalar yeniden okundu). Bilinçli Tüketim: Amazon'un markaları (AWS, Alexa, Fire, Luna, Zappos, Whole Foods…) eklendi, HSBC 2 çarpıya indi, Twitch geri çekildi. Kolay Boykot: LAVAZZA ve Chokella eklendi; Starbucks ve Jacobs çeşitlerinin kayıtları geri çekildi. bykt 1 Aralık verisine geçirildi.
 
 20 Kasım 2026: No Thanks ve Boycat'te geçen, metninde sahibini söylediği hâlde ("X is owned by Y", "Y owns X") çatısız duran 625 marka sahibinin altına alındı (çalışma grubunun onayıyla): en çok Unilever (157), PepsiCo (110), Coca-Cola (90), Nestlé (33), Procter & Gamble (30), Galderma (24), Paramount (23). Bu iki listenin çatı alanı olmadığı için markanın adı veritabanındaki bir kayıtla eşleşmeyince çatısız kalıyordu. Yatırım şirketlerini sahip gösteren kayıtlar (BlackRock, General Atlantic) bağlanmadı.
 
