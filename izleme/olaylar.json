@@ -1,5 +1,41 @@
 [
  {
+  "id": "2026-12-16|bykt|royEIrjAqndIZqP7CJc8|ekleme",
+  "tespit": "2026-12-16",
+  "liste": "bykt",
+  "kimlik": "royEIrjAqndIZqP7CJc8",
+  "marka": "Dürümle",
+  "cati": "Mediterra Capital (%56), Yeni Konsorsiyum (%44)",
+  "tur": "ekleme",
+  "url": "https://bykt.org/marka/d%C3%BCr%C3%BCmle",
+  "sonraki": "İnsafa Bağlı",
+  "tarih": "2026-12-15"
+ },
+ {
+  "id": "2026-12-16|bykt|vDdKDuebHWwMmtMqvtdh|ekleme",
+  "tespit": "2026-12-16",
+  "liste": "bykt",
+  "kimlik": "vDdKDuebHWwMmtMqvtdh",
+  "marka": "Derby",
+  "cati": "Yıldız Holding",
+  "tur": "ekleme",
+  "url": "https://bykt.org/marka/derby",
+  "sonraki": "İnsafa Bağlı",
+  "tarih": "2026-12-15"
+ },
+ {
+  "id": "2026-12-16|bykt|PanAc29EIPzLcAEe8YrX|ekleme",
+  "tespit": "2026-12-16",
+  "liste": "bykt",
+  "kimlik": "PanAc29EIPzLcAEe8YrX",
+  "marka": "Claude",
+  "cati": "Anthropic, PBC",
+  "tur": "ekleme",
+  "url": "https://bykt.org/marka/claude",
+  "sonraki": "Kesin Boykot",
+  "tarih": "2026-12-15"
+ },
+ {
   "id": "2026-12-15|bd|1957|cikarma",
   "tespit": "2026-12-15",
   "liste": "bd",
