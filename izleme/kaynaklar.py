@@ -1146,7 +1146,9 @@ KAYNAKLAR = {
                kapsam="şirket dizini (yalnız eklenen ve çıkan şirketler izlenir)"),
     "afsc": dict(ad="AFSC Gazze listesi", site=AFSC, cek=cek_afsc, siklik="gunluk", birim="şirket",
                  kapsam="listenin tamamı"),
-    "dbio": dict(ad="DBIO", site=DBIO, cek=cek_dbio, siklik="gunluk", birim="veri dosyası",
+    # 2026-12-17: DBIO'nun sunucusu (SiteGround) 7 Aralık'tan beri GitHub'ın adreslerine HTTP 202 bot koruması ya da bağlantı hatası
+    # döndürüyor, Mac'ten açılıyor; 7 günlük pay dolunca her çalışma hata veriyordu. Boycat gibi Mac'teki haftalık görevle kontrol edilir.
+    "dbio": dict(ad="DBIO", site=DBIO, cek=cek_dbio, siklik="yerel", birim="veri dosyası",
                  kapsam="veri sayfasındaki CSV dosyaları"),
     "inv": dict(ad="AFSC Investigate", site="https://investigate.info", cek=cek_inv, siklik="gunluk",
                 birim="veri dosyası", kapsam="indirme sayfasındaki veri seti"),

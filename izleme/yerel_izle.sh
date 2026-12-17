@@ -1,10 +1,10 @@
 #!/bin/zsh
-# Mac'te çalışan haftalık kontrol: GitHub'ın sunucularından okunamayan kaynaklar (şimdilik Boycat, bot koruması).
+# Mac'te çalışan haftalık kontrol: GitHub'ın sunucularından okunamayan kaynaklar (Boycat ve 2026-12-17'den beri DBIO, bot koruması).
 # launchd görevi: ~/Library/LaunchAgents/com.boykot.izleme-yerel.plist (pazartesi 10:00). Kendi depo kopyasıyla çalışır, çalışma
 # klasörüne (Documents) dokunmaz. Kurulum ve kaldırma: izleme/README.md. Kayıt: ~/Library/Logs/boykot-izleme.log
 set -u
 KOK="$HOME/Library/Application Support/boykot-izleme"
-KAYNAK="${1:-bc}"
+KAYNAK="${1:-bc,dbio}"
 GECICI=$(mktemp -d)
 trap 'rm -rf "$GECICI"' EXIT
 export PATH="/opt/homebrew/bin:/usr/bin:/bin" PYTHONDONTWRITEBYTECODE=1 GITHUB_REPOSITORY="hninan24/bcgveritabani"
@@ -38,5 +38,5 @@ if [ "$gonderildi" = 1 ] && [ -s "$BILDIRIM" ]; then
     gh issue create -R "$GITHUB_REPOSITORY" --title "Kaynak listelerindeki değişiklikler" --label izleme --body-file "$BILDIRIM"
   fi
 fi
-[ "$gonderildi" = 1 ] || { osascript -e 'display notification "Boycat kontrolü gönderilemedi; ~/Library/Logs/boykot-izleme.log" with title "Boykot izleme"'; exit 1; }
+[ "$gonderildi" = 1 ] || { osascript -e 'display notification "Mac'teki kaynak kontrolü ('"$KAYNAK"') gönderilemedi; ~/Library/Logs/boykot-izleme.log" with title "Boykot izleme"'; exit 1; }
 echo "bitti: $(date '+%F %T')"

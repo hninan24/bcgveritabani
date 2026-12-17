@@ -10,9 +10,9 @@ GitHub Actions'taki **Kaynak izleme** iş akışı (`.github/workflows/izleme.ym
 
 | Zaman | Kontrol edilen kaynaklar |
 |---|---|
-| Her gün 07:17 (TSİ) | bykt, Bilinçli Tüketim, Eczanede Boykot, Who Profits, AFSC Gazze listesi, DBIO, AFSC Investigate, Abbott & Keefer, BoykotListe, Genç Müslümanlar, Boycott Israel, Yerli Reçete, No Thanks |
+| Her gün 07:17 (TSİ) | bykt, Bilinçli Tüketim, Eczanede Boykot, Who Profits, AFSC Gazze listesi, AFSC Investigate, Abbott & Keefer, BoykotListe, Genç Müslümanlar, Boycott Israel, Yerli Reçete, No Thanks |
 | Pazartesi 07:47 (TSİ) | Yukarıdakiler ve tam tarama gerektiren Boykot Dedektifi, Kolay Boykot ve Boykot.co |
-| Pazartesi 10:00, Mac'ten | Boycat (site GitHub'ın sunucularını engelliyor) |
+| Pazartesi 10:00, Mac'ten | Boycat ve DBIO (iki site de GitHub'ın sunucularını engelliyor; DBIO 17 Aralık 2026'dan beri burada) |
 
 Boykot Market 18 Kasım 2026'da veritabanından çıkarıldı ve izlemeden alındı (kullanıcı kararı: hacmi ve kararsızlığı veriyi bozuyordu). 9 Kasım'da tespit edilen 4.663 Boykot Market olayı olay kaydında durur; Boykot Market'siz sayfalarda görünmez.
 
@@ -30,7 +30,7 @@ GitHub zamanlanmış çalışmaları yoğunluğa göre birkaç dakika ile bir sa
 | Eczanede Boykot | Ana sayfadaki boykot firmaları, firmaların ürün sayfaları, sitedeki liste tarihi | boykot firmaları ve ilaçları |
 | Who Profits | Şirket dizini | yalnız eklenen ve çıkan şirketler |
 | AFSC Gazze listesi | Liste sayfası (şirketler, türleri, ülkeleri, kategorileri, metinleri) | listenin tamamı |
-| DBIO | Veri sayfasındaki CSV dosyaları (ad ve içerik) | yeni ya da değişen veri dosyası |
+| DBIO | Veri sayfasındaki CSV dosyaları (ad ve içerik). Mac'teki görevle kontrol edilir. | yeni ya da değişen veri dosyası |
 | AFSC Investigate | İndirme sayfasındaki veri seti (ad ve içerik) | yeni ya da değişen veri seti |
 | Abbott & Keefer | Site haritasındaki marka sayfaları | yalnız eklenen ve çıkan markalar |
 | Boykot Market | **18 Kasım 2026'dan beri izlenmiyor**: liste veritabanından çıkarıldı. Okuyucu duruyor (arama dosyası ve yaklaşık 6.300 marka sayfası); elle `bmk` adıyla çalıştırılabilir. | — |
@@ -89,6 +89,6 @@ Geri çekmeler, veritabanı derlenirken olay kaydından kendiliğinden işaretle
 - DBIO ve Investigate'te yalnız veri dosyasının değişip değişmediğine bakılır. Değişirse yeni dosya elle incelenir.
 - Kolay Boykot'ta kayıtlar sitenin kayıt numarasıyla izlenir. Adresi ya da adı değişen kayıt “Ad değişikliği” olur, geri çekme sayılmaz. Hem numarası hem adresi değişen kayıt (P&G → Procter & Gamble gibi) çıkarma ve ekleme görünür, elle kontrol edilmelidir. Seviye kategorisinde durup rozeti “Boykot” olmaktan çıkan marka kapsam dışına düşer ve geri çekme olayı üretir. Sayfası açılmayan markalar (130 ürün adı, 03.11.2026) kapsam dışıdır; sayfası açılırsa “kapsama girdi” görünür.
 - Boykot.co'da bazı marka sayfaları sürekli sunucu hatası (500) verir. Bu markalar kategori satırındaki ya da yan karttaki bilgiyle (ad, durum, kısaltılmış metin) kaydedilir. Daha önce tam okunmuş bir sayfa bozulursa önceki kaydı korunur. Kategori sayfaları yalnız boykottaki markaları listelediği için “Boykot değil” markalar yalnız kartlardan bulunur; hiçbir karta düşmeyen “Boykot değil” kaydı görülmez.
-- Boycat'in sitesi (research.boycat.io) GitHub'ın sunucularına HTTP 403 ile bot koruması döndürüyor, bu yüzden GitHub'da çalışmaz. Mac'teki launchd görevi (`~/Library/LaunchAgents/com.boykot.izleme-yerel.plist`, betik `yerel_izle.sh`) her pazartesi 10:00'da kontrol eder, sonucu depoya gönderir ve değişiklik varsa Issue'ya yazar. Mac o saatte uykudaysa uyanınca çalışır, kapalıysa o hafta atlanır. Kendi depo kopyası ve Python ortamı `~/Library/Application Support/boykot-izleme/` altındadır, kaydı `~/Library/Logs/boykot-izleme.log`. Elle çalıştırmak için: `launchctl kickstart gui/$(id -u)/com.boykot.izleme-yerel`. Kaldırmak için: `launchctl bootout gui/$(id -u)/com.boykot.izleme-yerel`, ardından plist ve klasör silinir.
+- Boycat'in sitesi (research.boycat.io) GitHub'ın sunucularına HTTP 403 ile bot koruması döndürüyor, bu yüzden GitHub'da çalışmaz. DBIO da 7 Aralık 2026'dan beri GitHub'a HTTP 202 ya da bağlantı hatası döndürüyor (Mac'ten açılıyor); 17 Aralık'ta aynı göreve alındı. Mac'teki launchd görevi (`~/Library/LaunchAgents/com.boykot.izleme-yerel.plist`, betik `yerel_izle.sh`) her pazartesi 10:00'da kontrol eder, sonucu depoya gönderir ve değişiklik varsa Issue'ya yazar. Mac o saatte uykudaysa uyanınca çalışır, kapalıysa o hafta atlanır. Kendi depo kopyası ve Python ortamı `~/Library/Application Support/boykot-izleme/` altındadır, kaydı `~/Library/Logs/boykot-izleme.log`. Elle çalıştırmak için: `launchctl kickstart gui/$(id -u)/com.boykot.izleme-yerel`. Kaldırmak için: `launchctl bootout gui/$(id -u)/com.boykot.izleme-yerel`, ardından plist ve klasör silinir.
 - Boykot Dedektifi Cloudflare arkasındadır. GitHub'ın sunucularını engellerse haftalık tarama hata verir. Bu durumda tarama yerelde çalıştırılır: `python izleme/izle.py bd`, ardından değişen dosyalar gönderilir.
 - Bir sitenin sayfa yapısı değişirse ayrıştırıcı kayıtları okuyamaz ya da yanlış okur. Okunan kayıt sayısı önceki kontrole göre çok düşükse ya da kayıtların yarısından fazlası birden değişmiş görünüyorsa kaynak “kontrol edilemedi” sayılır ve anlık görüntüsü güncellenmez. Değişiklik gerçekse iş akışı **zorla** kutusu işaretlenerek yeniden çalıştırılır. Ayrıştırıcı bozulduysa `izleme/kaynaklar.py` düzeltilir.
