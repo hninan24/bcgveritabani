@@ -38,5 +38,5 @@ if [ "$gonderildi" = 1 ] && [ -s "$BILDIRIM" ]; then
     gh issue create -R "$GITHUB_REPOSITORY" --title "Kaynak listelerindeki değişiklikler" --label izleme --body-file "$BILDIRIM"
   fi
 fi
-[ "$gonderildi" = 1 ] || { osascript -e 'display notification "Mac'teki kaynak kontrolü ('"$KAYNAK"') gönderilemedi; ~/Library/Logs/boykot-izleme.log" with title "Boykot izleme"'; exit 1; }
+[ "$gonderildi" = 1 ] || { osascript -e 'display notification "Mac kaynak kontrolü ('"$KAYNAK"') gönderilemedi; ~/Library/Logs/boykot-izleme.log" with title "Boykot izleme"'; exit 1; }
 echo "bitti: $(date '+%F %T')"

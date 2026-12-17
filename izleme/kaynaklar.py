@@ -586,12 +586,12 @@ def dosya_kaydi(ad, icerik, url):
     return kayit(ad, None, True, None, None, (), url, sha256=sha(icerik), boyut=len(icerik))
 
 
-def dosyalar(onceki, sayfa, bul, ad):
+def dosyalar(onceki, sayfa, bul, ad, **kw):
     """Veri dosyası kaynakları (DBIO, Investigate): dosya bağlantıları sayfadan okunur. Sayfa okunamazsa (bot koruması, boş sayfa)
     önceki kontroldeki dosyalar doğrudan indirilir; sayfaya yeni dosya eklendiyse sayfa açıldığı ilk gün görülür."""
     uyari = []
     try:
-        urls = bul(al(sayfa).text)
+        urls = bul(al(sayfa, **kw).text)
         if not urls:
             az_okundu(f"{ad}: sayfada veri dosyası bağlantısı bulunamadı", 0)
     except GeciciHata as e:
@@ -602,13 +602,19 @@ def dosyalar(onceki, sayfa, bul, ad):
     yeni = {}
     for u in urls:
         n = u.rsplit("/", 1)[-1]
-        yeni[n] = dosya_kaydi(n, al(u).content, u)
+        yeni[n] = dosya_kaydi(n, al(u, **kw).content, u)
     return {"kayitlar": yeni, "parmak_izi": sha(json.dumps(yeni, sort_keys=True)), "meta": {"dosya": len(yeni)},
             "uyarilar": uyari}
 
 
+# 2026-12-17: DBIO'nun güvenlik duvarı tam Chrome tarayıcı kimliğiyle gelen ama tarayıcı olmayan istekleri kesiyor (bağlantı kapanır ya da
+# HTTP 202 doğrulama sayfası). Kendini açıkça tanıtan istek geçiyor; bu kaynak için kimlik budur.
+DBIO_UA = "bcg-izleme/1.0 (+https://github.com/hninan24/bcgveritabani)"
+
+
 def cek_dbio(onceki):
-    return dosyalar(onceki, DBIO, lambda t: tekil(re.findall(r'sourceFile\s*=\s*"([^"]+\.csv)"', t)), "DBIO")
+    return dosyalar(onceki, DBIO, lambda t: tekil(re.findall(r'sourceFile\s*=\s*"([^"]+\.csv)"', t)), "DBIO",
+                    headers={"User-Agent": DBIO_UA})
 
 
 # ===================================================================== AFSC Investigate
