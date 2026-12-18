@@ -1,5 +1,43 @@
 [
  {
+  "id": "2026-12-18|bykt|gLNaNXdB4WUGJHpS7LZp|ekleme",
+  "tespit": "2026-12-18",
+  "liste": "bykt",
+  "kimlik": "gLNaNXdB4WUGJHpS7LZp",
+  "marka": "On",
+  "cati": "On Holding AG",
+  "tur": "ekleme",
+  "url": "https://bykt.org/marka/on",
+  "sonraki": "Kesin Boykot",
+  "tarih": "2026-12-17"
+ },
+ {
+  "id": "2026-12-18|bykt|0zrsXVcxviXZO8bcFx70|seviye_yukseltme",
+  "tespit": "2026-12-18",
+  "liste": "bykt",
+  "kimlik": "0zrsXVcxviXZO8bcFx70",
+  "marka": "Omix",
+  "cati": "Mıstaçoğlu Holding A.Ş.",
+  "tur": "seviye_yukseltme",
+  "url": "https://bykt.org/marka/omix",
+  "onceki": "Alınabilir",
+  "sonraki": "Kesin Boykot",
+  "kapsam": "girdi",
+  "tarih": "2026-12-17"
+ },
+ {
+  "id": "2026-12-18|bykt|HuHzdQLhOZkUZ7ur0msq|ekleme",
+  "tespit": "2026-12-18",
+  "liste": "bykt",
+  "kimlik": "HuHzdQLhOZkUZ7ur0msq",
+  "marka": "GIGABYTE",
+  "cati": "Giga-Byte Technology Co., Ltd.",
+  "tur": "ekleme",
+  "url": "https://bykt.org/marka/gigabyte",
+  "sonraki": "Kesin Boykot",
+  "tarih": "2026-12-17"
+ },
+ {
   "id": "2026-12-16|bykt|royEIrjAqndIZqP7CJc8|ekleme",
   "tespit": "2026-12-16",
   "liste": "bykt",
