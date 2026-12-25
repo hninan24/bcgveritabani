@@ -635,7 +635,11 @@
    "cati": "Procter & Gamble (P&G)",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Procter & Gamble (P&G) çatı şirketine ait tıraş bıçağı markası.",
+   "kaynaklar": [
+    "https://sciencebusiness.net/news/75445/Proctor-%26-Gamble-signs-master-collaboration-deal-with-the-Hebrew-University",
+    "https://finder.startupnationcentral.org/mnc_page/procter-gamble"
+   ],
+   "metin": "P&G, Tel Aviv'de bir inovasyon merkezi (Israel House of Innovation) kurmuştur. Marka, P&G çatısı altında yer alır. Venus (ABD) için kısa bilgi: kişisel bakım kategorisinde kadınlara özel tıraş bıçağı markası sunan bir markadır. P&G, İbrani Üniversitesi ile de ana bir iş birliği anlaşması imzalamıştır. Şirket, İsrail İnovasyon Kurumu (IIA) ile resmi bir anlaşma imzalayarak devlet destekli girişimlerle ortaklık kurma hakkı elde etmiştir. Bu nedenle Venus, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/venus"
   },
@@ -744,7 +748,10 @@
    "eklenme": "2026-02-09",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Eczacıbaşı holding markası olduğu için bu listede yer alıyor.",
+   "kaynaklar": [
+    "https://www.eczacibasimomentum.com/portfoy.aspx"
+   ],
+   "metin": "Eczacıbaşı, 1942'de kurulan ve merkezi İstanbul'da bulunan bir Türk holdingidir. Servis ürünleri Eczacıbaşı tarafından pazarlanır. Servis, Türkiye kökenli, temizlik alanında faaliyet gösteren bir markadır (endüstriyel/Otel/Restoran tipi peçete ve kağıtlar). Sitedeki kayda göre holdingin girişim sermayesi kolu Eczacıbaşı Momentum'un portföyünde İsrail merkezli bir şirket bulunmaktadır. Üretimin büyük kısmı Türkiye'deki fabrikalarda yapılmakta, Çin devletiyle ilişkilendirilecek bir yatırım bulunmamaktadır. Bu nedenle Servis, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-02-09",
    "url": "https://bykt.org/marka/servis"
   },
@@ -779,7 +786,10 @@
    "eklenme": "2026-01-23",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Groupe SEB bünyesinde faaliyet gösteren özellikle de İsrail'de faaliyetlerini günden güne arttıran ev aletleri firması.",
+   "kaynaklar": [
+    "https://www.groupeseb.com/en/sample-portfolio-seb-alliance"
+   ],
+   "metin": "Groupe SEB'in girişim kolu SEB Alliance, İsrail merkezli su filtrasyon girişimi Advanced Mem-Tech'e yatırım yapmıştır. Marka, Groupe SEB çatısı altında yer alır. Tefal markası ev aletleri sektöründe yer alır; menşei Fransa. Grubun markalarından Tefal, İsrail pazarında güçlü bir konumdadır ve 2020'de İsrail'de 'Superbrand' ödülü almıştır. Groupe SEB, Fransız bir küçük ev aletleri grubudur. Sonuç: Tefal, çatı şirketin durumu gereği Kesin Boykot sınıfında listelenir.",
    "tarih": "2026-01-23",
    "url": "https://bykt.org/marka/tefal"
   },
@@ -797,7 +807,11 @@
    "cati": "Mondelez",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Mondelez'e ait bir sakız markası.",
+   "kaynaklar": [
+    "https://www.timesofisrael.com/us-foodmaker-mondelez-seeks-to-tap-into-israeli-foodtech-ecosystem/",
+    "https://www.foodbusinessnews.net/articles/17261-mondelez-invests-in-israel-food-tech-startup"
+   ],
+   "metin": "Şıpsevdi boykot listesinde mi? Evet: Kesin Boykot. Raflarda ve çevrimiçi mağazalarda Şıpsevdi adıyla bulunan ürünler gıda alanına girer; marka ABD kökenlidir. Şıpsevdi, Mondelez grubuna bağlı bir markadır. Mondelez, İsrailli gıda şirketi Strauss Group'un kurduğu gıda teknolojisi kuluçka merkezi The Kitchen'ın ortaklarından biridir. Şirket, İsrail merkezli gıda teknolojisi girişimi Torr FoodTech'e yatırım yapmıştır. Mondelez, İsrail'in gıda teknolojisi ekosistemine yönelik bir girişim programı yürütmektedir. Çatı şirketin bu bağları nedeniyle Şıpsevdi de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/%C5%9F%C4%B1psevdi"
   },
@@ -861,7 +875,10 @@
    "eklenme": "2026-01-23",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Groupe SEB bünyesinde faaliyet gösteren mutfak ekipmanları markası.",
+   "kaynaklar": [
+    "https://www.groupeseb.com/en/sample-portfolio-seb-alliance"
+   ],
+   "metin": "Groupe SEB'in girişim kolu SEB Alliance, İsrail merkezli su filtrasyon girişimi Advanced Mem-Tech'e yatırım yapmıştır. WMF ürünleri Groupe SEB tarafından pazarlanır. WMF, Fransa kökenli, mutfak aletleri alanında faaliyet gösteren bir markadır. Grubun markalarından Tefal, İsrail pazarında güçlü bir konumdadır ve 2020'de İsrail'de 'Superbrand' ödülü almıştır. Groupe SEB, Fransız bir küçük ev aletleri grubudur. Bu nedenle WMF, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-23",
    "url": "https://bykt.org/marka/wmf"
   },
@@ -1080,7 +1097,11 @@
    "cati": "VW Grup",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Volkswagen gruba ait araba markalarından bir tanesidir.",
+   "kaynaklar": [
+    "https://itrade.gov.il/hongkong/2018/05/31/volkswagen-group-launches-tel-aviv-innovation-centre-konnect/",
+    "https://techcrunch.com/2016/05/24/vw-invests-300m-in-uber-rival-gett-in-new-ride-sharing-partnership/"
+   ],
+   "metin": "Volkswagen için sonuç: Kesin Boykot. Almanya kökenli Volkswagen, otomotiv kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (otomobil üreticisi). Volkswagen ürünleri Volkswagen Grubu tarafından pazarlanır. Volkswagen Grubu, Tel Aviv'de 'Konnect' adlı bir inovasyon merkezi kurmuştur; merkez İsrailli girişimleri bulup yatırım yapmayı amaçlar. Grup, 2016'da İsrailli taksi uygulaması Gett'e 300 milyon dolar yatırım yapmıştır. Volkswagen, Mobileye ve Champion Motors ile İsrail'de otonom araçla yolcu taşımacılığı projesine yatırım yapacağını duyurmuştur. Bu nedenle Volkswagen, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/volkswagen"
   },
@@ -1186,7 +1207,11 @@
    "cati": "Pepsi",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "PepsiCo'nun Frito-Lay şirketinin sahibi olduğu bir cips markasıdır.",
+   "kaynaklar": [
+    "https://www.bbc.com/news/business-45244759",
+    "https://www.calcalistech.com/ctechnews/article/hjnyjyxqjx"
+   ],
+   "metin": "PepsiCo, 2018'de İsrail merkezli ev tipi gazlı içecek makinesi üreticisi SodaStream'i yaklaşık 3,2 milyar dolara satın almıştır. Çerezza, PepsiCo grubuna bağlı bir markadır. Çerezza (ABD) için kısa bilgi: gıda kategorisinde cips sunan bir markadır. Şirketin Sabra humus markası üzerinden İsrailli Strauss Group ile ortaklığı da sitedeki gerekçeler arasındadır. SodaStream'in fabrikası uzun yıllar işgal altındaki Batı Şeria'daki Mishor Adumim sanayi bölgesinde bulunmuş, sonradan Necef'e taşınmıştır. Bu nedenle Çerezza, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/%C3%A7erezza"
   },
@@ -1308,7 +1333,10 @@
    "cati": "Unilever",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Unilever'e ait bir temizlik ürünleri markası.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Unilever"
+   ],
+   "metin": "İngiltere kökenli Yumoş, temizlik kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır. Marka, Unilever çatısı altında yer alır. Unilever, sitedeki kayda göre Ben & Jerry's markasının İsrail lisansını yerel bir ortağa devretmiş ve işgal altındaki topraklarda satışın sürmesine yol açmıştır. Unilever, İngiltere ve Hollanda kökenli çok uluslu bir tüketim ürünleri grubudur. Grubun İsrailli gıda şirketi Strauss ile ortaklıkları sürmüştür. Bu nedenle Yumoş, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/yumo%C5%9F"
   },
@@ -1353,7 +1381,11 @@
    "cati": "Pepsi",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "PepsiCo tarafından üretildiği ve gelirlerinin tamamının çatı firmaya gitmesi nedeniyle boykot.",
+   "kaynaklar": [
+    "https://www.bbc.com/news/business-45244759",
+    "https://www.calcalistech.com/ctechnews/article/hjnyjyxqjx"
+   ],
+   "metin": "Yedigün, ABD kökenli, içecek alanında faaliyet gösteren bir markadır. Yedigün, PepsiCo grubuna bağlı bir markadır. PepsiCo, 2018'de İsrail merkezli ev tipi gazlı içecek makinesi üreticisi SodaStream'i yaklaşık 3,2 milyar dolara satın almıştır. Şirketin Sabra humus markası üzerinden İsrailli Strauss Group ile ortaklığı da sitedeki gerekçeler arasındadır. SodaStream'in fabrikası uzun yıllar işgal altındaki Batı Şeria'daki Mishor Adumim sanayi bölgesinde bulunmuş, sonradan Necef'e taşınmıştır. Özetle Yedigün, sahiplik zinciri nedeniyle Kesin Boykot kategorisindedir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/yedig%C3%BCn"
   },
@@ -1550,6 +1582,25 @@
    "metin": "Almanya kökenli Audi, otomotiv kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (otomobil markası). Audi, Volkswagen Grubu portföyündeki markalardan biridir. Volkswagen Grubu, Tel Aviv'de 'Konnect' adlı bir inovasyon merkezi kurmuştur; merkez İsrailli girişimleri bulup yatırım yapmayı amaçlar. Grup, 2016'da İsrailli taksi uygulaması Gett'e 300 milyon dolar yatırım yapmıştır. Volkswagen, Mobileye ve Champion Motors ile İsrail'de otonom araçla yolcu taşımacılığı projesine yatırım yapacağını duyurmuştur. Çatı şirketin bu bağları nedeniyle Audi de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-09",
    "url": "https://bykt.org/marka/audi"
+  },
+  "6WT7gQQ0RjiLq76DzSJM": {
+   "ad": "Kumho Tire",
+   "cati": "Qingdao Doublestar Co.",
+   "eklenme": "2026-12-25",
+   "hukum": "Kesin Boykot",
+   "kapsam": true,
+   "kaynaklar": [
+    "https://www.delphygroup.com/1250.html",
+    "https://www.european-rubber-journal.com/article/2099466/doublestar-forecasts-first-half-return-to-profit-after-kumho-integration",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601540",
+    "https://ustr.gov/sites/default/files/files/Press/Releases/2026/USTR%20Report%20in%20the%20Section%20301%20Investigation%20Acts%20Policies%20and%20Practices%20of%20Cambodia%20Relating%20to%20Structural%20Excess%20Capacity%20and%20Production%20in%20Manufacturing%20Sectors.pdf",
+    "https://www.shuforcedlabour.org/drivingforce/c/314",
+    "https://shura.shu.ac.uk/34918/48/Driving%20Force%20Automotive%20Supply%20Chains%20anf%20Forced%20Labor%20July%202025%20.pdf",
+    "https://www.kumhotire.com/en/company/ovseaList.do"
+   ],
+   "metin": "Çin Devleti (Qingdao SASAC) Hâkim Mülkiyeti ve Nisan 2026 Devri:\n\n1960’ta Güney Kore’de kurulan Kumho Tire’ın %45’lik kontrol hissesi, Temmuz 2018’de Çin devletine bağlı Doublestar Group tarafından satın alınmıştır. 26 Mart 2026’da Çin Sermaye Piyasası Kurulu’nun (CSRC) onayının ardından 12 Nisan 2026’da tamamlanan 4,927 milyar Yuan’lık işlemle bu %45’lik kontrol payı, Çin devlet şirketi Qingdao Doublestar Co., Ltd.’ye (000599.SZ) resmen devredilmiştir. Hem Avrupa Komisyonu’nun (EU) 2026/1540 sayılı resmi tüzüğü (6 Temmuz 2026) hem de ABD Ticaret Temsilciliği’nin (USTR) 19 Kasım 2026 tarihli raporu, Qingdao Doublestar’ın Çin’in Shandong eyaletinde Qingdao Belediyesi Devlet Varlıkları Komisyonu (SASAC) tarafından kontrol edilen bir Çin devlet işletmesi (SOE) olduğunu teyit etmektedir. Kâr ve temettü akışının doğrudan Doğu Türkistan’da Uygur Türklerine sistematik zulüm uygulayan Çin devlet mülkiyetine gitmesi temel boykot gerekçesidir.\n\nDoğu Türkistan (Uygur Zorla Çalıştırma) Tedarik Zinciri Bağlantısı — Sheffield Hallam \"Driving Force\" Raporu:\n\nİngiltere’deki Sheffield Hallam Üniversitesi Helena Kennedy Uluslararası Adalet Merkezi tarafından yayımlanan \"Driving Force: Automotive Supply Chains and Forced Labor in the Uyghur Region\" raporunda (Aralık 2022; Temmuz 2025 revizyonu), Kumho Tire Doğu Türkistan’dan (Sincan) doğrudan hammadde tedarik eden lastik üreticileri arasında belgelenmiştir. Rapora göre Kumho Tire, Doğu Türkistan’ın Karamay kentinde faaliyet gösteren Çin devlet devi PetroChina (CNPC) iştiraki Dushanzi Petrochemical Co., Ltd.’den sentetik kauçuk (SSBR) tedarik etmektedir. Dushanzi Petrochemical’ın Güney Sincan’daki köylerden devlet destekli \"yoksullukla mücadele\" Uygur işçi transfer programları yürüttüğü, köylere parti kadrosu \"eşleştirmesi\" yaptığı ve jiletli tellerle çevrili sanayi parklarından ürün aldığı raporda belgelenmiştir.\n\nÇin’deki Üretim Ağı ve Batılı Fon Payı:\n\nKumho Tire’ın Nanjing, Tianjin ve Changchun’da üç büyük fabrikası ile Tianjin’de Ar-Ge merkezi bulunmaktadır. Kore Borsası’ndaki halka açık payların küçük bir bölümünde ayrıca Vanguard (%2,02) ve BlackRock (%0,78) yer almaktadır.\n\nİsrail ve LGBTQ+ Şeffaflık Notu:\n\nKumho Tire’ın resmi küresel yapılanma kayıtlarına göre İsrail’de kendi mülkiyetinde bir ofisi, fabrikası veya Ar-Ge merkezi bulunmamaktadır; marka BDS veya WhoProfits listelerinde yer almamakta ve İsrail ordusuyla (IDF) askeri tedarik sözleşmesi taşımamaktadır (İsrail’deki varlığı standart ticari ithalat/satışla sınırlıdır). Şirketin kurumsal düzeyde tescilli bir LGBTQ+ / Pride sponsorluğu da tespit edilmemiştir. Kesin Boykot kararı doğrudan Çin Devleti’nin (Qingdao SASAC / Qingdao Doublestar) %45 hâkim mülkiyetine ve Doğu Türkistan (Dushanzi Petrochemical) zorla çalıştırma tedarik zinciri kaydına dayanmaktadır.",
+   "tarih": "2026-12-25",
+   "url": "https://bykt.org/marka/kumho-tire"
   },
   "6WxLwBoU1xrvuhnjmvJq": {
    "ad": "wix",
@@ -1754,7 +1805,11 @@
    "cati": "Danone",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Danone'ye ait bir su ve mineralli su markası.",
+   "kaynaklar": [
+    "https://www.glassonline.com/danone-buys-into-israeli-operation/",
+    "https://www.timesofisrael.com/french-dairy-giant-danone-leads-3-5m-investment-into-israeli-cultured-milk-startup/"
+   ],
+   "metin": "Danone, 1996'dan beri İsrailli gıda şirketi Strauss Group'un süt ürünleri iştiraki Strauss Dairies'in ortağıdır. Sırma ürünleri Danone tarafından pazarlanır. Raflarda ve çevrimiçi mağazalarda Sırma adıyla bulunan ürünler içecek alanına girer; marka Fransa kökenlidir. Strauss Group, kendi sitesinde İsrail ordusunun Golani Tugayı'na gıda ve destek paketi sağladığını beyan etmiştir. Danone, 2023'te İsrailli kültür sütü girişimi Wilk'e yapılan yatırım turuna liderlik etmiştir. Çatı şirketin bu bağları nedeniyle Sırma de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/s%C4%B1rma"
   },
@@ -1918,7 +1973,11 @@
    "cati": "Henkel",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Henkel'e ait bir saç şekillendirici sprey markası.",
+   "kaynaklar": [
+    "https://www.henkel.com/press-and-media/press-releases-and-kits/2021-01-07-henkel-invests-in-technology-start-up-feelit-1141594",
+    "https://innovationisrael.org.il/en/winner/henkel/"
+   ],
+   "metin": "Henkel'in girişim kolu Henkel Tech Ventures, 2021'de Hayfa merkezli sensör girişimi Feelit'e yatırım yapmıştır. Marka, Henkel çatısı altında yer alır. Taft (Almanya) için kısa bilgi: kozmetik kategorisinde saç şekillendirici sprey sunan bir markadır. Henkel, İsrail İnovasyon Kurumu ile ortak teknoloji çağrıları yürütmüştür. Grubun İsrail'de Hayfa'da Henkel Soad Ltd. iştiraki ve Netanya'da Yapıştırıcı Teknolojileri birimi bulunmaktadır. Bu nedenle Taft, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-07-29",
    "url": "https://bykt.org/marka/taft"
   },
@@ -2394,7 +2453,10 @@
    "cati": "Perfetti Van Melle",
    "hukum": "İnsafa Bağlı",
    "kapsam": true,
-   "metin": "Perfetti Van Melle'ye ait bir sakız markası.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Perfetti_Van_Melle"
+   ],
+   "metin": "Perfetti Van Melle, 2022'nin sonunda Mondelez International'ın Avrupa ve ABD sakız işini 1,35 milyar dolara satın almıştır. Perfetti Van Melle, Vivident markasının bağlı olduğu şirkettir. İtalya kökenli Vivident, gıda kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (sakız). Bu anlaşmayla Trident, Dentyne ve Stimorol gibi markalar belirli pazarlarda şirket bünyesine geçmiştir. Sitede bu bağ doğrudan İsrail desteği olarak değil, kırmızı sınıftaki bir şirkete yapılan yüklü ödeme olarak 'İnsafa Bağlı' değerlendirilmiştir. Özetle Vivident, sahiplik zinciri nedeniyle İnsafa Bağlı kategorisindedir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/vivident"
   },
@@ -2764,7 +2826,10 @@
    "cati": "Mattel",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Mattel'e ait bir kutu oyunu markası.",
+   "kaynaklar": [
+    "https://www.hollywoodreporter.com/news/general-news/celebrities-entertainment-executives-sign-open-letter-support-israel-1235617300/"
+   ],
+   "metin": "Uno(kart oyunu) (ABD) için kısa bilgi: oyuncak kategorisinde kutu oyunu sunan bir markadır. Uno(kart oyunu), Mattel portföyündeki markalardan biridir. Mattel'in üst yöneticisinin 7 Ekim sonrasında İsrail'e destek veren bir açık mektubu imzaladığı bildirilmiştir. Sitedeki kayda göre bu açık destek, şirketin boykot ölçütlerine göre sınıflandırılmasının gerekçesidir. Çatı şirketin bu bağları nedeniyle Uno(kart oyunu) de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/uno-kart-oyunu"
   },
@@ -3507,7 +3572,11 @@
    "cati": "Pepsi",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "PepsiCo tarafından üretildiği ve gelirlerinin tamamının çatı firmaya gitmesi nedeniyle boykot.",
+   "kaynaklar": [
+    "https://www.bbc.com/news/business-45244759",
+    "https://www.calcalistech.com/ctechnews/article/hjnyjyxqjx"
+   ],
+   "metin": "Tropicana, ABD kökenli, içecek alanında faaliyet gösteren bir markadır (meyve suyu). Tropicana, PepsiCo grubuna bağlı bir markadır. PepsiCo, 2018'de İsrail merkezli ev tipi gazlı içecek makinesi üreticisi SodaStream'i yaklaşık 3,2 milyar dolara satın almıştır. Şirketin Sabra humus markası üzerinden İsrailli Strauss Group ile ortaklığı da sitedeki gerekçeler arasındadır. SodaStream'in fabrikası uzun yıllar işgal altındaki Batı Şeria'daki Mishor Adumim sanayi bölgesinde bulunmuş, sonradan Necef'e taşınmıştır. Çatı şirketin bu bağları nedeniyle Tropicana de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/tropicana"
   },
@@ -3594,7 +3663,10 @@
    "cati": "Nestle",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Nestle'ye ait bir su markası.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Nestl%C3%A9"
+   ],
+   "metin": "Türkiye'de içecek ürünleri arasında yer alan Vittel, İsviçre menşeli olup su alanında hizmet verir. Marka, Nestlé çatısı altında yer alır. Nestlé, sitedeki kayda göre İsrail'in büyük gıda üreticilerinden Osem'in sahibidir. Grup, işgal altındaki topraklardaki sanayi bölgelerinde üretim ve dağıtım tesisleri işletmiştir. Nestlé, İsviçre merkezli çok uluslu bir gıda ve içecek şirketidir. Bu nedenle Vittel, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/vittel"
   },
@@ -3835,7 +3907,10 @@
    "cati": "Mars Inc.",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Mars grubuna ait evcil hayvan maması markası.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Mars,_Incorporated"
+   ],
+   "metin": "Mars, sitedeki kayda göre İsrail'de Jerusalem Venture Partners (JVP) ile stratejik ortaklık kurmuştur. Marka, Mars çatısı altında yer alır. Sheba (ABD) için kısa bilgi: evcil hayvan maması kategorisinde yer alan bir markadır. Mars, gıda, şekerleme ve evcil hayvan beslenmesi alanlarında faaliyet gösteren ABD merkezli bir gruptur. Bu ortaklık, gıda teknolojileri ve Ar-Ge girişimlerinin fonlanmasını kapsamaktadır. Bu nedenle Sheba, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/sheba"
   },
@@ -4317,7 +4392,10 @@
    "cati": "Mercedes-Benz Group",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Mercedes(Daimler) Grubu'na ait yolcu otobüsü markası.",
+   "kaynaklar": [
+    "https://group.mercedes-benz.com/nachhaltigkeit/gesellschaft-governance/corporate-citizenship/statements-spenden.html"
+   ],
+   "metin": "Setra (Almanya) için kısa bilgi: otomotiv kategorisinde yolcu otobüsü üreticisi sunan bir markadır. Marka, Mercedes-Benz Group çatısı altında yer alır. Mercedes-Benz Group, 7 Ekim 2023 sonrasında İsrail'deki yardım kuruluşlarına ve Alman Kızılhaçı'na toplam 1 milyon euro bağış yaptığını açıklamıştır. Grubun CEO'su, saldırıların ardından İsrail ile dayanışmayı açıkça ifade eden paylaşımlar yapmıştır. Şirketin İsrail'de bir teknoloji birimi de bulunmaktadır. Çatı şirketin bu bağları nedeniyle Setra de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/setra"
   },
@@ -4620,6 +4698,23 @@
    "metin": "Suç Aleti: WeChat (Weixin) ve Gözetim Ağı\nTencent'in sahibi olduğu WeChat, Sincan bölgesindeki baskı rejiminin omurgasıdır. Bölgedeki Uygur Türkleri için WeChat bir tercih değil, zorunluluktur. Telefonunda WeChat yüklü olmayan veya uygulamayı kullanmayı bırakan kişiler polis tarafından \"şüpheli\" olarak işaretlenir.\n\nEntegre Ortak Operasyonlar Platformu (IJOP): İnsan Hakları İzleme Örgütü (HRW) raporlarına göre, Sincan polisi tarafından kullanılan devasa fişleme sistemi IJOP, verilerinin çok büyük bir kısmını doğrudan Tencent'in WeChat uygulamasından çeker.\n\nNe Tür Veriler Paylaşılıyor?\n\nKonuşma Analizi: Özel mesajlarda geçen kelimeler (örn: \"Hicret\", \"Namaz\", \"Türkiye\", \"Pasaport\") anlık olarak filtrelenir ve polise raporlanır.\n\nGörsel Tarama: Tencent'in yapay zekası, gönderilen fotoğrafları tarar. Bir kitap kapağı, dini bir sembol veya yasaklı bir kişinin fotoğrafı paylaşıldığında sistem otomatik alarm verir.\n\nİlişki Haritası: Bir kişi \"sakıncalı\" biriyse, onun WeChat listesindeki herkes \"potansiyel suçlu\" olarak işaretlenir.\n\nSonuç: Sızdırılan \"Karakax Listesi\" (Uygur bölgesinden sızan resmi devlet belgeleri) incelendiğinde, birçok kişinin toplama kampına alınma gerekçesinin \"WeChat üzerinden yasadışı (dini/kültürel) içerik paylaşmak\" olduğu görülmüştür. Tencent, bu tutuklamaların bir numaralı dijital tanığı ve ispiyoncusudur.\n\nTencent, sadece bir uygulama sahibi değil, aynı zamanda bir patent fabrikasıdır.\n\nPatent Başvuruları: IPVM (Video Gözetim Araştırma Kurumu), Tencent'in 2019 ve sonrasında aldığı bazı patentlerde \"video analizlerinde etnik köken tespiti\" ifadelerinin geçtiğini ortaya çıkarmıştır.\n\nAkıllı Şehir Projeleri: Tencent Cloud, Çin hükümetinin \"Akıllı Şehir\" projelerinin ana yüklenicilerinden biridir. Sincan'daki şehirlerde kurulan takip sistemlerinin sunucu ve veri işleme altyapısında Tencent teknolojisi kullanılır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/tencent"
+  },
+  "HtsqqscneypO5S83kpYD": {
+   "ad": "Pakmaya",
+   "cati": "Pak Holding A.Ş.",
+   "eklenme": "2026-12-25",
+   "hukum": "Alınabilir",
+   "kapsam": false,
+   "kaynaklar": [
+    "https://www.pakgroup.com/tr/hakkimizda",
+    "https://www.pakgroup.com/tr/markalar/pak-gida-uretim-ve-pazarlama-as",
+    "https://www.pakmaya.com/en/our-production-plants",
+    "https://theline.com.tr/kanadali-lallemandin-pakmayayi-satin-almak-icin-gorustugu-iddia-edildi/",
+    "https://borsaradari.com/blog/kartonsan-pay-devri-hasan-peker-aydin-veli-serin/"
+   ],
+   "metin": "Bağımsız Yerli Mülkiyet:\n\n1972–1973’te Dr. Engin Pak tarafından kurulan Pak Gıda Üretim ve Pazarlama A.Ş. ve çatı şirketi Pak Holding A.Ş., halka kapalı %100 yerli aile şirketleridir. Borsada işlem görmediği için küresel risk fonlarının şirket üzerinde herhangi bir hissedarlığı bulunmamaktadır. Grup, 31 Temmuz 2026’da halka açık iştiraki Kartonsan’daki (%77,21) paylarını yerli yatırımcılara (Hasan Peker ve Aydın Veli Serin) devrederek ana gıda, biyoteknoloji (İntegro) ve ambalaj (İntermat) faaliyetlerine odaklanmıştır.\n\nİsrail Bağlantısı Denetimi:\n\nPakmaya ve Pak Topluluğu’nun İsrail’de kendi mülkiyetinde bir bağlı kuruluşu, fabrikası, Ar-Ge merkezi veya İsrail ordusuyla (IDF) herhangi bir tedarik bağı bulunmamaktadır. 7 Ekim 2023 sonrasında İsrail’e yönelik herhangi bir finansal destek veya siyasi dayanışma açıklaması kaydı yoktur.\n\nDoğu Türkistan (Uygur Zorla Çalıştırma) ve LGBTQ+ Denetimi:\n\nPakmaya’nın tüm üretim tesisleri Türkiye (İzmit, İzmir, Düzce) ve Romanya’dadır (Paşcani). Şirket uluslararası Doğu Türkistan zorla çalıştırma kara listelerinde (ASPI \"Satılık Uygurlar\" veya ABD UFLPA Entity List) yer almamaktadır. Ayrıca Pakmaya veya Pak Holding’in toplumsal ahlakı hedef alan kurumsal bir Pride sponsorluğu, LGBTQ+ şartı imzacılığı veya ideolojik fonlama kampanyası tespit edilmemiştir.\n\n2026 Son Çeyrek Satın Alma Görüşmeleri:\n\nKanadalı özel aile şirketi Lallemand (Chagnon Ailesi) Pakmaya ve Rompak’ı satın almak veya ortak olmak üzere tesis ziyaretleri ve görüşmeler yürütmüş; Çinli Angel Yeast’in de ilgilenenler arasında olduğu aktarılmıştır. Aralık 2026 itibarıyla taraflardan veya Rekabet Kurumu’ndan resmi bir devir duyurusu yapılmamıştır. Mevcut mülkiyet yapısı %100 yerli kalmaya devam etmekte olup, olası bir hisse devrinin kesinleşmesi halinde (özellikle alıcının sermaye yapısına göre) bykt.org kaydı güncellenecektir.\n\nSınıflandırma Kararı:\n\nKüresel fon kuşatmasından uzak yerli aile mülkiyeti, Türkiye merkezli üretimi ve İsrail, Doğu Türkistan ile LGBTQ+ filtrelerinden tamamen temiz geçmesi sebebiyle Pakmaya, maya ve pastacılık ürünleri rafında \"Alınabilir\" statüsündedir.",
+   "tarih": "2026-12-25",
+   "url": "https://bykt.org/marka/pakmaya"
   },
   "HuHzdQLhOZkUZ7ur0msq": {
    "ad": "GIGABYTE",
@@ -5441,7 +5536,11 @@
    "cati": "Mondelez",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Mondelez'e ait bir sakız markası.",
+   "kaynaklar": [
+    "https://www.timesofisrael.com/us-foodmaker-mondelez-seeks-to-tap-into-israeli-foodtech-ecosystem/",
+    "https://www.foodbusinessnews.net/articles/17261-mondelez-invests-in-israel-food-tech-startup"
+   ],
+   "metin": "Kısa cevap: Trident Kesin Boykot sınıfındadır. ABD kökenli Trident, gıda kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (sakız). Mondelez, Trident markasının bağlı olduğu şirkettir. Mondelez, İsrailli gıda şirketi Strauss Group'un kurduğu gıda teknolojisi kuluçka merkezi The Kitchen'ın ortaklarından biridir. Mondelez, İsrail'in gıda teknolojisi ekosistemine yönelik bir girişim programı yürütmektedir. Şirket, İsrail merkezli gıda teknolojisi girişimi Torr FoodTech'e yatırım yapmıştır. Özetle Trident, sahiplik zinciri nedeniyle Kesin Boykot kategorisindedir.",
    "tarih": "2026-02-02",
    "url": "https://bykt.org/marka/trident"
   },
@@ -5539,7 +5638,11 @@
    "cati": "Henkel",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Henkel'e ait bir kişisel bakım ürünleri markası.",
+   "kaynaklar": [
+    "https://www.henkel.com/press-and-media/press-releases-and-kits/2021-01-07-henkel-invests-in-technology-start-up-feelit-1141594",
+    "https://innovationisrael.org.il/en/winner/henkel/"
+   ],
+   "metin": "Syoss markası kişisel bakım sektöründe yer alır; menşei Almanya. Syoss ürünleri Henkel tarafından pazarlanır. Henkel'in girişim kolu Henkel Tech Ventures, 2021'de Hayfa merkezli sensör girişimi Feelit'e yatırım yapmıştır. Henkel, İsrail İnovasyon Kurumu ile ortak teknoloji çağrıları yürütmüştür. Grubun İsrail'de Hayfa'da Henkel Soad Ltd. iştiraki ve Netanya'da Yapıştırıcı Teknolojileri birimi bulunmaktadır. Bu sahiplik bağı, Syoss markasının Kesin Boykot olarak sınıflandırılmasının gerekçesidir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/syoss"
   },
@@ -5704,7 +5807,10 @@
    "cati": "VF Corporation",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Çatı şirketinden dolayı bu listede yer almaktadır.",
+   "kaynaklar": [
+    "https://finance.yahoo.com/quote/VFC/holders/"
+   ],
+   "metin": "VF Corporation, New York Borsası'nda (NYSE: VFC) işlem gören çok uluslu bir giyim şirketidir. Timberland, VF Corporation portföyündeki markalardan biridir. Türkiye'de giyim - tekstil ürünleri arasında yer alan Timberland, ABD menşeli bir markadır. Kurumsal yatırımcı kayıtlarına göre en büyük hissedarları Vanguard Group, BlackRock ve State Street'tir. Özetle Timberland, sahiplik zinciri nedeniyle Kesin Boykot kategorisindedir.",
    "tarih": "2026-05-11",
    "url": "https://bykt.org/marka/timberland"
   },
@@ -5725,7 +5831,11 @@
    "cati": "Procter & Gamble (P&G)",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Procter & Gamble (P&G) çatı şirketine ait bir hijyenik ped ve tampon markası.",
+   "kaynaklar": [
+    "https://sciencebusiness.net/news/75445/Proctor-%26-Gamble-signs-master-collaboration-deal-with-the-Hebrew-University",
+    "https://finder.startupnationcentral.org/mnc_page/procter-gamble"
+   ],
+   "metin": "P&G, Tel Aviv'de bir inovasyon merkezi (Israel House of Innovation) kurmuştur. Tampax'in sahibi P&G grubudur. Tampax, ABD kökenli, kişisel bakım alanında faaliyet gösteren bir markadır (hijyenik ped ve tampon markası). Şirket, İsrail İnovasyon Kurumu (IIA) ile resmi bir anlaşma imzalayarak devlet destekli girişimlerle ortaklık kurma hakkı elde etmiştir. P&G, İbrani Üniversitesi ile de ana bir iş birliği anlaşması imzalamıştır. Bu sahiplik bağı, Tampax markasının Kesin Boykot olarak sınıflandırılmasının gerekçesidir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/tampax"
   },
@@ -5747,7 +5857,11 @@
    "cati": "Procter & Gamble (P&G)",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Procter & Gamble (P&G) çatı şirketine ait krem markası.",
+   "kaynaklar": [
+    "https://sciencebusiness.net/news/75445/Proctor-%26-Gamble-signs-master-collaboration-deal-with-the-Hebrew-University",
+    "https://finder.startupnationcentral.org/mnc_page/procter-gamble"
+   ],
+   "metin": "Vicks boykot listesinde mi? Evet: Kesin Boykot. ABD kökenli Vicks, ilaç kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (soğuk algınlığı için kullanılan kremler). Vicks'in sahibi P&G grubudur. P&G, Tel Aviv'de bir inovasyon merkezi (Israel House of Innovation) kurmuştur. P&G, İbrani Üniversitesi ile de ana bir iş birliği anlaşması imzalamıştır. Şirket, İsrail İnovasyon Kurumu (IIA) ile resmi bir anlaşma imzalayarak devlet destekli girişimlerle ortaklık kurma hakkı elde etmiştir. Sonuç: Vicks, çatı şirketin durumu gereği Kesin Boykot sınıfında listelenir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/vicks"
   },
@@ -5878,7 +5992,11 @@
    "cati": "Estee Lauder",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Estee Lauder çatı şirketinin alt markalarından birisi olduğu için boykot ediliyor.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/The_Est%C3%A9e_Lauder_Companies",
+    "https://en.wikipedia.org/wiki/Ronald_Lauder"
+   ],
+   "metin": "Estée Lauder'ın kurucu ailesinden ve şirketin uzun süreli yöneticilerinden Ronald S. Lauder, Dünya Yahudi Kongresi'nin başkanıdır. The Ordinary ürünleri Estée Lauder tarafından pazarlanır. Raflarda ve çevrimiçi mağazalarda The Ordinary adıyla bulunan ürünler kişisel bakım alanına girer; marka ABD kökenlidir. Lauder, Yahudi Ulusal Fonu'nun (JNF) da geçmişte başkanlığını yapmıştır; sitedeki gerekçe bu kuruluşların yerleşim politikalarıyla bağına dayanır. Sitedeki kayda göre bu bağlar, marka kârlarının şirket sahipliği üzerinden bu kuruluşlarla ilişkili kişilere ulaşması anlamına gelmektedir. Çatı şirketin bu bağları nedeniyle The Ordinary de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/the-ordinary"
   },
@@ -5924,7 +6042,10 @@
    "cati": "Unilever",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Unilever'e ait bir kişisel bakım ürünleri markası.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Unilever"
+   ],
+   "metin": "Türkiye'de kişisel bakım ürünleri arasında yer alan Vaseline, İngiltere menşeli bir markadır. Marka, Unilever çatısı altında yer alır. Unilever, sitedeki kayda göre Ben & Jerry's markasının İsrail lisansını yerel bir ortağa devretmiş ve işgal altındaki topraklarda satışın sürmesine yol açmıştır. Grubun İsrailli gıda şirketi Strauss ile ortaklıkları sürmüştür. Unilever, İngiltere ve Hollanda kökenli çok uluslu bir tüketim ürünleri grubudur. Bu nedenle Vaseline, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/vaseline"
   },
@@ -6411,7 +6532,10 @@
    "cati": "sagra",
    "hukum": "İnsafa Bağlı",
    "kapsam": true,
-   "metin": "Çatı şirketi nedeniyle bu listede yer almaktadır.",
+   "kaynaklar": [
+    "https://tr.wikipedia.org/wiki/OYAK"
+   ],
+   "metin": "Sagra, 1936'da Ordu'da yerel bir girişim olarak kurulmuş ve yıllarca Türk fındığını işlemiştir. Marka, Sagra çatısı altında yer alır. Tadelle, Türkiye kökenli, gıda alanında faaliyet gösteren bir markadır (çikolata ve Atıştırmalık). Marka, 2021'de Türk Silahlı Kuvvetleri mensuplarının yardımlaşma ve emeklilik fonu OYAK tarafından satın alınmıştır. Çatı şirketin bu bağları nedeniyle Tadelle de İnsafa Bağlı sınıfında yer alır.",
    "tarih": "2026-05-22",
    "url": "https://bykt.org/marka/tadelle"
   },
@@ -6538,7 +6662,10 @@
    "cati": "Koç Holding",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Çatı firması Koç Holding nedeniyle boykot listesinde.",
+   "kaynaklar": [
+    "https://ir.nayax.com/news/news-details/2023/Nayax-Announces-Strategic-Partnership-with-Turkeys-Dzey/default.aspx"
+   ],
+   "metin": "Türk Traktör (Türkiye) için kısa bilgi: işletme kategorisinde traktör satışı sunan bir markadır. Türk Traktör, Koç Holding portföyündeki markalardan biridir. Koç Holding'in iştiraki Düzey Pazarlama, 2023'te İsrailli ödeme sistemleri şirketi Nayax ile münhasır dağıtım ve stratejik ortaklık anlaşması imzalamıştır. Sitedeki kayda göre bu ortaklık kapsamındaki Nayax cihazlarındaki işlem komisyonlarının bir kısmı İsrail merkezli teknoloji sağlayıcısına gitmektedir. Çatı şirketin bu bağları nedeniyle Türk Traktör de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-02-02",
    "url": "https://bykt.org/marka/t%C3%BCrk-trakt%C3%B6r"
   },
@@ -6698,7 +6825,11 @@
    "cati": "Yum! Brands",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Yum! Brands boykot edildiği için çatı şirkete ait olan Taco Bell markası da boykot edilmektedir.",
+   "kaynaklar": [
+    "https://www.yum.com/wps/portal/yumbrands/Yumbrands/news/press-releases/yum+brands+to+acquire+leading+omnichannel+ordering+and+marketing+platform+company",
+    "https://www.yum.com/wps/portal/yumbrands/Yumbrands/news/press-releases/yum+brands+completes+acquisition+of+dragontail+systems%2C+an+innovator+in+kitchen+order+management+and+delivery+technology"
+   ],
+   "metin": "Yum! Brands, 2021'de Tel Aviv merkezli sipariş teknolojisi şirketi Tictuk Technologies'i satın almıştır. Marka, Yum! Brands çatısı altında yer alır. Taco Bell, ABD kökenli, gıda alanında faaliyet gösteren bir markadır (fast food markası). Şirket ayrıca İsrail bağlantılı yapay zekâ tabanlı mutfak teknolojisi şirketi Dragontail Systems'i satın almıştır. Çatı şirketin bu bağları nedeniyle Taco Bell de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/taco-bell"
   },
@@ -6919,7 +7050,11 @@
    "cati": "Coca-Cola",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Coca Cola Company firmasının ürettiği gazlı içecek",
+   "kaynaklar": [
+    "https://www.haaretz.com/israel-news/2017-05-07/ty-article/coca-cola-israel-donated-to-left-bashing-group-im-tirtzu/0000017f-f6fa-d887-a7ff-fefe86c30000",
+    "https://www.whoprofits.org/companies/company/4081?the-central-bottling-company-cbc-coca-cola-israel"
+   ],
+   "metin": "Coca-Cola'nın İsrail'deki üreticisi ve dağıtıcısı Central Bottling Company (CBC), Doğu Kudüs'teki Atarot sanayi bölgesinde tesis işletmektedir; Who Profits veri tabanı CBC'yi kaydetmiştir. Sprite, Coca-Cola grubuna bağlı bir markadır. Sprite, ABD kökenli, içecek alanında faaliyet gösteren bir markadır. Haaretz'in 2017 haberine göre CBC, İsrail'deki sağ görüşlü Im Tirtzu örgütüne 50.000 şekel bağış yapmıştır. Bu nedenle Sprite, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/sprite"
   },
@@ -7110,7 +7245,11 @@
    "cati": "Estee Lauder",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "İlgili markanın güzellik markasının lisans hakları çatı şirkete aittir.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/The_Est%C3%A9e_Lauder_Companies",
+    "https://en.wikipedia.org/wiki/Ronald_Lauder"
+   ],
+   "metin": "Kısa cevap: Tom Ford Beauty Kesin Boykot sınıfındadır. ABD kökenli Tom Ford Beauty, kozmetik kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır. Estée Lauder, Tom Ford Beauty markasının bağlı olduğu şirkettir. Estée Lauder'ın kurucu ailesinden ve şirketin uzun süreli yöneticilerinden Ronald S. Lauder, Dünya Yahudi Kongresi'nin başkanıdır. Sitedeki kayda göre bu bağlar, marka kârlarının şirket sahipliği üzerinden bu kuruluşlarla ilişkili kişilere ulaşması anlamına gelmektedir. Lauder, Yahudi Ulusal Fonu'nun (JNF) da geçmişte başkanlığını yapmıştır; sitedeki gerekçe bu kuruluşların yerleşim politikalarıyla bağına dayanır. Özetle Tom Ford Beauty, sahiplik zinciri nedeniyle Kesin Boykot kategorisindedir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/tom-ford-beauty"
   },
@@ -7175,7 +7314,10 @@
    "eklenme": "2026-03-04",
    "hukum": "İnsafa Bağlı",
    "kapsam": true,
-   "metin": "Çatı firması nedeniyle bu kategoride yer almaktadır.",
+   "kaynaklar": [
+    "https://www.bloomberght.com/oyak-ve-tccden-yenilenen-ortaklik-2342823"
+   ],
+   "metin": "Tamek için sonuç: İnsafa Bağlı. Türkiye'de gıda & içecek ürünleri arasında yer alan Tamek, Türkiye menşeli olup meyve suyu, salça, konserve, ketçap, mayonez ve hazır yemek üretimi alanında hizmet verir. Tamek, OYAK grubuna bağlı bir markadır. Taramada OYAK'ın İsrail ordusuna silah veya askeri teçhizat sağladığına dair doğrulanmış bir belge bulunamamıştır. OYAK iştirakleri (çimento ve çelik), Türkiye'nin Mayıs 2024'te başlattığı ticaret yasağına kadar İsrail'e inşaat malzemesi tedarik eden büyük şirketler arasındaydı. Sonuç: Tamek, çatı şirketin durumu gereği İnsafa Bağlı sınıfında listelenir.",
    "tarih": "2026-03-04",
    "url": "https://bykt.org/marka/tamek"
   },
@@ -7239,7 +7381,11 @@
    "cati": "Zorlu Holding",
    "hukum": "İnsafa Bağlı",
    "kapsam": true,
-   "metin": "Zorlu holding alt firması olduğu için bu listede bulunuyor.",
+   "kaynaklar": [
+    "https://www.turkishminute.com/2024/08/09/erdogan-crony-own-25-pct-israeli-power-plant-supplying-idf-report",
+    "https://dorad.co.il/home/"
+   ],
+   "metin": "Eleştiriler, Zorlu Enerji'nin geçmişte İsrail'deki Dorad doğal gaz santralinin ortakları arasında yer almasına dayanır. Vestel ürünleri Zorlu Holding tarafından pazarlanır. Vestel, Türkiye kökenli, beyaz eşya alanında faaliyet gösteren bir markadır. Haberlere göre santral İsrail şebekesine ve bazı askeri altyapıya elektrik sağlamaktadır. Şirket, 2025'te İsrail'deki tüm enerji yatırımlarından çıktığını ve portföyünü yenilenebilir enerjiye yönelttiğini açıklamıştır. Bu nedenle Vestel, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, İnsafa Bağlı sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/vestel"
   },
@@ -7866,7 +8012,11 @@
    "cati": "Mondelez",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Mondelez'e ait bir çikolata markası.",
+   "kaynaklar": [
+    "https://www.timesofisrael.com/us-foodmaker-mondelez-seeks-to-tap-into-israeli-foodtech-ecosystem/",
+    "https://www.foodbusinessnews.net/articles/17261-mondelez-invests-in-israel-food-tech-startup"
+   ],
+   "metin": "Kısa cevap: Toblerone Kesin Boykot sınıfındadır. Türkiye'de gıda ürünleri arasında yer alan Toblerone, ABD menşeli olup çikolata barı alanında hizmet verir. Toblerone ürünleri Mondelez tarafından pazarlanır. Mondelez, İsrailli gıda şirketi Strauss Group'un kurduğu gıda teknolojisi kuluçka merkezi The Kitchen'ın ortaklarından biridir. Mondelez, İsrail'in gıda teknolojisi ekosistemine yönelik bir girişim programı yürütmektedir. Şirket, İsrail merkezli gıda teknolojisi girişimi Torr FoodTech'e yatırım yapmıştır. Özetle Toblerone, sahiplik zinciri nedeniyle Kesin Boykot kategorisindedir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/toblerone"
   },
@@ -8002,7 +8152,10 @@
    "cati": "Unilever",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Unilever Algida'ya ait bir dondurma markası",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Unilever"
+   ],
+   "metin": "Twister boykot listesinde mi? Evet: Kesin Boykot. İngiltere kökenli Twister, gıda kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (dondurma). Twister'in sahibi Unilever grubudur. Unilever, sitedeki kayda göre Ben & Jerry's markasının İsrail lisansını yerel bir ortağa devretmiş ve işgal altındaki topraklarda satışın sürmesine yol açmıştır. Unilever, İngiltere ve Hollanda kökenli çok uluslu bir tüketim ürünleri grubudur. Grubun İsrailli gıda şirketi Strauss ile ortaklıkları sürmüştür. Sonuç: Twister, çatı şirketin durumu gereği Kesin Boykot sınıfında listelenir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/twister"
   },
@@ -8746,7 +8899,11 @@
    "cati": "VW Grup",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Volkswagen gruba ait araba markalarından bir tanesidir.",
+   "kaynaklar": [
+    "https://itrade.gov.il/hongkong/2018/05/31/volkswagen-group-launches-tel-aviv-innovation-centre-konnect/",
+    "https://techcrunch.com/2016/05/24/vw-invests-300m-in-uber-rival-gett-in-new-ride-sharing-partnership/"
+   ],
+   "metin": "Volkswagen Grubu, Tel Aviv'de 'Konnect' adlı bir inovasyon merkezi kurmuştur; merkez İsrailli girişimleri bulup yatırım yapmayı amaçlar. Skoda ürünleri Volkswagen Grubu tarafından pazarlanır. Skoda, Almanya kökenli, otomotiv alanında faaliyet gösteren bir markadır (otomobil markası). Volkswagen, Mobileye ve Champion Motors ile İsrail'de otonom araçla yolcu taşımacılığı projesine yatırım yapacağını duyurmuştur. Grup, 2016'da İsrailli taksi uygulaması Gett'e 300 milyon dolar yatırım yapmıştır. Sonuç: Skoda, çatı şirketin durumu gereği Kesin Boykot sınıfında listelenir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/skoda"
   },
@@ -9052,7 +9209,11 @@
    "cati": "Danone",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Danone'ye ait bir yoğurt ve yoğurt ürünleri markası.",
+   "kaynaklar": [
+    "https://www.glassonline.com/danone-buys-into-israeli-operation/",
+    "https://www.timesofisrael.com/french-dairy-giant-danone-leads-3-5m-investment-into-israeli-cultured-milk-startup/"
+   ],
+   "metin": "Kısa cevap: Tikveşli Kesin Boykot sınıfındadır. Fransa kökenli Tikveşli, gıda kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (yoğurt). Danone, Tikveşli markasının bağlı olduğu şirkettir. Danone, 1996'dan beri İsrailli gıda şirketi Strauss Group'un süt ürünleri iştiraki Strauss Dairies'in ortağıdır. Danone, 2023'te İsrailli kültür sütü girişimi Wilk'e yapılan yatırım turuna liderlik etmiştir. Strauss Group, kendi sitesinde İsrail ordusunun Golani Tugayı'na gıda ve destek paketi sağladığını beyan etmiştir. Özetle Tikveşli, sahiplik zinciri nedeniyle Kesin Boykot kategorisindedir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/tikve%C5%9Fli"
   },
@@ -9132,7 +9293,11 @@
    "cati": "Estee Lauder",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Estee Lauder çatı şirketinin alt markalarından birisi olduğu için boykot ediliyor.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/The_Est%C3%A9e_Lauder_Companies",
+    "https://en.wikipedia.org/wiki/Ronald_Lauder"
+   ],
+   "metin": "Smashbox boykot listesinde mi? Evet: Kesin Boykot. Smashbox (ABD) için kısa bilgi: kozmetik kategorisinde yer alan bir markadır. Marka, Estée Lauder çatısı altında yer alır. Estée Lauder'ın kurucu ailesinden ve şirketin uzun süreli yöneticilerinden Ronald S. Lauder, Dünya Yahudi Kongresi'nin başkanıdır. Lauder, Yahudi Ulusal Fonu'nun (JNF) da geçmişte başkanlığını yapmıştır; sitedeki gerekçe bu kuruluşların yerleşim politikalarıyla bağına dayanır. Sitedeki kayda göre bu bağlar, marka kârlarının şirket sahipliği üzerinden bu kuruluşlarla ilişkili kişilere ulaşması anlamına gelmektedir. Bu nedenle Smashbox, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/smashbox"
   },
@@ -9581,7 +9746,11 @@
    "cati": "Procter & Gamble (P&G)",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Procter & Gamble (P&G) çatı şirketine tıraş ürünleri markası.",
+   "kaynaklar": [
+    "https://sciencebusiness.net/news/75445/Proctor-%26-Gamble-signs-master-collaboration-deal-with-the-Hebrew-University",
+    "https://finder.startupnationcentral.org/mnc_page/procter-gamble"
+   ],
+   "metin": "The Art of Shaving markası kişisel bakım sektöründe yer alır ve tıraş ürünleri sunar; menşei ABD. The Art of Shaving ürünleri P&G tarafından pazarlanır. P&G, Tel Aviv'de bir inovasyon merkezi (Israel House of Innovation) kurmuştur. P&G, İbrani Üniversitesi ile de ana bir iş birliği anlaşması imzalamıştır. Şirket, İsrail İnovasyon Kurumu (IIA) ile resmi bir anlaşma imzalayarak devlet destekli girişimlerle ortaklık kurma hakkı elde etmiştir. Bu sahiplik bağı, The Art of Shaving markasının Kesin Boykot olarak sınıflandırılmasının gerekçesidir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/the-art-of-shaving"
   },
@@ -9673,6 +9842,24 @@
    "metin": "Delivery Hero SE, halka açık bir şirkettir; yani tek bir kişiye veya aileye ait değildir. Sahipliği hissedarlar arasında dağılmıştır.\n\n📌 Temel bilgiler\n\nKuruluş: 2011\n\nMerkez: Berlin, Almanya\n\nŞirket türü: Halka açık teknoloji / online yemek-market teslimat şirketi\n\n👤 Kurucu\n\nNiklas Östberg (aynı zamanda uzun süre CEO’luk yaptı)\n\n🏦 Büyük hissedarlar (özet)\n\nZaman içinde oranlar değişebilse de, genel olarak:\n\nNaspers / Prosus (Hollanda merkezli yatırım grubu) → en büyük hissedar\n\nKurumsal yatırım fonları (Vanguard, BlackRock vb.)\n\n\nBoykotun önemli markalarından BlackRock şirketin yaklaşık yüzde 4üne sahip. Bundan dolayı kesin boykot listesine girmiştir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/delivery-hero"
+  },
+  "beaBLNKGU8k6o3c3lmnC": {
+   "ad": "Bebeto",
+   "cati": "Kervan Gıda Sanayi ve Ticaret A.Ş.",
+   "eklenme": "2026-12-25",
+   "hukum": "İnsafa Bağlı",
+   "kapsam": true,
+   "kaynaklar": [
+    "https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s",
+    "https://tr.investing.com/equities/karven-gida-ownership",
+    "https://yonetim.kervangida.com/uploads/Kervan_Gida_SR_2025_TR_5c690e92f0.pdf",
+    "https://bebeto.com/cosby-fun",
+    "https://bykt.org/marka/kervan-g%C4%B1da",
+    "https://bykt.org/marka/mattel"
+   ],
+   "metin": "Yerli Yönetim Kontrolü ve Borsa Fonu Şeffaflığı: \n\nKervan Gıda, BIST Katılım Tüm (XKTUM) endeksine dahil yerli bir sanayi kuruluşudur. Şirketin %72,40’ı borsada işlem görmeyen A Grubu imtiyazlı paylarla kurucu ailelerin (Başar, Çelik, Erdem, Koçum, Çezik) mutlak yönetim kontrolündedir ve 11 Aralık 2026’da 50 milyon TL’lik yeni pay geri alım programı onaylanmıştır. Borsa İstanbul’daki %24,12’lik fiili dolaşım içinde ABD merkezli Vanguard (%2,31) ve Dimensional (%0,35) gibi pasif endeks fonları bulunmakta, 15 Haziran 2026 Olağan Genel Kurulu’nda tüm yabancı saklama fonlarının toplam payı %2,43 olarak kayda geçmektedir. Bu pasif fon payı yönetim hakkı doğurmasa da halka açık temettü yapısında sınırlı bir yabancı fon varlığı oluşturmaktadır.\n\nMattel (Barbie & Hot Wheels) ve Küresel Lisans Ortaklığı:\n\nKervan Gıda ve %100 bağlı ortaklığı Uçantay Gıda (Cosby), bykt.org’da kesin boykot listesinde yer alan ABD’li oyuncak firması Mattel’in Türkiye ve çeşitli Avrupa pazarlarındaki resmi lisans çözüm ortağıdır. Bu kapsamda hem doğrudan Bebeto Barbie yumuşak şekerleri hem de bebeto.com resmi satış sitesinde yer alan Cosby Barbie / Hot Wheels ürünleri üzerinden Mattel’e lisans/telif (royalty) ödemesi yapılmaktadır. Bebeto portföyünde ayrıca Universal (Minions) ve ABD pazarında Crayola lisanslı seriler de bulunmaktadır.\n\nİsrail Bağlantısı Denetimi:\n\nKervan Gıda’nın 7 fabrikası (Türkiye, Polonya, Mısır) ve 6 yurt dışı satış ofisi (ABD, İngiltere, Almanya, Rusya, Fransa, Avustralya) arasında İsrail’de herhangi bir şubesi, fabrikası, Ar-Ge merkezi veya resmi distribütör iştiraki bulunmamaktadır. 7 Ekim 2023 sonrasında İsrail’e yönelik herhangi bir finansal destek veya dayanışma kaydı taşımamaktadır (geçmiş yıllarda üçüncü taraf ithalatçılar üzerinden sınırlı perakende satışı görülmüş olsa da İsrail şirketin stratejik operasyon ağı içinde değildir).\n\nDoğu Türkistan ve LGBTQ+ Denetimi (İsim/Ürün Yanılgısı Düzeltmesi): Üretim tamamen Türkiye, Polonya ve Mısır’da gerçekleştirilmekte olup şirketin uluslararası Doğu Türkistan zorla çalıştırma kara listelerinde (ASPI / UFLPA) hiçbir kaydı bulunmamaktadır. Kervan Gıda veya Bebeto’nun kurumsal düzeyde tescilli bir Pride sponsorluğu veya LGBTQ+ kampanyası yoktur (Not: Bebeto’nun \"Rainbow\" adlı gökkuşağı renkli şerit şekerleri, şekerleme sektöründe standart çok renkli meyveli ürünler olup herhangi bir Pride/LGBTQ+ kampanyasıyla bağlantılı değildir).\n\nSınıflandırma Kararı ve Tüketici Tavsiyesi:\n\nYumuşak şeker kategorisindeki küresel boykot devleri karşısında %72,40 yerli kontrolüne ve helal üretim hassasiyetine sahip olan Bebeto, \"Kesin Boykot\" kapsamında değildir. Ancak Mattel (Barbie/Hot Wheels) lisans ortaklığı ve çatı şirket Kervan Gıda’nın mevcut statüsü gereği \"İnsafa Bağlı\" olarak sınıflandırılmıştır. Tüketicilerin özellikle Barbie, Hot Wheels ve Minions lisanslı Bebeto/Cosby ürünlerinden uzak durması önerilir.",
+   "tarih": "2026-12-25",
+   "url": "https://bykt.org/marka/bebeto"
   },
   "blxWje0DscfaVzfj2l0D": {
    "ad": "Hisense",
@@ -9855,7 +10042,10 @@
    "eklenme": "2026-02-09",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Eczacıbaşı holding markası olduğu için bu listede yer alıyor.",
+   "kaynaklar": [
+    "https://www.eczacibasimomentum.com/portfoy.aspx"
+   ],
+   "metin": "Kısa cevap: VitrA Kesin Boykot sınıfındadır. Türkiye'de hırdavat ürünleri arasında yer alan VitrA, Türkiye menşeli olup seramik, vitrifiye, banyo mobilyası alanında hizmet verir. VitrA ürünleri Eczacıbaşı tarafından pazarlanır. Eczacıbaşı, 1942'de kurulan ve merkezi İstanbul'da bulunan bir Türk holdingidir. Üretimin büyük kısmı Türkiye'deki fabrikalarda yapılmakta, Çin devletiyle ilişkilendirilecek bir yatırım bulunmamaktadır. Sitedeki kayda göre holdingin girişim sermayesi kolu Eczacıbaşı Momentum'un portföyünde İsrail merkezli bir şirket bulunmaktadır. Özetle VitrA, sahiplik zinciri nedeniyle Kesin Boykot kategorisindedir.",
    "tarih": "2026-02-09",
    "url": "https://bykt.org/marka/vitra"
   },
@@ -9947,7 +10137,10 @@
    "cati": "Mars Inc.",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Mars grubuna ait bir şekerleme markası.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Mars,_Incorporated"
+   ],
+   "metin": "Skittles boykot listesinde mi? Evet: Kesin Boykot. ABD kökenli Skittles, gıda kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (şekerleme). Skittles'in sahibi Mars grubudur. Mars, sitedeki kayda göre İsrail'de Jerusalem Venture Partners (JVP) ile stratejik ortaklık kurmuştur. Mars, gıda, şekerleme ve evcil hayvan beslenmesi alanlarında faaliyet gösteren ABD merkezli bir gruptur. Bu ortaklık, gıda teknolojileri ve Ar-Ge girişimlerinin fonlanmasını kapsamaktadır. Sonuç: Skittles, çatı şirketin durumu gereği Kesin Boykot sınıfında listelenir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/skittles"
   },
@@ -10026,7 +10219,11 @@
    "cati": "Pepsi",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "PepsiCo tarafından dağıtımının yapıldığı ve ülkemizdeki gelirlerinin birçoğunun çatı firmaya gitmesi nedeniyle boykot.",
+   "kaynaklar": [
+    "https://www.bbc.com/news/business-45244759",
+    "https://www.calcalistech.com/ctechnews/article/hjnyjyxqjx"
+   ],
+   "metin": "PepsiCo, 2018'de İsrail merkezli ev tipi gazlı içecek makinesi üreticisi SodaStream'i yaklaşık 3,2 milyar dolara satın almıştır. Sevenup ürünleri PepsiCo tarafından pazarlanır. Raflarda ve çevrimiçi mağazalarda Sevenup adıyla bulunan ürünler içecek alanına girer; marka ABD kökenlidir. SodaStream'in fabrikası uzun yıllar işgal altındaki Batı Şeria'daki Mishor Adumim sanayi bölgesinde bulunmuş, sonradan Necef'e taşınmıştır. Şirketin Sabra humus markası üzerinden İsrailli Strauss Group ile ortaklığı da sitedeki gerekçeler arasındadır. Çatı şirketin bu bağları nedeniyle Sevenup de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/sevenup"
   },
@@ -10271,7 +10468,10 @@
    "cati": "Mercedes-Benz Group",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Mercedes-Benz Group'a ait otomobil markası.",
+   "kaynaklar": [
+    "https://group.mercedes-benz.com/nachhaltigkeit/gesellschaft-governance/corporate-citizenship/statements-spenden.html"
+   ],
+   "metin": "Mercedes-Benz Group, 7 Ekim 2023 sonrasında İsrail'deki yardım kuruluşlarına ve Alman Kızılhaçı'na toplam 1 milyon euro bağış yaptığını açıklamıştır. Mercedes-Benz Group, Smart markasının bağlı olduğu şirkettir. Almanya kökenli Smart, otomotiv kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (otomobil markası). Grubun CEO'su, saldırıların ardından İsrail ile dayanışmayı açıkça ifade eden paylaşımlar yapmıştır. Şirketin İsrail'de bir teknoloji birimi de bulunmaktadır. Özetle Smart, sahiplik zinciri nedeniyle Kesin Boykot kategorisindedir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/smart"
   },
@@ -10280,7 +10480,11 @@
    "cati": "Henkel",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Henkel'e ait yapıştırıcı ürünleri markası.",
+   "kaynaklar": [
+    "https://www.henkel.com/press-and-media/press-releases-and-kits/2021-01-07-henkel-invests-in-technology-start-up-feelit-1141594",
+    "https://innovationisrael.org.il/en/winner/henkel/"
+   ],
+   "metin": "Tangit boykot listesinde mi? Evet: Kesin Boykot. Almanya kökenli Tangit, kimyasal kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (yapı kimyasalları). Tangit'in sahibi Henkel grubudur. Henkel'in girişim kolu Henkel Tech Ventures, 2021'de Hayfa merkezli sensör girişimi Feelit'e yatırım yapmıştır. Henkel, İsrail İnovasyon Kurumu ile ortak teknoloji çağrıları yürütmüştür. Grubun İsrail'de Hayfa'da Henkel Soad Ltd. iştiraki ve Netanya'da Yapıştırıcı Teknolojileri birimi bulunmaktadır. Sonuç: Tangit, çatı şirketin durumu gereği Kesin Boykot sınıfında listelenir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/tangit"
   },
@@ -10398,9 +10602,29 @@
    "cati": "Henkel",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Henkel'e ait bir temizlik ürünleri markası.",
+   "kaynaklar": [
+    "https://www.henkel.com/press-and-media/press-releases-and-kits/2021-01-07-henkel-invests-in-technology-start-up-feelit-1141594",
+    "https://innovationisrael.org.il/en/winner/henkel/"
+   ],
+   "metin": "Türkiye'de temizlik ürünleri arasında yer alan Tursil, Almanya menşeli bir markadır. Marka, Henkel çatısı altında yer alır. Henkel'in girişim kolu Henkel Tech Ventures, 2021'de Hayfa merkezli sensör girişimi Feelit'e yatırım yapmıştır. Grubun İsrail'de Hayfa'da Henkel Soad Ltd. iştiraki ve Netanya'da Yapıştırıcı Teknolojileri birimi bulunmaktadır. Henkel, İsrail İnovasyon Kurumu ile ortak teknoloji çağrıları yürütmüştür. Bu sahiplik bağı, Tursil markasının Kesin Boykot olarak sınıflandırılmasının gerekçesidir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/tursil"
+  },
+  "ePbpySXHVNd4kVevWjuj": {
+   "ad": "Aknaz",
+   "cati": "BİM",
+   "eklenme": "2026-12-24",
+   "hukum": "İnsafa Bağlı",
+   "kapsam": true,
+   "kaynaklar": [
+    "https://hukas.com.tr/ictihat/rekabet/rekabet-ihlali-karar-no-26-16-477-174/95cac239-3b82-4ec4-83b6-5d41a051be44",
+    "https://www.mcdonalds.com.tr/bulezzeteguven/ne-nereden-geliyor",
+    "https://www.lactalis.co.uk/about/lactalis-nestle-chilled-dairy/",
+    "https://bykt.org/marka/bim"
+   ],
+   "metin": "30 Nisan 2026 Rekabet Kurulu Kararı ile Tescillenen Ak Gıda (Lactalis) Üretimi:\n\nAknaz ürünleri tek bir fabrikada değil, ürün türüne ve döneme göre farklı firmalara fason ürettirilmektedir. Rekabet Kurulu’nun 30 Nisan 2026 tarihli ve 26-16/477-174 sayılı resmi soruşturma kararında şu bulgu kayıt altına alınmıştır: \"AK GIDA, BİM için 'Aknaz', 'Dost', 'Daphne', 'Pervin', 'Kerem', 'Üç Köşem'...\" markalı ürünleri üretmektedir. Ak Gıda Sanayi ve Ticaret A.Ş. (İçim markasının üreticisi), 2015 yılından bu yana Fransız Groupe Lactalis S.A. bünyesindedir (Lactalis Türkiye). Lactalis Grup ve İçim, Kesin Boykot listesindedir; çünkü hem Ak Gıda McDonald's Türkiye’nin resmi süt ürünleri tedarikçisidir hem de ana grup Lactalis, Avrupa’da küresel boykot hedefi Nestlé ile Lactalis Nestlé Chilled Dairy (LNCD) ortak girişimine sahiptir.\n\nDiğer Fason Üretici Riski — Gönenli Süt (McDonald's Türkiye Tedarikçisi):\n\nAknaz beyaz peynir ve türevlerinin bir diğer bilinen fason üreticisi Balıkesir merkezli Gönenli Süt ve Süt Ürünleri Gıda San. ve Tic. A.Ş.’dir. Gönenli Süt yerli sermayeli bir şirket olmasına karşın, McDonald's Türkiye’nin resmi \"Ne Nereden Geliyor?\" sayfasında Ak Gıda ile birlikte iki resmi süt ürünleri tedarikçisinden biri olarak listelenmektedir.\n\nTemiz Yerli Fason Üreticiler ve Ambalaj Kontrolü Zorunluluğu:\n\nAknaz markası altındaki bazı peynir çeşitleri ise Çanakkale merkezli Akpınar Süt Ürünleri veya Özgüllü Süt gibi doğrudan boykot bağlantısı bulunmayan yerli mandıralar tarafından üretilmektedir. Fason sözleşmeleri ürüne, gramaja ve bölgeye göre değişebildiğinden, tek bir Aknaz markası altında hem boykotlu hem boykot dışı üreticilerin ürünleri aynı anda raflarda yer alabilmektedir.\n\nÇatı Şirket BİM’in Ortaklık ve \"Kirli Raf\" Yapısı: \n\nAknaz’ın marka sahibi BİM, yönetim olarak yerli (Topbaş Ailesi) olmakla birlikte Borsa İstanbul’da yüksek halka açıklık oranına (%67,49 fiili dolaşım) sahiptir; halka açık kısımda Vanguard (%3,21) ve BlackRock (%2,52) gibi küresel fonlar temettü ortağı konumundadır. Ayrıca BİM mağazaları raflarında Coca-Cola, PepsiCo, P&G ve Unilever ürünlerini aktif olarak satmaktadır. BİM \"İnsafa Bağlı\" olarak sınıflandırılmıştır.\n\nŞeffaflık Notu ve Tüketici Tavsiyesi:\n\nAknaz’ın İsrail ile doğrudan sermaye/şube bağı, Doğu Türkistan zorla çalıştırma (ASPI/UFLPA) kaydı veya kurumsal LGBTQ+ / Pride kampanyası bulunmamaktadır. Ancak hem çatı şirketi BİM’in Sarı Kategori statüsü hem de Aknaz ürünlerinin önemli bir bölümünün Ak Gıda (Lactalis) ve Gönenli Süt tarafından fason üretilmesi sebebiyle tam temiz (Alınabilir) kategorisinde yer alamaz.\n\nTüketiciye Net Uyarı: Aknaz satın alınacaksa ambalaj arkasındaki \"Üretici Firma\" satırı mutlaka kontrol edilmeli; Ak Gıda (Lactalis) veya Gönenli Süt üretimi olan paketler boykot edilmeli, imkân varsa doğrudan bağımsız ve yerli üretici markalarına yönelinmelidir.",
+   "tarih": "2026-12-24",
+   "url": "https://bykt.org/marka/aknaz"
   },
   "eb7T5EITeY04zdswhons": {
    "ad": "Sharp",
@@ -10606,7 +10830,11 @@
    "cati": "Zorlu Holding",
    "hukum": "İnsafa Bağlı",
    "kapsam": true,
-   "metin": "Zorlu holding alt firması olduğu için bu listede bulunuyor.",
+   "kaynaklar": [
+    "https://www.turkishminute.com/2024/08/09/erdogan-crony-own-25-pct-israeli-power-plant-supplying-idf-report",
+    "https://dorad.co.il/home/"
+   ],
+   "metin": "Eleştiriler, Zorlu Enerji'nin geçmişte İsrail'deki Dorad doğal gaz santralinin ortakları arasında yer almasına dayanır. Taç, Zorlu Holding portföyündeki markalardan biridir. Taç markası ev tekstil sektöründe yer alır ve perde ve ev tekstili üreticisi sunar; menşei Türkiye. Haberlere göre santral İsrail şebekesine ve bazı askeri altyapıya elektrik sağlamaktadır. Şirket, 2025'te İsrail'deki tüm enerji yatırımlarından çıktığını ve portföyünü yenilenebilir enerjiye yönelttiğini açıklamıştır. Bu nedenle Taç, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, İnsafa Bağlı sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/ta%C3%A7"
   },
@@ -10815,7 +11043,10 @@
    "cati": "Unilever",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Unilever Algida'ya ait bir dondurma markası",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Unilever"
+   ],
+   "metin": "Türkiye'de gıda ürünleri arasında yer alan Viennetta, İngiltere menşeli olup dondurma alanında hizmet verir. Marka, Unilever çatısı altında yer alır. Unilever, sitedeki kayda göre Ben & Jerry's markasının İsrail lisansını yerel bir ortağa devretmiş ve işgal altındaki topraklarda satışın sürmesine yol açmıştır. Grubun İsrailli gıda şirketi Strauss ile ortaklıkları sürmüştür. Unilever, İngiltere ve Hollanda kökenli çok uluslu bir tüketim ürünleri grubudur. Bu sahiplik bağı, Viennetta markasının Kesin Boykot olarak sınıflandırılmasının gerekçesidir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/viennetta"
   },
@@ -10904,7 +11135,11 @@
    "cati": "Loreal Paris",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Loreal çatı şirketine ait makyaj malzemeleri üreten alt marka.",
+   "kaynaklar": [
+    "https://www.loreal.com/en/press-release/group/partenariat-breezometer/",
+    "https://www.timesofisrael.com/gaza-battle-shifts-to-beauty-aisle/"
+   ],
+   "metin": "Urban Decay için sonuç: Kesin Boykot. Fransa kökenli Urban Decay, kozmetik kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (makyaj malzemeleri). Urban Decay ürünleri L'Oréal tarafından pazarlanır. L'Oréal, İsrail'de L'Oréal Israel iştiraki aracılığıyla faaliyet göstermekte; Netanya'da genel merkezi, Caesarea'da lojistik merkezi ve Migdal Ha'emek'te üretim tesisi bulunmaktadır. Grup, İsrailli iklim teknolojisi şirketi BreezoMeter ile stratejik ortaklık kurmuştur. Nestlé, L'Oréal'in yaklaşık yüzde 20'sine sahip büyük ortaklarından biridir. Bu nedenle Urban Decay, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/urban-decay"
   },
@@ -11159,7 +11394,10 @@
    "cati": "Hasbro",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Çatı şirketi Hasbro'dan dolayı boykot listesinde.",
+   "kaynaklar": [
+    "https://investor.hasbro.com/news-releases/news-release-details/hasbro-extends-long-running-strategic-relationship-disney"
+   ],
+   "metin": "Kısa cevap: Tabu Kesin Boykot sınıfındadır. Raflarda ve çevrimiçi mağazalarda Tabu adıyla bulunan ürünler oyuncak alanına girer; marka ABD kökenlidir. Tabu, Hasbro grubuna bağlı bir markadır. Hasbro'nun gelirinin büyük bölümü Disney, Marvel ve Star Wars lisanslı oyuncaklardan gelir. Disney, 7 Ekim sonrasında İsrail'e insani yardım amacıyla 2 milyon dolar bağış yaptığını açıklamıştır; lisans bedelleri bu şirkete ödenmektedir. Bu nedenle Tabu, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/tabu"
   },
@@ -11297,7 +11535,11 @@
    "cati": "Henkel",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Henkel'e ait bir temizlik ürünleri markası.",
+   "kaynaklar": [
+    "https://www.henkel.com/press-and-media/press-releases-and-kits/2021-01-07-henkel-invests-in-technology-start-up-feelit-1141594",
+    "https://innovationisrael.org.il/en/winner/henkel/"
+   ],
+   "metin": "Almanya kökenli Vernel, temizlik kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır. Vernel, Henkel grubuna bağlı bir markadır. Henkel'in girişim kolu Henkel Tech Ventures, 2021'de Hayfa merkezli sensör girişimi Feelit'e yatırım yapmıştır. Henkel, İsrail İnovasyon Kurumu ile ortak teknoloji çağrıları yürütmüştür. Grubun İsrail'de Hayfa'da Henkel Soad Ltd. iştiraki ve Netanya'da Yapıştırıcı Teknolojileri birimi bulunmaktadır. Çatı şirketin bu bağları nedeniyle Vernel de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/vernel"
   },
@@ -11397,7 +11639,10 @@
    "cati": "Unilever",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Unilever çatı şirketine ait bir yüzey temizleme ürünü olduğu için boykot listesinde.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Unilever"
+   ],
+   "metin": "İngiltere kökenli Vim, temizlik kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır. Vim, Unilever grubuna bağlı bir markadır. Unilever, sitedeki kayda göre Ben & Jerry's markasının İsrail lisansını yerel bir ortağa devretmiş ve işgal altındaki topraklarda satışın sürmesine yol açmıştır. Unilever, İngiltere ve Hollanda kökenli çok uluslu bir tüketim ürünleri grubudur. Grubun İsrailli gıda şirketi Strauss ile ortaklıkları sürmüştür. Çatı şirketin bu bağları nedeniyle Vim de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/vim"
   },
@@ -11502,7 +11747,10 @@
    "cati": "Reckitt Grup(Benckiser)",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Reckitt grup bünyesinde yer aldığı için boykot listesinde.",
+   "kaynaklar": [
+    "https://en.globes.co.il/en/article-reckitt-benckiser-seeks-investments-in-israeli-cos-1001262747"
+   ],
+   "metin": "Kısa cevap: Veet Kesin Boykot sınıfındadır. Raflarda ve çevrimiçi mağazalarda Veet adıyla bulunan ürünler kişisel bakım alanına girer; marka İngiltere kökenlidir. Veet, Reckitt grubuna bağlı bir markadır. Reckitt, İsrailli girişimlere yatırım arayışında olduğunu Globes'a açıklamıştır. Sitedeki kayda göre şirketin hisselerinin önemli bölümü BlackRock ve Vanguard gibi büyük küresel fonlarda bulunmaktadır. Bu nedenle Veet, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/veet"
   },
@@ -11550,7 +11798,11 @@
    "cati": "Procter & Gamble (P&G)",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Procter & Gamble (P&G) çatı şirketine şampuan markası.",
+   "kaynaklar": [
+    "https://sciencebusiness.net/news/75445/Proctor-%26-Gamble-signs-master-collaboration-deal-with-the-Hebrew-University",
+    "https://finder.startupnationcentral.org/mnc_page/procter-gamble"
+   ],
+   "metin": "Türkiye'de kişisel bakım ürünleri arasında yer alan Wash&Go, ABD menşeli olup şampuan alanında hizmet verir. Marka, P&G çatısı altında yer alır. P&G, Tel Aviv'de bir inovasyon merkezi (Israel House of Innovation) kurmuştur. Şirket, İsrail İnovasyon Kurumu (IIA) ile resmi bir anlaşma imzalayarak devlet destekli girişimlerle ortaklık kurma hakkı elde etmiştir. P&G, İbrani Üniversitesi ile de ana bir iş birliği anlaşması imzalamıştır. Bu nedenle Wash&Go, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/wash-go"
   },
@@ -11842,7 +12094,10 @@
    "cati": "Warner Bros Discovery",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Warner Bros. Discovery alt şirketlerinden birisidir.",
+   "kaynaklar": [
+    "https://www.theguardian.com/media/2024/feb/04/cnn-staff-pro-israel-bias"
+   ],
+   "metin": "Warner Bros. Discovery, CNN'in sahibidir; CNN çalışanları ağın yayın çizgisini 2024'te Guardian'a yaptıkları açıklamalarda İsrail yanlısı olmakla eleştirmiştir. Warner Bros. Discovery, TNT Sports markasının bağlı olduğu şirkettir. ABD kökenli TNT Sports, medya / eğlence kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (spor televizyon kanalı). CNN muhabirlerinin Gazze'ye İsrail ordusu eşliğinde girmesi ve görüntülerin onaydan geçmesi, sitede 'bağımsız habercilik' ilkesine aykırı bulunmuştur. Şirket, ABD merkezli büyük bir medya ve eğlence grubudur. Çatı şirketin bu bağları nedeniyle TNT Sports de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/tnt-sports"
   },
@@ -11872,7 +12127,11 @@
    "eklenme": "2026-03-03",
    "hukum": "İnsafa Bağlı",
    "kapsam": true,
-   "metin": "Çatı şirketi Zorlu Holding nedeniyle bu kategoride yer almaktadır.",
+   "kaynaklar": [
+    "https://www.turkishminute.com/2024/08/09/erdogan-crony-own-25-pct-israeli-power-plant-supplying-idf-report",
+    "https://dorad.co.il/home/"
+   ],
+   "metin": "Eleştiriler, Zorlu Enerji'nin geçmişte İsrail'deki Dorad doğal gaz santralinin ortakları arasında yer almasına dayanır. Marka, Zorlu Holding çatısı altında yer alır. Valeron markası mobilya sektöründe yer alır ve ev tekstili ve lüks mobilya üretimi sunar; menşei Türkiye. Haberlere göre santral İsrail şebekesine ve bazı askeri altyapıya elektrik sağlamaktadır. Şirket, 2025'te İsrail'deki tüm enerji yatırımlarından çıktığını ve portföyünü yenilenebilir enerjiye yönelttiğini açıklamıştır. Sonuç: Valeron, çatı şirketin durumu gereği İnsafa Bağlı sınıfında listelenir.",
    "tarih": "2026-03-03",
    "url": "https://bykt.org/marka/valeron"
   },
@@ -11895,7 +12154,10 @@
    "eklenme": "2026-02-09",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Eczacıbaşı holding markası olduğu için bu listede yer alıyor.",
+   "kaynaklar": [
+    "https://www.eczacibasimomentum.com/portfoy.aspx"
+   ],
+   "metin": "Eczacıbaşı, 1942'de kurulan ve merkezi İstanbul'da bulunan bir Türk holdingidir. Eczacıbaşı, Silen markasının bağlı olduğu şirkettir. Türkiye kökenli Silen, temizlik kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (tuvalet kağıdı). Sitedeki kayda göre holdingin girişim sermayesi kolu Eczacıbaşı Momentum'un portföyünde İsrail merkezli bir şirket bulunmaktadır. Üretimin büyük kısmı Türkiye'deki fabrikalarda yapılmakta, Çin devletiyle ilişkilendirilecek bir yatırım bulunmamaktadır. Çatı şirketin bu bağları nedeniyle Silen de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-02-09",
    "url": "https://bykt.org/marka/silen"
   },
@@ -12025,7 +12287,10 @@
    "cati": "Mars Inc.",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Mars grubuna ait bir çikolata markası.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Mars,_Incorporated"
+   ],
+   "metin": "Türkiye'de gıda ürünleri arasında yer alan Snickers, ABD menşeli olup çikolata barı alanında hizmet verir. Marka, Mars çatısı altında yer alır. Mars, sitedeki kayda göre İsrail'de Jerusalem Venture Partners (JVP) ile stratejik ortaklık kurmuştur. Bu ortaklık, gıda teknolojileri ve Ar-Ge girişimlerinin fonlanmasını kapsamaktadır. Mars, gıda, şekerleme ve evcil hayvan beslenmesi alanlarında faaliyet gösteren ABD merkezli bir gruptur. Bu nedenle Snickers, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/snickers"
   },
@@ -12162,7 +12427,11 @@
    "cati": "Pepsi",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "PepsiCo tarafından üretildiği ve gelirlerinin tamamının çatı firmaya gitmesi nedeniyle boykot.",
+   "kaynaklar": [
+    "https://www.bbc.com/news/business-45244759",
+    "https://www.calcalistech.com/ctechnews/article/hjnyjyxqjx"
+   ],
+   "metin": "Kısa cevap: Sting Kesin Boykot sınıfındadır. ABD kökenli Sting, içecek kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (enerji İçeceği). PepsiCo, Sting markasının bağlı olduğu şirkettir. PepsiCo, 2018'de İsrail merkezli ev tipi gazlı içecek makinesi üreticisi SodaStream'i yaklaşık 3,2 milyar dolara satın almıştır. Şirketin Sabra humus markası üzerinden İsrailli Strauss Group ile ortaklığı da sitedeki gerekçeler arasındadır. SodaStream'in fabrikası uzun yıllar işgal altındaki Batı Şeria'daki Mishor Adumim sanayi bölgesinde bulunmuş, sonradan Necef'e taşınmıştır. Özetle Sting, sahiplik zinciri nedeniyle Kesin Boykot kategorisindedir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/sting"
   },
@@ -12222,7 +12491,10 @@
    "cati": "Mars Inc.",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Mars grubuna ait kedi maması markası.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Mars,_Incorporated"
+   ],
+   "metin": "ABD kökenli Whiskas, evcil hayvan maması kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (kedi maması markası). Whiskas, Mars grubuna bağlı bir markadır. Mars, sitedeki kayda göre İsrail'de Jerusalem Venture Partners (JVP) ile stratejik ortaklık kurmuştur. Mars, gıda, şekerleme ve evcil hayvan beslenmesi alanlarında faaliyet gösteren ABD merkezli bir gruptur. Bu ortaklık, gıda teknolojileri ve Ar-Ge girişimlerinin fonlanmasını kapsamaktadır. Çatı şirketin bu bağları nedeniyle Whiskas de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/whiskas"
   },
@@ -12377,7 +12649,10 @@
    "cati": "Unilever",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Unilever'e ait bir kişisel bakım ürünleri markası.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Unilever"
+   ],
+   "metin": "Simple markası kişisel bakım sektöründe yer alır; menşei İngiltere. Simple ürünleri Unilever tarafından pazarlanır. Unilever, sitedeki kayda göre Ben & Jerry's markasının İsrail lisansını yerel bir ortağa devretmiş ve işgal altındaki topraklarda satışın sürmesine yol açmıştır. Unilever, İngiltere ve Hollanda kökenli çok uluslu bir tüketim ürünleri grubudur. Grubun İsrailli gıda şirketi Strauss ile ortaklıkları sürmüştür. Bu sahiplik bağı, Simple markasının Kesin Boykot olarak sınıflandırılmasının gerekçesidir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/simple"
   },
@@ -12605,7 +12880,10 @@
    "cati": "Mattel",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Mattel'e ait bir oyuncak markası.",
+   "kaynaklar": [
+    "https://www.hollywoodreporter.com/news/general-news/celebrities-entertainment-executives-sign-open-letter-support-israel-1235617300/"
+   ],
+   "metin": "Kısa cevap: Thomas & Friends Kesin Boykot sınıfındadır. Raflarda ve çevrimiçi mağazalarda Thomas & Friends adıyla bulunan ürünler oyuncak alanına girer; marka ABD kökenlidir. Thomas & Friends, Mattel grubuna bağlı bir markadır. Mattel'in üst yöneticisinin 7 Ekim sonrasında İsrail'e destek veren bir açık mektubu imzaladığı bildirilmiştir. Sitedeki kayda göre bu açık destek, şirketin boykot ölçütlerine göre sınıflandırılmasının gerekçesidir. Bu nedenle Thomas & Friends, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/thomas-friends"
   },
@@ -12713,7 +12991,10 @@
    "cati": "Nestle",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Nestle'ye ait bir bebek maması markası.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Nestl%C3%A9"
+   ],
+   "metin": "SMA boykot listesinde mi? Evet: Kesin Boykot. İsviçre kökenli SMA, bebek maması kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır. SMA'in sahibi Nestlé grubudur. Nestlé, sitedeki kayda göre İsrail'in büyük gıda üreticilerinden Osem'in sahibidir. Nestlé, İsviçre merkezli çok uluslu bir gıda ve içecek şirketidir. Grup, işgal altındaki topraklardaki sanayi bölgelerinde üretim ve dağıtım tesisleri işletmiştir. Sonuç: SMA, çatı şirketin durumu gereği Kesin Boykot sınıfında listelenir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/sma"
   },
@@ -12735,7 +13016,11 @@
    "cati": "GlaxoSmithKline (GSK)(Haleon)",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "GlaxoSmithKline (GSK)(Haleon) çatı firmasının soğuk algınlığı ilacı markası olduğu için boykot listesinde.",
+   "kaynaklar": [
+    "https://en.globes.co.il/en/article-glaxosmithkline-and-technion-sign-drug-development-deal-1000917811",
+    "https://www.weizmann.ac.il/magazine/Empower_Tomorrow_Collaborators/"
+   ],
+   "metin": "GSK, İsrail'deki Weizmann Bilim Enstitüsü ile küresel iş birliği anlaşması imzalamış ve ortak ilaç geliştirme projeleri yürütmüştür. Sudafed, GSK ve Haleon portföyündeki markalardan biridir. Sudafed markası ilaç sektöründe yer alır ve soğuk algınlığı ilacı sunar; menşei ABD. Şirketin İsrail Teknoloji Enstitüsü Technion ile ilaç geliştirme anlaşması bulunmaktadır. Tüketici ürünleri 2022'de Haleon adıyla ayrılmıştır; Haleon'un hisselerinin bir bölümü Pfizer tarafından elde tutulmuştur. Bu nedenle Sudafed, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-21",
    "url": "https://bykt.org/marka/sudafed"
   },
@@ -13039,7 +13324,11 @@
    "cati": "Mondelez",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Mondelez'e ait bir sakız markası.",
+   "kaynaklar": [
+    "https://www.timesofisrael.com/us-foodmaker-mondelez-seeks-to-tap-into-israeli-foodtech-ecosystem/",
+    "https://www.foodbusinessnews.net/articles/17261-mondelez-invests-in-israel-food-tech-startup"
+   ],
+   "metin": "Tipitip için sonuç: Kesin Boykot. ABD kökenli Tipitip, gıda kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (sakız). Tipitip ürünleri Mondelez tarafından pazarlanır. Mondelez, İsrailli gıda şirketi Strauss Group'un kurduğu gıda teknolojisi kuluçka merkezi The Kitchen'ın ortaklarından biridir. Şirket, İsrail merkezli gıda teknolojisi girişimi Torr FoodTech'e yatırım yapmıştır. Mondelez, İsrail'in gıda teknolojisi ekosistemine yönelik bir girişim programı yürütmektedir. Bu nedenle Tipitip, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/tipitip"
   },
@@ -13192,7 +13481,11 @@
    "cati": "Danone",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Danone'ye ait bir su markası.",
+   "kaynaklar": [
+    "https://www.glassonline.com/danone-buys-into-israeli-operation/",
+    "https://www.timesofisrael.com/french-dairy-giant-danone-leads-3-5m-investment-into-israeli-cultured-milk-startup/"
+   ],
+   "metin": "Volvic boykot listesinde mi? Evet: Kesin Boykot. Raflarda ve çevrimiçi mağazalarda Volvic adıyla bulunan ürünler içecek alanına girer; marka Fransa kökenlidir. Volvic, Danone grubuna bağlı bir markadır. Danone, 1996'dan beri İsrailli gıda şirketi Strauss Group'un süt ürünleri iştiraki Strauss Dairies'in ortağıdır. Strauss Group, kendi sitesinde İsrail ordusunun Golani Tugayı'na gıda ve destek paketi sağladığını beyan etmiştir. Danone, 2023'te İsrailli kültür sütü girişimi Wilk'e yapılan yatırım turuna liderlik etmiştir. Çatı şirketin bu bağları nedeniyle Volvic de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/volvic"
   },
@@ -13456,7 +13749,11 @@
    "cati": "Mondelez",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Mondelez'e ait bir toz içecek markası.",
+   "kaynaklar": [
+    "https://www.timesofisrael.com/us-foodmaker-mondelez-seeks-to-tap-into-israeli-foodtech-ecosystem/",
+    "https://www.foodbusinessnews.net/articles/17261-mondelez-invests-in-israel-food-tech-startup"
+   ],
+   "metin": "Mondelez, İsrailli gıda şirketi Strauss Group'un kurduğu gıda teknolojisi kuluçka merkezi The Kitchen'ın ortaklarından biridir. Tang ürünleri Mondelez tarafından pazarlanır. Tang, ABD kökenli, içecek alanında faaliyet gösteren bir markadır. Mondelez, İsrail'in gıda teknolojisi ekosistemine yönelik bir girişim programı yürütmektedir. Şirket, İsrail merkezli gıda teknolojisi girişimi Torr FoodTech'e yatırım yapmıştır. Sonuç: Tang, çatı şirketin durumu gereği Kesin Boykot sınıfında listelenir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/tang"
   },
@@ -13465,7 +13762,10 @@
    "cati": "Unilever",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Unilever'e ait bir kişisel bakım ürünleri markası.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Unilever"
+   ],
+   "metin": "Unilever, sitedeki kayda göre Ben & Jerry's markasının İsrail lisansını yerel bir ortağa devretmiş ve işgal altındaki topraklarda satışın sürmesine yol açmıştır. Signal'in sahibi Unilever grubudur. Signal, İngiltere kökenli, kişisel bakım alanında faaliyet gösteren bir markadır (diş macunu). Grubun İsrailli gıda şirketi Strauss ile ortaklıkları sürmüştür. Unilever, İngiltere ve Hollanda kökenli çok uluslu bir tüketim ürünleri grubudur. Bu sahiplik bağı, Signal markasının Kesin Boykot olarak sınıflandırılmasının gerekçesidir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/signal"
   },
@@ -13667,7 +13967,10 @@
    "cati": "Reckitt Grup(Benckiser)",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Reckitt grup bünyesinde yer aldığı için boykot listesinde.",
+   "kaynaklar": [
+    "https://en.globes.co.il/en/article-reckitt-benckiser-seeks-investments-in-israeli-cos-1001262747"
+   ],
+   "metin": "Reckitt, İsrailli girişimlere yatırım arayışında olduğunu Globes'a açıklamıştır. Marka, Reckitt çatısı altında yer alır. Türkiye'de temizlik ürünleri arasında yer alan Vanish(Kosla), İngiltere menşeli olup halı ve yüzey temizleyicileri markası alanında hizmet verir. Sitedeki kayda göre şirketin hisselerinin önemli bölümü BlackRock ve Vanguard gibi büyük küresel fonlarda bulunmaktadır. Çatı şirketin bu bağları nedeniyle Vanish(Kosla) de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/vanish-kosla"
   },
@@ -13866,7 +14169,10 @@
    "cati": "Koç Holding",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Çatı firması Koç Holding nedeniyle boykot listesinde.",
+   "kaynaklar": [
+    "https://ir.nayax.com/news/news-details/2023/Nayax-Announces-Strategic-Partnership-with-Turkeys-Dzey/default.aspx"
+   ],
+   "metin": "Kısa cevap: Sunpet Kesin Boykot sınıfındadır. Raflarda ve çevrimiçi mağazalarda Sunpet adıyla bulunan ürünler enerji alanına girer; marka Türkiye kökenlidir. Sunpet, Koç Holding grubuna bağlı bir markadır. Koç Holding'in iştiraki Düzey Pazarlama, 2023'te İsrailli ödeme sistemleri şirketi Nayax ile münhasır dağıtım ve stratejik ortaklık anlaşması imzalamıştır. Sitedeki kayda göre bu ortaklık kapsamındaki Nayax cihazlarındaki işlem komisyonlarının bir kısmı İsrail merkezli teknoloji sağlayıcısına gitmektedir. Bu nedenle Sunpet, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-02-02",
    "url": "https://bykt.org/marka/sunpet"
   },
@@ -13889,7 +14195,11 @@
    "cati": "Pepsi",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "PepsiCo'nun Frito-Lay şirketinin sahibi olduğu bir cips markasıdır.",
+   "kaynaklar": [
+    "https://www.bbc.com/news/business-45244759",
+    "https://www.calcalistech.com/ctechnews/article/hjnyjyxqjx"
+   ],
+   "metin": "The Walking Taco boykot listesinde mi? Evet: Kesin Boykot. Raflarda ve çevrimiçi mağazalarda The Walking Taco adıyla bulunan ürünler gıda alanına girer; marka ABD kökenlidir. The Walking Taco, PepsiCo grubuna bağlı bir markadır. PepsiCo, 2018'de İsrail merkezli ev tipi gazlı içecek makinesi üreticisi SodaStream'i yaklaşık 3,2 milyar dolara satın almıştır. SodaStream'in fabrikası uzun yıllar işgal altındaki Batı Şeria'daki Mishor Adumim sanayi bölgesinde bulunmuş, sonradan Necef'e taşınmıştır. Şirketin Sabra humus markası üzerinden İsrailli Strauss Group ile ortaklığı da sitedeki gerekçeler arasındadır. Çatı şirketin bu bağları nedeniyle The Walking Taco de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/the-walking-taco"
   },
@@ -13961,7 +14271,11 @@
    "eklenme": "2026-03-05",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Çatı firması ferrero nedeniyle boykot listesinde yer alıyor.",
+   "kaynaklar": [
+    "https://agfundernews.com/incredo-formerly-douxmatok-raises-30m-for-sugar-reduction-tech",
+    "https://www.ferrero.com/il/en/about-us/ferrero-in-israel"
+   ],
+   "metin": "Ferrero ailesinin yatırım fonu Teseo Capital, İsrail merkezli gıda teknolojisi girişimi Incredo'nun (eski adıyla DouxMatok) 30 milyon dolarlık Seri C turuna katılmıştır. Tic Tac, Ferrero portföyündeki markalardan biridir. Tic Tac markası gıda sektöründe yer alır ve aromalı sert şeker sunar; menşei İtalya. Ferrero Group, aynı girişimle ortak geliştirme anlaşması imzalamıştır. Ferrero, İsrail'in Holon kentinde 'Ferrero in Israel' adıyla kendi ofisini açmıştır. Bu nedenle Tic Tac, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-03-05",
    "url": "https://bykt.org/marka/tic-tac"
   },
@@ -14206,7 +14520,10 @@
    "cati": "Johnson&Johnson",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Johnson&Johnson çatı firmasının göz damlası markası olduğu için boykot listesinde.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Johnson_%26_Johnson"
+   ],
+   "metin": "Johnson & Johnson, sitedeki kayda göre 7 Ekim sonrasında İsrail'deki olaylardan etkilenenlere yardım amacıyla 2 milyon dolar bağış yaptığını açıklamıştır. Visine, Johnson & Johnson portföyündeki markalardan biridir. Raflarda ve çevrimiçi mağazalarda Visine adıyla bulunan ürünler ilaç alanına girer; marka ABD kökenlidir. Şirketin İsrail'in sağlık teknolojisi ve biyoteknoloji sektörüyle Ar-Ge iş birlikleri ve yatırımları bulunduğu belirtilmektedir. Bu nedenle Visine, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/visine"
   },
@@ -14322,6 +14639,21 @@
    "metin": "P&G, Tel Aviv'de bir inovasyon merkezi (Israel House of Innovation) kurmuştur. Marka, P&G çatısı altında yer alır. İngiltere kökenli Permatik, kişisel bakım kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (tıraş bıçağı ve tıraş ürünleri). Şirket, İsrail İnovasyon Kurumu (IIA) ile resmi bir anlaşma imzalayarak devlet destekli girişimlerle ortaklık kurma hakkı elde etmiştir. P&G, İbrani Üniversitesi ile de ana bir iş birliği anlaşması imzalamıştır. Özetle Permatik, sahiplik zinciri nedeniyle Kesin Boykot kategorisindedir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/permatik"
+  },
+  "sqmguJtT0unfMfH7VfiH": {
+   "ad": "Marvis",
+   "cati": "Ludovico Martelli S.p.A.",
+   "eklenme": "2026-12-25",
+   "hukum": "Alınabilir",
+   "kapsam": false,
+   "kaynaklar": [
+    "https://www.exor.com/press-releases/2026-09-22/exor-publishes-half-year-report-and-announces-eur500-million-share",
+    "https://www.nuo.com/",
+    "https://www.reportaziende.it/ludovico_martelli_spa_fi_04514880485"
+   ],
+   "metin": "Özel Aile Mülkiyeti ve 2026 Exor Çıkışı:\n\n1908’de kurulan ve 1997’de Marvis’i bünyesine katan Ludovico Martelli S.p.A., borsada işlem görmeyen özel bir İtalyan şirketidir; dolayısıyla küresel risk fonlarının doğrudan hissedarlığı bulunmamaktadır. Ekim 2019’da şirketin %30 azınlık hissesini alan Milano merkezli NUO S.p.A. bünyesinde 2021–2025 yılları arasında %49,7 payla ortak olan Agnelli Ailesi holdingi Exor N.V. (Philips’in en büyük hissedarı), resmi 2026 Yarıyıl Raporu’yla (22 Eylül 2026) NUO’daki tüm hisselerini elden çıkararak ortaklıktan tamamen ayrıldığını açıklamıştır. Böylece Marvis’in çatı ortaklığındaki dolaylı Exor/Philips bağı da 2026 itibarıyla ortadan kalkmıştır.\n\nİsrail Bağlantısı Denetimi:\n\nLudovico Martelli ve Marvis’in İsrail’de kendi mülkiyetinde bir bağlı kuruluşu, fabrikası, Ar-Ge merkezi veya İsrail ordusuyla (IDF) herhangi bir tedarik bağı bulunmamaktadır. Marka; BDS Hareketi, WhoProfits, BM OHCHR yerleşim listesi ve uluslararası boykot takip platformlarında yer almamakta; 7 Ekim 2023 sonrasında İsrail’e yönelik herhangi bir finansal destek veya dayanışma açıklaması kaydı taşımamaktadır. Markanın İsrail’deki varlığı, onlarca ülkedeki küresel ihracatının bir parçası olarak Super-Pharm (shop.super-pharm.co.il/marvis) ve yerel e-ticaret noktalarındaki perakende satışla sınırlıdır.\n\nDoğu Türkistan (Uygur Zorla Çalıştırma) Denetimi: \n\nMarvis diş macunlarının formülasyonu ve üretimi %100 İtalya’da (Fiesole / Floransa) gerçekleştirilmektedir. Şirket uluslararası Doğu Türkistan zorla çalıştırma kara listelerinde (ASPI \"Satılık Uygurlar\" veya ABD UFLPA Entity List) yer almamaktadır. (Not: Azınlık ortağı NUO’nun desteğiyle Marvis, Eylül 2025’te Şanghay’da ilk mağazasını açarak Asya-Pasifik pazarına ihracatını büyütmüştür; bu faaliyet İtalya’da üretilen nihai ürünlerin perakende satışı olup Sincan/Doğu Türkistan üretimi veya tedarikiyle ilgisizdir.)\n\nToplum Ahlakı ve LGBTQ+ Denetimi:\n\nMarvis ve çatı şirketi Ludovico Martelli’nin kurumsal düzeyde tescilli bir Pride koleksiyonu, Pride yürüyüşü sponsorluğu, LGBTQ+ şartı imzacılığı veya ideolojik fonlama kampanyası bulunmamaktadır. (Not: Kanada’daki Holt Renfrew gibi üçüncü taraf lüks mağaza sitelerinde Marvis ürünlerinin yanında görülen Pride menüleri ilgili mağazanın kendi site şablonuna aittir.)\n\nSınıflandırma Kararı:\n\nBatılı risk fonu kontrolünden ve 2026 itibarıyla dolaylı Exor ortaklığından tamamen arınmış özel aile yapısı, %100 İtalya üretimi ve İsrail/Doğu Türkistan/LGBTQ+ filtrelerinden temiz geçmesi sebebiyle Marvis \"Alınabilir\" statüsündedir.",
+   "tarih": "2026-12-25",
+   "url": "https://bykt.org/marka/marvis"
   },
   "squvp03ufUj76shZjO9Q": {
    "ad": "Yataş",
@@ -14519,7 +14851,10 @@
    "cati": "Hasbro",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Çatı şirketi Hasbro'dan dolayı boykot listesinde.",
+   "kaynaklar": [
+    "https://investor.hasbro.com/news-releases/news-release-details/hasbro-extends-long-running-strategic-relationship-disney"
+   ],
+   "metin": "Twister(Oyun) (ABD) için kısa bilgi: oyuncak kategorisinde alan oyunu sunan bir markadır. Twister(Oyun), Hasbro portföyündeki markalardan biridir. Hasbro'nun gelirinin büyük bölümü Disney, Marvel ve Star Wars lisanslı oyuncaklardan gelir. Disney, 7 Ekim sonrasında İsrail'e insani yardım amacıyla 2 milyon dolar bağış yaptığını açıklamıştır; lisans bedelleri bu şirkete ödenmektedir. Çatı şirketin bu bağları nedeniyle Twister(Oyun) de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-09-11",
    "url": "https://bykt.org/marka/twister-oyun"
   },
@@ -14577,7 +14912,10 @@
    "cati": "VF Corporation",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Çatı şirketinden dolayı bu listede yer almaktadır.",
+   "kaynaklar": [
+    "https://finance.yahoo.com/quote/VFC/holders/"
+   ],
+   "metin": "VF Corporation, New York Borsası'nda (NYSE: VFC) işlem gören çok uluslu bir giyim şirketidir. Marka, VF Corporation çatısı altında yer alır. The North Face, ABD kökenli, giyim - tekstil alanında faaliyet gösteren bir markadır. Kurumsal yatırımcı kayıtlarına göre en büyük hissedarları Vanguard Group, BlackRock ve State Street'tir. Çatı şirketin bu bağları nedeniyle The North Face de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-05-11",
    "url": "https://bykt.org/marka/the-north-face"
   },
@@ -14623,7 +14961,11 @@
    "cati": "Mondelez",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Mondelez Kent'e ait bir şekerleme markası.",
+   "kaynaklar": [
+    "https://www.timesofisrael.com/us-foodmaker-mondelez-seeks-to-tap-into-israeli-foodtech-ecosystem/",
+    "https://www.foodbusinessnews.net/articles/17261-mondelez-invests-in-israel-food-tech-startup"
+   ],
+   "metin": "Tofita boykot listesinde mi? Evet: Kesin Boykot. Tofita (ABD) için kısa bilgi: gıda kategorisinde şekerleme sunan bir markadır. Marka, Mondelez çatısı altında yer alır. Mondelez, İsrailli gıda şirketi Strauss Group'un kurduğu gıda teknolojisi kuluçka merkezi The Kitchen'ın ortaklarından biridir. Şirket, İsrail merkezli gıda teknolojisi girişimi Torr FoodTech'e yatırım yapmıştır. Mondelez, İsrail'in gıda teknolojisi ekosistemine yönelik bir girişim programı yürütmektedir. Bu nedenle Tofita, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/tofita"
   },
@@ -14708,7 +15050,11 @@
    "cati": "Henkel",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Henkel'e ait yapıştırıcı ürünleri markası.",
+   "kaynaklar": [
+    "https://www.henkel.com/press-and-media/press-releases-and-kits/2021-01-07-henkel-invests-in-technology-start-up-feelit-1141594",
+    "https://innovationisrael.org.il/en/winner/henkel/"
+   ],
+   "metin": "Türkiye'de kimyasal ürünleri arasında yer alan Teroson, Almanya menşeli olup yapı kimyasalları alanında hizmet verir. Marka, Henkel çatısı altında yer alır. Henkel'in girişim kolu Henkel Tech Ventures, 2021'de Hayfa merkezli sensör girişimi Feelit'e yatırım yapmıştır. Grubun İsrail'de Hayfa'da Henkel Soad Ltd. iştiraki ve Netanya'da Yapıştırıcı Teknolojileri birimi bulunmaktadır. Henkel, İsrail İnovasyon Kurumu ile ortak teknoloji çağrıları yürütmüştür. Bu nedenle Teroson, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/teroson"
   },
@@ -15291,7 +15637,10 @@
    "cati": "Mars Inc.",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Mars grubuna ait bir çikolata markası.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Mars,_Incorporated"
+   ],
+   "metin": "Türkiye'de gıda ürünleri arasında yer alan Twix, ABD menşeli olup çikolata barı alanında hizmet verir. Marka, Mars çatısı altında yer alır. Mars, sitedeki kayda göre İsrail'de Jerusalem Venture Partners (JVP) ile stratejik ortaklık kurmuştur. Bu ortaklık, gıda teknolojileri ve Ar-Ge girişimlerinin fonlanmasını kapsamaktadır. Mars, gıda, şekerleme ve evcil hayvan beslenmesi alanlarında faaliyet gösteren ABD merkezli bir gruptur. Bu sahiplik bağı, Twix markasının Kesin Boykot olarak sınıflandırılmasının gerekçesidir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/twix"
   },
@@ -15500,7 +15849,10 @@
    "cati": "Warner Bros Discovery",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Warner Bros. Discovery'e ait bir televizyon kanalı.",
+   "kaynaklar": [
+    "https://www.theguardian.com/media/2024/feb/04/cnn-staff-pro-israel-bias"
+   ],
+   "metin": "Warner Bros. Discovery, CNN'in sahibidir; CNN çalışanları ağın yayın çizgisini 2024'te Guardian'a yaptıkları açıklamalarda İsrail yanlısı olmakla eleştirmiştir. TLC ürünleri Warner Bros. Discovery tarafından pazarlanır. TLC, ABD kökenli, medya / eğlence alanında faaliyet gösteren bir markadır (televizyon kanalı). CNN muhabirlerinin Gazze'ye İsrail ordusu eşliğinde girmesi ve görüntülerin onaydan geçmesi, sitede 'bağımsız habercilik' ilkesine aykırı bulunmuştur. Şirket, ABD merkezli büyük bir medya ve eğlence grubudur. Bu nedenle TLC, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/tlc"
   },
@@ -15695,6 +16047,22 @@
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/erre%C3%A0"
   },
+  "xgJRAo3QHsidFZ2Nu5EN": {
+   "ad": "Loacker",
+   "cati": "LFH S.r.l.",
+   "eklenme": "2026-12-24",
+   "hukum": "İnsafa Bağlı",
+   "kapsam": true,
+   "kaynaklar": [
+    "https://www.loacker.com/int/en/about-us/our-company-information.html",
+    "https://madeometer.com/b/67f65c4b0c32f00f55aab3b4/Loacker",
+    "https://www.loacker.com/int/en/about-us/the-story-of-a-family/our-history.html",
+    "https://moodiedavittreport.com/on-location-talking-family-values-tradition-and-trends-as-loacker-turns-100/"
+   ],
+   "metin": "%100 Özel Aile Mülkiyeti (BlackRock / Vanguard Bağı Yok): 1925’te Alfons Loacker tarafından kurulan marka, üç kuşaktır tamamen Loacker ve Zuenelli ailelerine ait LFH S.r.l. çatısı altındadır. Borsaya kapalı bağımsız bir Avrupa şirketi olduğu için BlackRock, Vanguard veya State Street gibi küresel risk fonlarının hissedarlığı bulunmamaktadır.\n\nDoğrudan İsrail İştiraki ve Askeri Bağ Bulunmaması: Loacker’ın resmi şirket kayıtlarına göre kendi mülkiyetindeki tek yurt dışı dağıtım iştirakleri Loacker Deutschland (Almanya) ve Loacker USA Inc. (ABD)’dir; İsrail’de kendi şirketi, fabrikası, Ar-Ge merkezi veya Loacker Café şubesi yoktur. Marka; BDS listelerinde, WhoProfits kayıtlarında veya BM yerleşim kara listesinde yer almamakta; 7 Ekim 2023 sonrasında İsrail ordusuna (IDF) bağış veya siyasi dayanışma açıklaması kaydı taşımamaktadır.\n\nİsrail’in Markanın Dünyadaki 4. Büyük Pazarı Olması ve Leiman Schlussel Bağlantısı: Loacker’ın kendi resmi 2025 kurumsal verilerine (loacker.com) göre şirketin dünya çapında en yüksek ciro elde ettiği ilk 5 ülke sırasıyla 1) İtalya, 2) ABD, 3) Suudi Arabistan, 4) İsrail, 5) Çin’dir. Yani İsrail, 110’dan fazla ülkeye ihracat yapan şirket için sıradan bir yan pazar değil, küresel gelirinin en büyük 4. ayağıdır (şirket hem Helal hem de İsrail pazarı için özel Kosher Badatz sertifikasına sahiptir). Markanın İsrail’deki uzun yıllardır resmi ithalatçısı ve yerel kampanya yürütücüsü olan Leiman Schlussel Ltd. (loacker.l-s.co.il), Gazze saldırılarının devam ettiği Kasım 2024’te Milgam–Phoenix–Leiman Schlussel konsorsiyumu bünyesinde (%15 payla) İsrail devletine 128 milyon dolar (461 milyon Şekel) ödeyerek İsrail Posta İdaresi’nin (Israel Post) özelleştirme ihalesini devralmıştır.\n\nİtalya İçi Marka Dağıtımı, Doğu Türkistan ve LGBTQ+ Denetimi: Loacker’ın İtalya içi dağıtım kolunda (93 milyon Euro) dağıttığı markalar Avrupalı aile şirketleri (Lorenz, Darbo, Pema) ve İngiltere merkezli ABF grubuna ait Twinings / Ovomaltine olup, şirket Nestlé/PepsiCo/Mars gibi ana BDS hedeflerinin dağıtıcısı değildir. Üretim tamamen İtalya ve Avusturya’da yapılmakta; marka uluslararası Doğu Türkistan zorla çalıştırma kara listelerinde (ASPI / UFLPA) yer almamaktadır. Şirket 2025’te İtalya’da kadın istihdamı ve ücret eşitliğine yönelik standart UNI/PdR 125:2022 sertifikasını almış olup, kurumsal düzeyde tescilli bir Pride sponsorluğu veya LGBTQ+ kampanyası bulunmamaktadır.\n\nSınıflandırma Kararı: Doğrudan İsrail iştiraki, askeri tedariği, fon kuşatması, zorla çalıştırma veya ahlaki/ideolojik kampanyası bulunmadığı için Loacker \"Kesin Boykot\" kategorisinde değildir. Ancak İsrail’in şirketin dünyadaki 4. büyük ciro pazarı olması, İsrail’e özel agresif distribütör pazarlaması ve gıda/gofret rafında çok sayıda yerli alternatifin bulunması sebebiyle \"İnsafa Bağlı\" statüsünde konumlandırılmıştır.",
+   "tarih": "2026-12-24",
+   "url": "https://bykt.org/marka/loacker"
+  },
   "xkv5kaAM1sfw69lAHR3E": {
    "ad": "Diadora",
    "cati": "LIR S.r.l.",
@@ -15742,7 +16110,10 @@
    "eklenme": "2026-02-09",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Eczacıbaşı holding markası olduğu için bu listede yer alıyor.",
+   "kaynaklar": [
+    "https://www.eczacibasimomentum.com/portfoy.aspx"
+   ],
+   "metin": "Eczacıbaşı, 1942'de kurulan ve merkezi İstanbul'da bulunan bir Türk holdingidir. Solo ürünleri Eczacıbaşı tarafından pazarlanır. Solo, Türkiye kökenli, temizlik alanında faaliyet gösteren bir markadır (tuvalet kağıdı, havlu). Üretimin büyük kısmı Türkiye'deki fabrikalarda yapılmakta, Çin devletiyle ilişkilendirilecek bir yatırım bulunmamaktadır. Sitedeki kayda göre holdingin girişim sermayesi kolu Eczacıbaşı Momentum'un portföyünde İsrail merkezli bir şirket bulunmaktadır. Sonuç: Solo, çatı şirketin durumu gereği Kesin Boykot sınıfında listelenir.",
    "tarih": "2026-02-09",
    "url": "https://bykt.org/marka/solo"
   },
@@ -15767,7 +16138,10 @@
    "eklenme": "2026-02-09",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Eczacıbaşı holding markası olduğu için bu listede yer alıyor.",
+   "kaynaklar": [
+    "https://www.eczacibasimomentum.com/portfoy.aspx"
+   ],
+   "metin": "Uni Baby için sonuç: Kesin Boykot. Türkiye kökenli Uni Baby, kişisel bakım kategorisindeki ürünleriyle Türkiye pazarında bilinen bir markadır (ıslak mendil, bebek şampuanı, deterjanı). Uni Baby ürünleri Eczacıbaşı tarafından pazarlanır. Eczacıbaşı, 1942'de kurulan ve merkezi İstanbul'da bulunan bir Türk holdingidir. Sitedeki kayda göre holdingin girişim sermayesi kolu Eczacıbaşı Momentum'un portföyünde İsrail merkezli bir şirket bulunmaktadır. Üretimin büyük kısmı Türkiye'deki fabrikalarda yapılmakta, Çin devletiyle ilişkilendirilecek bir yatırım bulunmamaktadır. Bu nedenle Uni Baby, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-02-09",
    "url": "https://bykt.org/marka/uni-baby"
   },
@@ -15851,7 +16225,11 @@
    "cati": "Mondelez",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Mondelez Kent'e ait bir şekerleme markası.",
+   "kaynaklar": [
+    "https://www.timesofisrael.com/us-foodmaker-mondelez-seeks-to-tap-into-israeli-foodtech-ecosystem/",
+    "https://www.foodbusinessnews.net/articles/17261-mondelez-invests-in-israel-food-tech-startup"
+   ],
+   "metin": "Mondelez, İsrailli gıda şirketi Strauss Group'un kurduğu gıda teknolojisi kuluçka merkezi The Kitchen'ın ortaklarından biridir. Topitop ürünleri Mondelez tarafından pazarlanır. Raflarda ve çevrimiçi mağazalarda Topitop adıyla bulunan ürünler gıda alanına girer; marka ABD kökenlidir. Şirket, İsrail merkezli gıda teknolojisi girişimi Torr FoodTech'e yatırım yapmıştır. Mondelez, İsrail'in gıda teknolojisi ekosistemine yönelik bir girişim programı yürütmektedir. Çatı şirketin bu bağları nedeniyle Topitop de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/topitop"
   },
@@ -16055,7 +16433,11 @@
    "cati": "Estee Lauder",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Estee Lauder çatı şirketinin alt markalarından birisi olduğu için boykot ediliyor.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/The_Est%C3%A9e_Lauder_Companies",
+    "https://en.wikipedia.org/wiki/Ronald_Lauder"
+   ],
+   "metin": "Too Faced boykot listesinde mi? Evet: Kesin Boykot. Raflarda ve çevrimiçi mağazalarda Too Faced adıyla bulunan ürünler kozmetik alanına girer; marka ABD kökenlidir. Too Faced, Estée Lauder grubuna bağlı bir markadır. Estée Lauder'ın kurucu ailesinden ve şirketin uzun süreli yöneticilerinden Ronald S. Lauder, Dünya Yahudi Kongresi'nin başkanıdır. Lauder, Yahudi Ulusal Fonu'nun (JNF) da geçmişte başkanlığını yapmıştır; sitedeki gerekçe bu kuruluşların yerleşim politikalarıyla bağına dayanır. Sitedeki kayda göre bu bağlar, marka kârlarının şirket sahipliği üzerinden bu kuruluşlarla ilişkili kişilere ulaşması anlamına gelmektedir. Çatı şirketin bu bağları nedeniyle Too Faced de Kesin Boykot sınıfında yer alır.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/too-faced"
   },
@@ -16143,7 +16525,11 @@
    "cati": "Henkel",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Henkel'e ait bir silikon markası.",
+   "kaynaklar": [
+    "https://www.henkel.com/press-and-media/press-releases-and-kits/2021-01-07-henkel-invests-in-technology-start-up-feelit-1141594",
+    "https://innovationisrael.org.il/en/winner/henkel/"
+   ],
+   "metin": "Henkel'in girişim kolu Henkel Tech Ventures, 2021'de Hayfa merkezli sensör girişimi Feelit'e yatırım yapmıştır. Sista'in sahibi Henkel grubudur. Sista, Almanya kökenli, kimyasal alanında faaliyet gösteren bir markadır (yapı kimyasalları). Grubun İsrail'de Hayfa'da Henkel Soad Ltd. iştiraki ve Netanya'da Yapıştırıcı Teknolojileri birimi bulunmaktadır. Henkel, İsrail İnovasyon Kurumu ile ortak teknoloji çağrıları yürütmüştür. Bu sahiplik bağı, Sista markasının Kesin Boykot olarak sınıflandırılmasının gerekçesidir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/sista"
   },
@@ -16189,7 +16575,10 @@
    "cati": "Unilever",
    "hukum": "Kesin Boykot",
    "kapsam": true,
-   "metin": "Unilever'e ait bir kişisel bakım ürünleri markası.",
+   "kaynaklar": [
+    "https://en.wikipedia.org/wiki/Unilever"
+   ],
+   "metin": "Unilever, sitedeki kayda göre Ben & Jerry's markasının İsrail lisansını yerel bir ortağa devretmiş ve işgal altındaki topraklarda satışın sürmesine yol açmıştır. Marka, Unilever çatısı altında yer alır. Toni&Guy (İngiltere) için kısa bilgi: kişisel bakım kategorisinde yer alan bir markadır. Unilever, İngiltere ve Hollanda kökenli çok uluslu bir tüketim ürünleri grubudur. Grubun İsrailli gıda şirketi Strauss ile ortaklıkları sürmüştür. Bu nedenle Toni&Guy, sitedeki ölçütlere göre çatı şirketle aynı sınıfta, Kesin Boykot sınıfında gösterilir.",
    "tarih": "2026-01-07",
    "url": "https://bykt.org/marka/toni-guy"
   },
@@ -16229,8 +16618,8 @@
  },
  "kaynak": "bykt",
  "meta": {
-  "dosya_guncelleme": "2026-12-21T11:51:53.641Z"
+  "dosya_guncelleme": "2026-12-25T11:33:20.642Z"
  },
- "parmak_izi": "VinSoDetolkSSoEgbWhZGw==",
- "tarih": "2026-12-21T14:51:53+03:00"
+ "parmak_izi": "ySAhyoX0EitaDPjECg+HHg==",
+ "tarih": "2026-12-25T14:33:20+03:00"
 }
