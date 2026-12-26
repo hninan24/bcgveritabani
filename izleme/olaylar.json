@@ -1,5 +1,29 @@
 [
  {
+  "id": "2026-12-26|bykt|0ITWXqAr6yi9RsafRm1A|ekleme",
+  "tespit": "2026-12-26",
+  "liste": "bykt",
+  "kimlik": "0ITWXqAr6yi9RsafRm1A",
+  "marka": "Uniqlo",
+  "cati": "Fast Retailing Co., Ltd.",
+  "tur": "ekleme",
+  "url": "https://bykt.org/marka/uniqlo",
+  "sonraki": "Kesin Boykot",
+  "tarih": "2026-12-25"
+ },
+ {
+  "id": "2026-12-26|bykt|hEvctXLqBzUW12bTi5BT|ekleme",
+  "tespit": "2026-12-26",
+  "liste": "bykt",
+  "kimlik": "hEvctXLqBzUW12bTi5BT",
+  "marka": "Jack & Jones",
+  "cati": "Heartland A/S",
+  "tur": "ekleme",
+  "url": "https://bykt.org/marka/jack-jones",
+  "sonraki": "Kesin Boykot",
+  "tarih": "2026-12-25"
+ },
+ {
   "id": "2026-12-25|bykt|2rxlDQkJf96u8OpZVIYn|metin",
   "tespit": "2026-12-25",
   "liste": "bykt",
