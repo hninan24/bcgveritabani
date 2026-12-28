@@ -713,12 +713,9 @@
   "1074": {
    "ad": "KNAUF",
    "cati": "Knauf Group",
-   "hukum": "Boykot",
-   "kapsam": true,
-   "kaynaklar": [
-    "https://knauf.com/he-IL/contact-israel"
-   ],
-   "metin": "KNAUF, 1932 yılında Knauf ailesi tarafından kurulan, global anlamda yapı malzemeleri ve inşaat sistemleri üreticisidir.",
+   "hukum": "Uygun",
+   "kapsam": false,
+   "metin": "KNAUF, 1932 yılında Knauf ailesi tarafından kurulan, global anlamda yapı malzemeleri ve inşaat sistemleri üreticisidir. Araştırmamız neticesinde boykot gerekçesi bulunmamıştır. Uygundur.",
    "url": "https://boykotdedektifi.com/b/knauf-1074"
   },
   "1075": {
@@ -4352,9 +4349,10 @@
    "hukum": "Boykot",
    "kapsam": true,
    "kaynaklar": [
-    "https://directory.abbottandkeefer.com/brand-entry/lacoste"
+    "https://www.theguardian.com/artanddesign/2011/dec/22/lacoste-palestinian-elysee-art-prize",
+    "https://www.sourcewatch.org/index.php/Peres_Center_for_Peace"
    ],
-   "metin": "Gant'ın nihai sahibi İsviçre merkezli bir perakende grubu olan Maus Frères SA'dır. Maus Frères, Gant'ın yanı sıra Lacoste ve Aigle gibi dünyaca ünlü markaların da sahibidir. Markalarından birisi olan Lacoste boykot olduğu için bütün markaları da boykot listesindedir.\nLacoste erkek iç çamaşırlarının lisansı dahil olmak üzere bir takım ürünlerin üretimini Siyonist örgüt (İTÖ)'nün sözde şirketi Delta Galil ile yapmıştır. Siyonist işgalci firma ile doğrudan ilişkisi bulunduğu için kesin boykottur. (Ayrıntı için bakınız: Lacoste boykot gerekçesi)",
+   "metin": "Gant'ın nihai sahibi İsviçre merkezli bir perakende grubu olan Maus Frères SA'dır. Maus Frères, Gant'ın yanı sıra Lacoste ve Aigle gibi dünyaca ünlü markaların da sahibidir.\nSahiplik ve Bağışlar: Markanın sahibi olan Maus Frères grubunun kilit ismi Philippe Nordmann, İsrail örgütüne yakınlığıyla bilinen Shimon Peres Barış Merkezi’nin yönetim kurulundadır ve önemli bir bağışçısıdır.\nSiyasi Tavır: Gant'ın sahibi Maus, Lacoste'nin de sahibidir. Lacoste markasının 2011’de Filistin temalı bir sanat eserini \"fazla siyasi\" bularak sansürlemesi, markanın tarafsızlığına dair büyük tepki çekmiştir.\nSonuç: Gant, kurumsal düzeyde İsrail'e doğrudan finansal ve stratejik destek sağlayan bir yapıya sahip olduğu için boykot edilmektedir.",
    "url": "https://boykotdedektifi.com/b/gant-1403"
   },
   "1404": {
@@ -7200,9 +7198,9 @@
    "hukum": "Boykot",
    "kapsam": true,
    "kaynaklar": [
-    "https://www.sch.co.il/en/about/"
+    "https://www.jmc.org.il/en/donors_and_partners/"
    ],
-   "metin": "Natural Formula israil Malı Mı? İsrail'i Destekliyor Mu?\nBu marka, BOYKOT listelerine dahil edilmiştir ve boykot edilmesini gerektiren olumsuz açıklamalar ya da destekler söz konusudur. Bu yüzden, marka \"Boykot Hususunda\" güvenli olarak kabul edilmemekte ve tüketiciler tarafından tercih edilmemesi önerilmektedir. Yanlış, hatalı veya eksik bir metin olduğunu düşünüyorsanız öneri kısmından bizlere kolaylıkla bildirebilirsiniz.",
+   "metin": "Kurucusu Bruno Landsberg ve şirketin yöneticisi Alex Landsberg (Sano Corporation), işgal altındaki bölgedeki çeşitli kurumlara (örneğin katliam birlikleri ile ortak listede yer alan Jaruselam Müzik Merkezi gibi yapılara) bağışçı olarak destek vermektedir.",
    "url": "https://boykotdedektifi.com/b/natural-formula-1658"
   },
   "1659": {
@@ -14295,13 +14293,6 @@
    "kapsam": false,
    "metin": "Tudors İsrail Malı Mı? İsrail'i Destekliyor Mu?\nTudors markası, özellikle erkek giyiminde modern ve şık tasarımlarıyla tanınan bir Türk markasıdır. 1957 yılında kurulan bu marka, kaliteli kumaşlar ve zarif dikimlerle üretilmiş giysileriyle dikkat çeker.",
    "url": "https://boykotdedektifi.com/b/tudors-2316"
-  },
-  "2317": {
-   "ad": "Ninewest",
-   "hukum": "Uygun",
-   "kapsam": false,
-   "metin": "Ninewest İsrail Malı Mı? İsrail'i Destekliyor Mu?\nDünya çapında moda severlerin vazgeçemediği ayakkabı ve çanta markası Nine West; 2019 yılında FLO Group portföyüne dahil olmuştur.",
-   "url": "https://boykotdedektifi.com/b/ninewest-2317"
   },
   "2318": {
    "ad": "Myfix",
@@ -21711,13 +21702,14 @@
   },
   "3021": {
    "ad": "Nine West",
-   "cati": "Authentic Brands Group (ABG)",
-   "hukum": "İkincil Boykot",
-   "kapsam": true,
+   "cati": "FLO",
+   "hukum": "Uygun",
+   "kapsam": false,
    "kaynaklar": [
-    "https://www.linkedin.com/posts/weareauthentic_activity-7118355618335191041-ycPy?utm_source=share&utm_medium=member_desktop"
+    "https://www.linkedin.com/posts/weareauthentic_activity-7118355618335191041-ycPy?utm_source=share&utm_medium=member_desktop",
+    "https://www.bisektor.com/flo-ceosu-burak-ovunc-isbirliklerini-acikladi/"
    ],
-   "metin": "ABG'ye aittir. ABG, İsrail sözde Futbol Federasyonu'nun sponsoru olan Reebok'un sahibidir. ABG'ye ait bütün markalar işgali meşrulaştıran, temsil eden ve destekleyen tutumlarından dolayı kesin boykottur.\nAyrıca Siyonist örgüte destek açıklaması da mevcuttur.",
+   "metin": "Mart 2022: FLO, yaptığı yeni anlaşmayla Nine West'in üretim, tasarım ve dağıtım lisansını Batı Avrupa dahil 40'tan fazla ülkeye çıkardı. Böylece Türkiye dahil bu ülkelerde satılan Nine West ürünleri Flo'ya ait olmuş oldu. Boykot değildir . Uygundur.\nLisans anlaşması Ekim 2023'ten yani sıcak çatışma ve katliamın yoğunlaşmasından önce gerçekleştiği için bu durumu bir boykot gerekçesi olarak saymamaktayız. O dönemde toplumlarda boykot hassasiyeti yerleşmediğinden Flo'nnun böyle bir satın alım yapması onu bundan mesul yapmaz. Ayrıca o dönemde ABG firmasının boykot gerekçesi geçerli değildi. Böylece Flo uygun bir markadan lisans alımı gerçekleştirmiş olmuştu. Sonuç olarak bu sebeplerden ötürü ABG boykot olsa da Nine West'in bütün haklarının yeni sahibi Flo boykot değildir.",
    "url": "https://boykotdedektifi.com/b/nine-west-3021"
   },
   "3022": {
@@ -23956,12 +23948,9 @@
   "3239": {
    "ad": "TEKA",
    "cati": "Teka Israel Ltd.",
-   "hukum": "Boykot",
-   "kapsam": true,
-   "kaynaklar": [
-    "https://en.checkid.co.il/company/TEKA+ISRAEL+LTD-v3KAw4M-515645273"
-   ],
-   "metin": "Teka, 1924 yılında Almanya'da kurulan ve günümüzde dünyanın önde gelen ankastre mutfak cihazı üreticilerinden biri olan bir markadır.",
+   "hukum": "Uygun",
+   "kapsam": false,
+   "metin": "Teka, 1924 yılında Almanya'da kurulan ve günümüzde dünyanın önde gelen ankastre mutfak cihazı üreticilerinden biri olan bir markadır. Boykot değildir. Uygundur.",
    "url": "https://boykotdedektifi.com/b/teka-3239"
   },
   "324": {
@@ -24350,12 +24339,9 @@
   "3277": {
    "ad": "JOİE",
    "cati": "Wonderland Nurserygoods Co. Ltd.",
-   "hukum": "Boykot",
-   "kapsam": true,
-   "kaynaklar": [
-    "https://joiebaby.co.il/"
-   ],
-   "metin": "joie markasının işgal edilmiş topraklara özel satiş olduğu için kesin Boykot listemizdedir",
+   "hukum": "Uygun",
+   "kapsam": false,
+   "metin": "Araştırmamız neticesinde boykot değildir.",
    "url": "https://boykotdedektifi.com/b/joie-3277"
   },
   "3278": {
@@ -29277,12 +29263,6 @@
    "hukum": "Araştırılıyor",
    "kapsam": false,
    "url": "https://boykotdedektifi.com/b/altin-cezve-3944"
-  },
-  "3945": {
-   "ad": "altın marka çikolata",
-   "hukum": "Araştırılıyor",
-   "kapsam": false,
-   "url": "https://boykotdedektifi.com/b/altin-marka-cikolata-3945"
   },
   "3946": {
    "ad": "agrıtech",
@@ -34927,9 +34907,10 @@
    "hukum": "Boykot",
    "kapsam": true,
    "kaynaklar": [
-    "https://www.jadaliyya.com/Details/25628"
+    "https://www.theguardian.com/artanddesign/2011/dec/22/lacoste-palestinian-elysee-art-prize",
+    "https://www.sourcewatch.org/index.php/Peres_Center_for_Peace"
    ],
-   "metin": "Lacoste, hem sahiplik yapısı hem de kurumsal tercihleri nedeniyle boykot hassasiyeti yüksek bir markadır:\nSahiplik ve Bağışlar: Markanın sahibi olan Maus Frères grubunun kilit ismi Philippe Nordmann, İsrail örgütüne yakınlığıyla bilinen Shimon Peres Barış Merkezi’nin yönetim kurulundadır ve önemli bir bağışçısıdır.\nİş Ortaklığı: Üretiminin bir kısmını, yasa dışı yerleşim birimlerinde faaliyeti olan İsrail merkezli Delta Galil firması ile yürütmektedir.\nSiyasi Tavır: 2011’de Filistin temalı bir sanat eserini \"fazla siyasi\" bularak sansürlemesi, markanın tarafsızlığına dair büyük tepki çekmiştir.\nSponsorluk Geçmişi: İsrail Futbol Federasyonu (IFA) ile geçmişteki sponsorluk bağları nedeniyle hala eleştirilmektedir.\nSonuç: Lacoste, kurumsal düzeyde İsrail'e doğrudan finansal ve stratejik destek sağlayan bir yapıya sahip olduğu için boykot edilmektedir.",
+   "metin": "Lacoste, hem sahiplik yapısı hem de kurumsal tercihleri nedeniyle boykot hassasiyeti yüksek bir markadır:\nSahiplik ve Bağışlar: Markanın sahibi olan Maus Frères grubunun kilit ismi Philippe Nordmann, İsrail örgütüne yakınlığıyla bilinen Shimon Peres Barış Merkezi’nin yönetim kurulundadır ve önemli bir bağışçısıdır.\nSiyasi Tavır: 2011’de Filistin temalı bir sanat eserini \"fazla siyasi\" bularak sansürlemesi, markanın tarafsızlığına dair büyük tepki çekmiştir.\nSonuç: Lacoste, kurumsal düzeyde İsrail'e doğrudan finansal ve stratejik destek sağlayan bir yapıya sahip olduğu için boykot edilmektedir.",
    "url": "https://boykotdedektifi.com/b/lacoste-77"
   },
   "770": {
@@ -37481,8 +37462,8 @@
  },
  "kaynak": "bd",
  "meta": {
-  "site_haritasi": 3961
+  "site_haritasi": 3959
  },
- "parmak_izi": "07593cf201f190909b5621e7f454f1d36c088f47695ab2e7ec99447709dd4f0b",
- "tarih": "2026-12-21T15:20:42+03:00"
+ "parmak_izi": "a2ce91b88f3e85bf6edad975dcfbc7eb48e0135315834a6a736f1734e6ffa97b",
+ "tarih": "2026-12-28T16:41:29+03:00"
 }

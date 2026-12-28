@@ -1,5 +1,715 @@
 [
  {
+  "id": "2026-12-28|kb|1639|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "1639",
+  "marka": "Yves Rocher",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/yves-rocher",
+  "onceki": "Boykot İradeli",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot İradeli",
+   "metin": "Fransız Yves Rocher grubunun yan kuruluşuna ait Sabon şirketi, \"İsrail Sonsuza Kadar\" isimli küçük grup aracılığıyla İsrail işgal ordusuna yüzlerce paket dağıtıyor.",
+   "url": "https://www.kolayboykot.com/marka/yves-rocher"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|4526|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "4526",
+  "marka": "Volkswagen",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/volkswagen",
+  "onceki": "Boykot Mücahit",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot Mücahit",
+   "metin": "Volkswagen, 17 Ekim 2023’te Hamas’ın direnişini terör saldırısı olarak nitelendiren 100’den fazla Alman şirket arasında yer aldı ve Axel Springer medyasında Yahudi karşıtlığına karşı kampanyaya katıldı.",
+   "url": "https://www.kolayboykot.com/marka/volkswagen"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|4544|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "4544",
+  "marka": "Victoria's Secret",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/victoria-s-secret",
+  "onceki": "Boykot İradeli",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot İradeli",
+   "metin": "Victoria’s Secret’ın ana şirketi L Brands’in sahibi Les Wexner, İsrail’in güçlü destekçisi olup, çocuk kaçakçılığından hüküm giymiş Jeffrey Epstein ile uzun yıllar iş birliği yapmıştır.",
+   "url": "https://www.kolayboykot.com/marka/victoria-s-secret"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|1406|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "1406",
+  "marka": "Sudocrem",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/sudocrem",
+  "onceki": "Boykot İradeli",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot İradeli",
+   "metin": "Teva İlaç firmasına aittir. Merkezi İsrail'de bulunan şirketin, İsrail devletine vergi vererek, İsrail ordusunun bütçesine katkıda bulunduğu mahkeme tarafından ispatlanmıştır.",
+   "url": "https://www.kolayboykot.com/marka/sudocrem"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|4515|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "4515",
+  "marka": "Sony",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/sony",
+  "onceki": "Boykot Mücahit",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot Mücahit",
+   "metin": "Sony, Japon merkezli bir şirkettir ancak İsrail’i desteklediği yönünde tartışmalar vardır. Sony Music, Hamas’ın saldırılarını kınayarak İsrail lehine tutum sergilemiştir. Ayrıca, hissedarları arasında İsrail’e yatırım yapan BlackRock bulunması, şirketin dolaylı desteğini güçlendirmektedir.",
+   "url": "https://www.kolayboykot.com/marka/sony"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|1711|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "1711",
+  "marka": "Solgar",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/solgar",
+  "onceki": "Boykot İradeli",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot İradeli",
+   "metin": "Markanın sahibi Nestle, İsrail’in önde gelen gıda üreticisi Osem’in %53,8’ine sahip olan İsviçreli çok uluslu bir yiyecek ve içecek şirketidir. Aynı zamanda Nestle’nin, Gazze Şeridi’ne yaklaşık 2 km uzaklıktaki bir yerleşim yeri olan Sderot’ta bir Araştırma ve Geliştirme Merkezi bulunmaktadır.",
+   "url": "https://www.kolayboykot.com/marka/solgar"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|1514|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "1514",
+  "marka": "San Pellegrino",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/san-pellegrino",
+  "onceki": "Boykot İradeli",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot İradeli",
+   "metin": "Markanın sahibi Nestle, İsrail’in önde gelen gıda üreticisi Osem’in %53,8’ine sahip olan İsviçreli çok uluslu bir yiyecek ve içecek şirketidir. Aynı zamanda Nestle’nin, Gazze Şeridi’ne yaklaşık 2 km uzaklıktaki bir yerleşim yeri olan Sderot’ta bir Araştırma ve Geliştirme Merkezi bulunmaktadır.",
+   "url": "https://www.kolayboykot.com/marka/san-pellegrino"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|1383|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "1383",
+  "marka": "Purina",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/purina",
+  "onceki": "Boykot İradeli",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot İradeli",
+   "metin": "Nestle, İsrail’in önde gelen gıda üreticisi Osem’in %53,8’ine sahip olan İsviçreli çok uluslu bir yiyecek ve içecek şirketidir. Aynı zamanda Nestle’nin, Gazze Şeridi’ne yaklaşık 2 km uzaklıktaki bir yerleşim yeri olan Sderot’ta bir Araştırma ve Geliştirme Merkezi bulunmaktadır.",
+   "url": "https://www.kolayboykot.com/marka/purina"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|2177|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "2177",
+  "marka": "Play-Doh",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/play-doh",
+  "onceki": "Boykot İradeli",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot İradeli",
+   "metin": "Blackrock ve Vanguard group gibi israil yanlısı firmalarin hissedarları olduğu bir firmadır. McDonald’s'ın en büyük hissedarları arasında yüzde 7’lik bir pay ile Blackrock Inc. yer alıyor.",
+   "url": "https://www.kolayboykot.com/marka/play-doh"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|1297|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "1297",
+  "marka": "Perrier",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/perrier",
+  "onceki": "Boykot İradeli",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot İradeli",
+   "metin": "Nestle, İsrail’in önde gelen gıda üreticisi Osem’in %53,8’ine sahip olan İsviçreli çok uluslu bir yiyecek ve içecek şirketidir. Aynı zamanda Nestle’nin, Gazze Şeridi’ne yaklaşık 2 km uzaklıktaki bir yerleşim yeri olan Sderot’ta bir Araştırma ve Geliştirme Merkezi bulunmaktadır.",
+   "url": "https://www.kolayboykot.com/marka/perrier"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|1582|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "1582",
+  "marka": "Milupa",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/milupa",
+  "onceki": "Boykot İradeli",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot İradeli",
+   "metin": "Strauss Group, İsrail'in en büyük gıda şirketlerinden biri olup Danone, PepsiCo, Haier ve Virgin ile ortaklıkları bulunmaktadır.",
+   "url": "https://www.kolayboykot.com/marka/milupa"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|4193|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "4193",
+  "marka": "Merck Sharp ve Dohme",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/merck-sharp-ve-dohme",
+  "onceki": "Boykot Mücahit",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot Mücahit",
+   "metin": "Ekim 2023 sonrasında şirket yönetimi ve CEO düzeyi, İsrail'i açıkça destekleyen ve İsrail'deki çalışanlarına/ekosisteme dayanışma bildiren açıklamalar yayımlamış, Yale School of Management tarafından derlenen İsrail'i destekleyen şirketler listesine girmiştir.\nMerck KGaA, İsrail'de köklü bir geçmişe sahiptir (Yavne'deki Interlab ilaç geliştirme tesisi, Rehovot ve Kiryat Gat operasyonları). Ayrıca Yavne'de malzeme/yarı iletken teknolojileri için PMatX inovasyon kuluçka merkezini kurmuştur.",
+   "url": "https://www.kolayboykot.com/marka/merck-sharp-ve-dohme"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|1382|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "1382",
+  "marka": "Mattel",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/mattel",
+  "onceki": "Boykot Mücahit",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot Mücahit",
+   "metin": "Mattel CEOsu olan Ynon Kreiz israil doğumlu bir iş adamıdır. Ynon Kreiz, yaptığı basın açıklamasında ’Hamas’ın İsrail’deki vahşi saldırılarını kınıyoruz. Bu vahşet gelecek nesiller üzerinde yıkıcı bir etkiye sahip olacaktır.",
+   "url": "https://www.kolayboykot.com/marka/mattel"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|1553|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "1553",
+  "marka": "Loreal Professionnel",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/loreal-professionnel",
+  "onceki": "Boykot İradeli",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot İradeli",
+   "metin": "İsrail'e ait şirketlerden biri olan L’Oreal, üretim tesisleri ile İsrail'i desteklemekte ve Migdal Ha’emek kasabasında üretim yapıyor. Ama bu kasabanın kuruluşu, etnik temizlik sonucu Filistinlilere ait araziler üzerine yapılmıştır.",
+   "url": "https://www.kolayboykot.com/marka/loreal-professionnel"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|1381|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "1381",
+  "marka": "Johnson's Baby",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/johnson-s-baby",
+  "onceki": "Boykot İradeli",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot İradeli",
+   "metin": "Johnson & Johnson firmasının ürettiği ped markasıdır. Yale Üniversitesi 9 ekim 2023 tarihinde İsrail’e destek veren, vermeyen grupların ilanı için üniversitenin kendi websitesinden bir çalışma yürütmeye başladı. Siyonizme destek veren bazı markaların kaynakça linklerini paylaştılar.",
+   "url": "https://www.kolayboykot.com/marka/johnson-s-baby"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|1724|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "1724",
+  "marka": "Ferrero",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/ferrero",
+  "onceki": "Boykot Mücahit",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot Mücahit",
+   "metin": "Ferrero'nun İsrail'in Holon şehrinde bir ofisi bulunmakta ve İsrailli şeker şirketi Sugar Incredo ile Incredo teknolojisi üzerine ortak geliştirme anlaşması yapmıştır. Bu teknoloji şekerin tadını daha tatlı hale getirmeyi hedeflemektedir. Ferrero, doğrudan değil, Teseo Capital aracılığıyla Incredo'ya yatırım yapmıştır.",
+   "url": "https://www.kolayboykot.com/marka/ferrero"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|1531|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "1531",
+  "marka": "Dreamies",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/dreamies",
+  "onceki": "Boykot İradeli",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot İradeli",
+   "metin": "Mars Inc firmasına ait kediler için ödül maması üreten bir firmadır. Firma yaptığı ambalajlarda ve açıklamalarında çokça LGBT’ye olan desteğini dile getirip altını çizmektedir. Amerikan toplumuna asimile olma çabalarına rağmen Mars ailesi her zaman Yahudi miraslarına sadık kalmıştır.",
+   "url": "https://www.kolayboykot.com/marka/dreamies"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|4518|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "4518",
+  "marka": "Dell",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/dell",
+  "onceki": "Boykot Mücahit",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot Mücahit",
+   "metin": "Dell’in kurucusu ve CEO’su Michael Dell, İsrail ordusunu destekleyen Friends of the IDF üyesidir ve milyonlarca bağış yapmıştır. Hamas’ın saldırılarını terörist eylem olarak nitelendirip İsrail’e destek çağrısı yapmıştır.",
+   "url": "https://www.kolayboykot.com/marka/dell"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|1550|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "1550",
+  "marka": "Darphin",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/darphin",
+  "onceki": "Boykot İradeli",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot İradeli",
+   "metin": "Estée Lauder'a aittir. Ronald Lauder, kardeşi Leonard Lauder ile birlikte Estée Lauder şirketinin mirasçısıdır. Aynı zamanda Dünya Yahudi Kongresi'nin başkanlığını yapmış, Siyonist ideolojiyi benimseyen Yahudi Ulusal Fonu'nun da başında bulunmuştur. İsrail’e hem mali hem de siyasi destek veren, etkili bir figür olarak bilinmektedir.",
+   "url": "https://www.kolayboykot.com/marka/darphin"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|1369|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "1369",
+  "marka": "Cillit Bang",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/cillit-bang",
+  "onceki": "Boykot İradeli",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot İradeli",
+   "metin": "Cillit Bang tüketici ürünleri üreticisi Reckitt Benckiser tarafından satılan bir dizi temizlik ürününün markasıdır. Markanın sahibi Reckitt şirketinin önemli miktardaki hisseleri, siyonist Vanguard Group Inc. ve Blackrock Inv. gruplarındadır. Ayrıca İsrailli startuplara yatırımları mevcuttur.",
+   "url": "https://www.kolayboykot.com/marka/cillit-bang"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|4525|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "4525",
+  "marka": "BMW",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/bmw",
+  "onceki": "Boykot Mücahit",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot Mücahit",
+   "metin": "BMW, 17 Ekim 2023’te Hamas’ın direnişini terör saldırısı olarak nitelendiren 100’den fazla Alman şirket arasında yer aldı ve Axel Springer medyasındaki Yahudi karşıtlığına karşı kampanyaya katıldı. Ayrıca Yahudi Jerusalem Foundation’dan ödül almakta ve Siyonist düşünceyi desteklemektedir.",
+   "url": "https://www.kolayboykot.com/marka/bmw"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|4094|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "4094",
+  "marka": "Bayer İlaç",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/bayer-ilac",
+  "onceki": "Boykot Mücahit",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot Mücahit",
+   "metin": "Şirket CEO'su, Hamas'ı bir terör örgütü olarak kınadığını, desteğinin İsrail halkı ve bölgedeki çalışanları ile birlikte olduğunu belirtmiştir. Ayrıca şirket, Almanya'daki genel merkezine İsrail bayrağı asarak bu duruşunu ilan etmiştir.",
+   "url": "https://www.kolayboykot.com/marka/bayer-ilac"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|4524|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "4524",
+  "marka": "Audi",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/audi",
+  "onceki": "Boykot Mücahit",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot Mücahit",
+   "metin": "Volkswagen, 17 Ekim 2023’te Hamas’ın direnişini terör saldırısı olarak nitelendiren 100’den fazla Alman şirket arasında yer aldı ve Axel Springer medyasında Yahudi karşıtlığına karşı kampanyaya katıldı.",
+   "url": "https://www.kolayboykot.com/marka/audi"
+  }
+ },
+ {
+  "id": "2026-12-28|kb|1846|seviye",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "1846",
+  "marka": "Apple",
+  "cati": null,
+  "tur": "seviye",
+  "url": "https://www.kolayboykot.com/marka/apple",
+  "onceki": "Boykot Mücahit",
+  "sonraki": "Seviyesiz"
+ },
+ {
+  "id": "2026-12-28|kb|4511|cikarma",
+  "tespit": "2026-12-28",
+  "liste": "kb",
+  "kimlik": "4511",
+  "marka": "Amazon",
+  "cati": null,
+  "tur": "cikarma",
+  "url": "https://www.kolayboykot.com/marka/amazon",
+  "onceki": "Boykot Mücahit",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot Mücahit",
+   "metin": "Amazon, İsrail’in Nimbus Projesi kapsamında hükümete ve orduya bulut bilişim hizmeti sunmaktadır. Bu proje aracılığıyla sağlanan yapay zekâ ve veri işleme teknolojileri, Filistinlilere yönelik yasa dışı veri toplama faaliyetlerini artırmakta ve İsrail’in işgalini dijital olarak desteklemektedir. Amazon’un bu projeye katkısı, Filistin halkının mahremiyet ve güvenliğini doğrudan tehdit etmektedir.",
+   "url": "https://www.kolayboykot.com/marka/amazon"
+  }
+ },
+ {
+  "id": "2026-12-28|bd|3239|seviye_dusurme",
+  "tespit": "2026-12-28",
+  "liste": "bd",
+  "kimlik": "3239",
+  "marka": "TEKA",
+  "cati": "Teka Israel Ltd.",
+  "tur": "seviye_dusurme",
+  "url": "https://boykotdedektifi.com/b/teka-3239",
+  "onceki": "Boykot",
+  "sonraki": "Uygun",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot",
+   "metin": "Teka, 1924 yılında Almanya'da kurulan ve günümüzde dünyanın önde gelen ankastre mutfak cihazı üreticilerinden biri olan bir markadır.",
+   "url": "https://boykotdedektifi.com/b/teka-3239",
+   "kaynaklar": [
+    "https://en.checkid.co.il/company/TEKA+ISRAEL+LTD-v3KAw4M-515645273"
+   ],
+   "cati": "Teka Israel Ltd."
+  }
+ },
+ {
+  "id": "2026-12-28|bd|3021|seviye_dusurme",
+  "tespit": "2026-12-28",
+  "liste": "bd",
+  "kimlik": "3021",
+  "marka": "Nine West",
+  "cati": "FLO",
+  "tur": "seviye_dusurme",
+  "url": "https://boykotdedektifi.com/b/nine-west-3021",
+  "onceki": "İkincil Boykot",
+  "sonraki": "Uygun",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "İkincil Boykot",
+   "metin": "ABG'ye aittir. ABG, İsrail sözde Futbol Federasyonu'nun sponsoru olan Reebok'un sahibidir. ABG'ye ait bütün markalar işgali meşrulaştıran, temsil eden ve destekleyen tutumlarından dolayı kesin boykottur.\nAyrıca Siyonist örgüte destek açıklaması da mevcuttur.",
+   "url": "https://boykotdedektifi.com/b/nine-west-3021",
+   "kaynaklar": [
+    "https://www.linkedin.com/posts/weareauthentic_activity-7118355618335191041-ycPy?utm_source=share&utm_medium=member_desktop"
+   ],
+   "cati": "Authentic Brands Group (ABG)"
+  }
+ },
+ {
+  "id": "2026-12-28|bd|1658|metin",
+  "tespit": "2026-12-28",
+  "liste": "bd",
+  "kimlik": "1658",
+  "marka": "Natural Formula",
+  "cati": "Sano doğal bakım markası",
+  "tur": "metin",
+  "url": "https://boykotdedektifi.com/b/natural-formula-1658",
+  "fark": {
+   "p": [
+    [
+     "-",
+     "Natural Formula israil Malı Mı? İsrail'i Destekliyor Mu? Bu marka, BOYKOT listelerine dahil edilmiştir"
+    ],
+    [
+     "+",
+     "Kurucusu Bruno Landsberg"
+    ],
+    [
+     "=",
+     "ve"
+    ],
+    [
+     "-",
+     "boykot edilmesini gerektiren olumsuz açıklamalar ya da destekler söz konusudur. Bu yüzden, marka \"Boykot Hususunda\" güvenli"
+    ],
+    [
+     "+",
+     "şirketin yöneticisi Alex Landsberg (Sano Corporation), işgal altındaki bölgedeki çeşitli kurumlara (örneğin katliam birlikleri ile ortak listede yer alan Jaruselam Müzik Merkezi gibi yapılara) bağışçı"
+    ],
+    [
+     "=",
+     "olarak"
+    ],
+    [
+     "-",
+     "kabul edilmemekte ve tüketiciler tarafından tercih edilmemesi önerilmektedir. Yanlış, hatalı veya eksik bir metin olduğunu düşünüyorsanız öneri kısmından bizlere kolaylıkla bildirebilirsiniz."
+    ],
+    [
+     "+",
+     "destek vermektedir."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "2026-12-28|bd|1658|kaynak",
+  "tespit": "2026-12-28",
+  "liste": "bd",
+  "kimlik": "1658",
+  "marka": "Natural Formula",
+  "cati": "Sano doğal bakım markası",
+  "tur": "kaynak",
+  "url": "https://boykotdedektifi.com/b/natural-formula-1658",
+  "baglanti": {
+   "eklenen": [
+    "https://www.jmc.org.il/en/donors_and_partners/"
+   ],
+   "cikan": [
+    "https://www.sch.co.il/en/about/"
+   ]
+  }
+ },
+ {
+  "id": "2026-12-28|bd|77|metin",
+  "tespit": "2026-12-28",
+  "liste": "bd",
+  "kimlik": "77",
+  "marka": "Lacoste",
+  "cati": "Maus Frères",
+  "tur": "metin",
+  "url": "https://boykotdedektifi.com/b/lacoste-77",
+  "fark": {
+   "p": [
+    [
+     "=",
+     "… Barış Merkezi’nin yönetim kurulundadır ve önemli bir bağışçısıdır."
+    ],
+    [
+     "-",
+     "İş Ortaklığı: Üretiminin bir kısmını, yasa dışı yerleşim birimlerinde faaliyeti olan İsrail merkezli Delta Galil firması ile yürütmektedir."
+    ],
+    [
+     "=",
+     "Siyasi Tavır: 2011’de Filistin temalı bir sanat eserini … bularak sansürlemesi, markanın tarafsızlığına dair büyük tepki çekmiştir."
+    ],
+    [
+     "-",
+     "Sponsorluk Geçmişi: İsrail Futbol Federasyonu (IFA) ile geçmişteki sponsorluk bağları nedeniyle hala eleştirilmektedir."
+    ],
+    [
+     "=",
+     "Sonuç: Lacoste, kurumsal düzeyde İsrail'e doğrudan finansal ve …"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "2026-12-28|bd|77|kaynak",
+  "tespit": "2026-12-28",
+  "liste": "bd",
+  "kimlik": "77",
+  "marka": "Lacoste",
+  "cati": "Maus Frères",
+  "tur": "kaynak",
+  "url": "https://boykotdedektifi.com/b/lacoste-77",
+  "baglanti": {
+   "eklenen": [
+    "https://www.theguardian.com/artanddesign/2011/dec/22/lacoste-palestinian-elysee-art-prize",
+    "https://www.sourcewatch.org/index.php/Peres_Center_for_Peace"
+   ],
+   "cikan": [
+    "https://www.jadaliyya.com/Details/25628"
+   ]
+  }
+ },
+ {
+  "id": "2026-12-28|bd|1074|seviye_dusurme",
+  "tespit": "2026-12-28",
+  "liste": "bd",
+  "kimlik": "1074",
+  "marka": "KNAUF",
+  "cati": "Knauf Group",
+  "tur": "seviye_dusurme",
+  "url": "https://boykotdedektifi.com/b/knauf-1074",
+  "onceki": "Boykot",
+  "sonraki": "Uygun",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot",
+   "metin": "KNAUF, 1932 yılında Knauf ailesi tarafından kurulan, global anlamda yapı malzemeleri ve inşaat sistemleri üreticisidir.",
+   "url": "https://boykotdedektifi.com/b/knauf-1074",
+   "kaynaklar": [
+    "https://knauf.com/he-IL/contact-israel"
+   ],
+   "cati": "Knauf Group"
+  }
+ },
+ {
+  "id": "2026-12-28|bd|3277|seviye_dusurme",
+  "tespit": "2026-12-28",
+  "liste": "bd",
+  "kimlik": "3277",
+  "marka": "JOİE",
+  "cati": "Wonderland Nurserygoods Co. Ltd.",
+  "tur": "seviye_dusurme",
+  "url": "https://boykotdedektifi.com/b/joie-3277",
+  "onceki": "Boykot",
+  "sonraki": "Uygun",
+  "kapsam": "cikti",
+  "eski": {
+   "hukum": "Boykot",
+   "metin": "joie markasının işgal edilmiş topraklara özel satiş olduğu için kesin Boykot listemizdedir",
+   "url": "https://boykotdedektifi.com/b/joie-3277",
+   "kaynaklar": [
+    "https://joiebaby.co.il/"
+   ],
+   "cati": "Wonderland Nurserygoods Co. Ltd."
+  }
+ },
+ {
+  "id": "2026-12-28|bd|1403|metin",
+  "tespit": "2026-12-28",
+  "liste": "bd",
+  "kimlik": "1403",
+  "marka": "Gant",
+  "cati": "Maus Frères SA",
+  "tur": "metin",
+  "url": "https://boykotdedektifi.com/b/gant-1403",
+  "fark": {
+   "p": [
+    [
+     "=",
+     "… ve Aigle gibi dünyaca ünlü markaların da sahibidir."
+    ],
+    [
+     "-",
+     "Markalarından birisi"
+    ],
+    [
+     "+",
+     "Sahiplik ve Bağışlar: Markanın sahibi"
+    ],
+    [
+     "=",
+     "olan"
+    ],
+    [
+     "+",
+     "Maus Frères grubunun kilit ismi Philippe Nordmann, İsrail örgütüne yakınlığıyla bilinen Shimon Peres Barış Merkezi’nin yönetim kurulundadır ve önemli bir bağışçısıdır. Siyasi Tavır: Gant'ın sahibi Maus, Lacoste'nin de sahibidir."
+    ],
+    [
+     "=",
+     "Lacoste"
+    ],
+    [
+     "-",
+     "boykot"
+    ],
+    [
+     "+",
+     "markasının 2011’de Filistin temalı bir sanat eserini \"fazla siyasi\" bularak sansürlemesi, markanın tarafsızlığına dair büyük tepki çekmiştir. Sonuç: Gant, kurumsal düzeyde İsrail'e doğrudan finansal ve stratejik destek sağlayan bir yapıya sahip"
+    ],
+    [
+     "=",
+     "olduğu için"
+    ],
+    [
+     "-",
+     "bütün markaları da"
+    ],
+    [
+     "=",
+     "boykot"
+    ],
+    [
+     "-",
+     "listesindedir. Lacoste erkek iç çamaşırlarının lisansı dahil olmak üzere bir takım ürünlerin üretimini Siyonist örgüt (İTÖ)'nün sözde şirketi Delta Galil ile yapmıştır. Siyonist işgalci firma ile doğrudan ilişkisi bulunduğu için kesin boykottur. (Ayrıntı için bakınız: Lacoste boykot gerekçesi)"
+    ],
+    [
+     "+",
+     "edilmektedir."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "2026-12-28|bd|1403|kaynak",
+  "tespit": "2026-12-28",
+  "liste": "bd",
+  "kimlik": "1403",
+  "marka": "Gant",
+  "cati": "Maus Frères SA",
+  "tur": "kaynak",
+  "url": "https://boykotdedektifi.com/b/gant-1403",
+  "baglanti": {
+   "eklenen": [
+    "https://www.theguardian.com/artanddesign/2011/dec/22/lacoste-palestinian-elysee-art-prize",
+    "https://www.sourcewatch.org/index.php/Peres_Center_for_Peace"
+   ],
+   "cikan": [
+    "https://directory.abbottandkeefer.com/brand-entry/lacoste"
+   ]
+  }
+ },
+ {
   "id": "2026-12-26|bykt|0ITWXqAr6yi9RsafRm1A|ekleme",
   "tespit": "2026-12-26",
   "liste": "bykt",
