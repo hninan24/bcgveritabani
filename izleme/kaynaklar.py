@@ -332,6 +332,9 @@ KB_KATEGORI = {843: "filistin-icin", 844: "boykot-farkinda", 845: "boykot-kararl
                847: "boykot-iradeli", 848: "boykot-mucahit"}
 
 
+KB_DUSTU = "Filistin İçin kategorisinde görünmüyor, marka sayfası Boykot demeyi sürdürüyor"
+
+
 def _kb_text(node):
     if node is None:
         return ""
@@ -419,6 +422,22 @@ def cek_kb(onceki):
     with ThreadPoolExecutor(3) as ex:
         markalar = list(ex.map(getir, fil))
     yeni = normalle_kb(markalar)
+    # 28.12.2026: Filistin İçin kategorisinden düşen markanın kendi sayfası "Boykot" rozetiyle sürüyorsa liste hükmünden vazgeçmiş değildir
+    # (Amazon, Audi, Sony... 24 marka; Schwarz Group 7 Aralık'ta düşüp 14 Aralık'ta geri geldi). Kayıt son seviyesiyle kalır, yalnız bilgi olayı
+    # üretir; sayfası kapanan ya da rozeti Boykot olmaktan çıkan marka eskisi gibi listeden kalkmış sayılır.
+    dusen = {k: v for k, v in (onceki.get("kayitlar") or {}).items() if k not in yeni and v.get("kapsam") and v.get("url")}
+
+    def sayfasi(kv):
+        k, v = kv
+        r = al(v["url"])
+        d = kb_marka(r.text.replace("\r\n", "\n").replace("\r", "\n")) if r.status_code == 200 else {}
+        return k, v, d
+
+    with ThreadPoolExecutor(3) as ex:
+        for k, v, d in ex.map(sayfasi, dusen.items()):
+            if d.get("rozet_durum") == "Boykot":
+                yeni[k] = kayit(v["ad"], v.get("hukum"), True, None, d.get("gerekce") or v.get("metin"), (), v["url"], durum="Boykot",
+                                liste=KB_DUSTU)
     return {"kayitlar": yeni, "parmak_izi": sha(json.dumps(yeni, sort_keys=True, ensure_ascii=False)),
             "meta": {"marka": len(yeni)}}
 
